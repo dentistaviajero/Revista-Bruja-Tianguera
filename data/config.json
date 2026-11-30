@@ -45,6 +45,27 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "lagarto-colonia-mexico-28nov2026",
+      "section": "las-choapas",
+      "title": "Vecinos reportan un lagarto en un canal de la colonia México",
+      "summary": "Habitantes alertaron sobre un reptil pequeño cerca de la calle Tabasco y solicitan atención de las autoridades.",
+      "body": [
+        "El 28 de noviembre Diario del Istmo informó que habitantes de la colonia México observaron un lagarto pequeño en un canal de aguas residuales cercano a la calle Tabasco, en Las Choapas.",
+        "Los vecinos expresaron preocupación por la cercanía de las viviendas. La publicación no confirma que el ejemplar haya sido capturado ni establece su especie.",
+        "Como medida preventiva, mantén a niñas, niños y mascotas alejados del canal. No intentes capturar, alimentar ni agredir al animal. Reporta su presencia a Protección Civil y, ante peligro inmediato, llama al 911."
+      ],
+      "date": "2026-11-28",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=lagarto-colonia-mexico-28nov2026",
+      "sources": [
+        [
+          "Diario del Istmo, Miguel Ángel Rodríguez, 28 de noviembre",
+          "https://diariodelistmo.com/estatal/reportan-lagarto-en-canal-de-aguas-negras-de-la-colonia-mexico-de-las-choapas-20261128-0042.html"
+        ]
+      ]
+    },
+    {
       "section": "nacional",
       "id": "agua-guadalajara-29nov",
       "title": "Distribución de agua busca atender comunidades de Guadalajara",
@@ -1480,7 +1501,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=estudiante-desfile-26nov2026",
       "sources": [
         [
