@@ -45,6 +45,35 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "sismo-68-chiapas-30nov2026",
+      "section": "las-choapas",
+      "title": "Sismo de magnitud 6.8 en Chiapas se percibe en el sur de Veracruz",
+      "summary": "El movimiento ocurrió a las 07:36. El epicentro actualizado se ubica cerca de Arriaga, Chiapas, según el SSN citado por Azteca Noticias.",
+      "body": [
+        "Este lunes 30 de noviembre se registró un sismo de magnitud 6.8. La información actualizada del Servicio Sismológico Nacional, difundida por Azteca Noticias, sitúa el epicentro a 15 kilómetros al noreste de Arriaga, Chiapas, con profundidad de 123 kilómetros y hora de origen 07:36.",
+        "El primer informe situaba el epicentro al suroeste de Tonalá. El movimiento fue percibido en Veracruz y se recibió un reporte ciudadano desde Las Choapas. No contamos aún con un balance oficial de daños en el municipio.",
+        "Mantén la calma, permanece atento a posibles réplicas, evita inmuebles dañados y sigue las indicaciones de Protección Civil. Si vuelve a temblar, protégete de objetos que puedan caer y no uses elevadores. En emergencias llama al 911."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=sismo-68-chiapas-30nov2026",
+      "sources": [
+        [
+          "Azteca Noticias — actualización del SSN",
+          "https://www.tvazteca.com/aztecanoticias/temblor-hoy-en-mexico-en-vivo-donde-se-registro-sismo-este-30-de-noviembre-magnitud-epicentro-y-todo-sobre-la-actividad-sismica-al-momento/"
+        ],
+        [
+          "Servicio Sismológico Nacional",
+          "https://www.ssn.unam.mx/"
+        ],
+        [
+          "Protección Civil Veracruz",
+          "https://www.veracruz.gob.mx/proteccioncivil/"
+        ]
+      ]
+    },
+    {
       "id": "norte-sur-27nov2026",
       "section": "las-choapas",
       "title": "Persistirán las lluvias en Las Choapas durante el fin de semana",
