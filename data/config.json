@@ -45,6 +45,182 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "internacional",
+      "id": "alaska-chiapas-30nov",
+      "title": "Sismos en Alaska y Chiapas: ¿existe una relación?",
+      "summary": "Un terremoto de magnitud 7.4 en Alaska precedió al de 6.8 en Chiapas.",
+      "body": [
+        "Un terremoto de magnitud 7.4 en Alaska precedió al de 6.8 en Chiapas.",
+        "Associated Press informó que el aviso de tsunami de Alaska fue cancelado sin observarse uno. Las regiones pertenecen al entorno tectónico del Pacífico, pero tienen sistemas de fallas y subducción distintos. La coincidencia temporal no demuestra causalidad: no se ha documentado un vínculo entre estos eventos. Consulta USGS y SSN para actualizaciones."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=alaska-chiapas-30nov",
+      "sources": [
+        [
+          "Associated Press",
+          "https://apnews.com/article/5c3753712fb3ece2d82b831677d5feb3"
+        ],
+        [
+          "Reuters — sismo en México",
+          "https://www.reuters.com/business/environment/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-capital-2026-11-30/"
+        ],
+        [
+          "USGS",
+          "https://earthquake.usgs.gov/"
+        ],
+        [
+          "SSN",
+          "https://www.ssn.unam.mx/"
+        ]
+      ]
+    },
+    {
+      "section": "internacional",
+      "id": "ormuz-impacto-30nov",
+      "title": "Tensiones en Ormuz: posibles efectos para la economía mexicana",
+      "summary": "Estados Unidos reportó un incidente con Irán en una ruta marítima estratégica.",
+      "body": [
+        "Estados Unidos reportó un incidente con Irán en una ruta marítima estratégica.",
+        "Una interrupción prolongada del tránsito podría encarecer petróleo, seguros y transporte. En México el efecto dependería de precios internacionales, tipo de cambio y política de combustibles. No hay base para afirmar que esos aumentos ya ocurrieron por este incidente."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=ormuz-impacto-30nov",
+      "sources": [
+        [
+          "The National News Desk",
+          "https://katu.com/news/nation-world/us-central-command-centcom-destroys-iranian-vessel-attempting-to-lay-mines-in-strait-of-hormuz-rockets-irgc-international-shipping-commerce-president-donald-trump-crude-oil-gulf-partners"
+        ]
+      ]
+    },
+    {
+      "section": "finanzas",
+      "id": "sorteo-buen-fin-30nov",
+      "title": "SAT prepara sorteo del Buen Fin por 500 millones de pesos",
+      "summary": "El sorteo se anuncia para el 4 de diciembre a mediodía.",
+      "body": [
+        "El sorteo se anuncia para el 4 de diciembre a mediodía.",
+        "Según El Mañana, las compras elegibles debieron ser de al menos 250 pesos con tarjetas bancarias en negocios participantes del 13 al 17 de noviembre. Los resultados se anuncian para el 7 de diciembre. Consulta el minisitio del SAT y no entregues datos bancarios a intermediarios."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=sorteo-buen-fin-30nov",
+      "sources": [
+        [
+          "El Mañana",
+          "https://www.elmanana.com/amp/local/reynosa/sorteo-el-buen-fin-2026-500-millones-de-pesos/6215088"
+        ],
+        [
+          "SAT",
+          "https://www.sat.gob.mx/minisitio/SorteoElBuenFin/"
+        ]
+      ]
+    },
+    {
+      "section": "finanzas",
+      "id": "dolar-30nov",
+      "title": "El dólar continúa por encima de 19 pesos",
+      "summary": "El cierre del viernes fue de 19.65 pesos por dólar, según N+.",
+      "body": [
+        "El cierre del viernes fue de 19.65 pesos por dólar, según N+.",
+        "La referencia FIX publicada para el lunes fue de 19.0228 pesos. Son referencias distintas y no equivalen a la cotización de venta al público. Compara precios y comisiones antes de cambiar divisas."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=dolar-30nov",
+      "sources": [
+        [
+          "N+",
+          "https://www.nmas.com.mx/economia/dolar/precio-del-dolar-hoy-lunes-30-de-noviembre-de-2026-como-esta-el-tipo-de-cambio/"
+        ]
+      ]
+    },
+    {
+      "section": "cultura",
+      "id": "yokotan-28nov",
+      "title": "La cultura yokot’an se fortalece entre nuevas generaciones",
+      "summary": "En Centro, Tabasco, concluyeron 33 talleres para 463 participantes.",
+      "body": [
+        "En Centro, Tabasco, concluyeron 33 talleres para 463 participantes.",
+        "Veinticinco talleres abordaron identidad originaria, lengua, música de tamborileros y artesanías; otros ocho ofrecieron capacitación. Las actividades duraron cuatro o cinco meses y concluyeron en Villa Ocuiltzapotlán."
+      ],
+      "date": "2026-11-28",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=yokotan-28nov",
+      "sources": [
+        [
+          "Diario de Tabasco",
+          "https://t.co/H5sU6oQzBH"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "bachilleratos-tabasco-29nov",
+      "title": "Tabasco amplía su infraestructura de bachillerato",
+      "summary": "Se supervisaron dos nuevos planteles y una ampliación escolar.",
+      "body": [
+        "Se supervisaron dos nuevos planteles y una ampliación escolar.",
+        "Las obras se ubican en Cárdenas y Centro; la ampliación del CBTIS 163 en Villahermosa busca atender a más de 400 estudiantes adicionales. Se trata de proyectos en desarrollo, no de nuevas instalaciones ya inauguradas."
+      ],
+      "date": "2026-11-29",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=bachilleratos-tabasco-29nov",
+      "sources": [
+        [
+          "Diario de Tabasco",
+          "https://www.diariodetabasco.mx/tabasco/2026/11/29/fortalecen-sep-y-setab-infraestructura-educativa-para-ampliar-cobertura-de-educacion-media-superior-en-tabasco/"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "tres-frentes-30nov",
+      "title": "Hasta tres frentes fríos en México: qué se espera en Veracruz",
+      "summary": "Entre el 30 de noviembre y el 6 de diciembre se prevén cambios meteorológicos.",
+      "body": [
+        "Entre el 30 de noviembre y el 6 de diciembre se prevén cambios meteorológicos.",
+        "El frente 9 favorece lluvias de 25 a 50 mm en el sur y rachas de 60 a 80 km/h en Veracruz. Otro sistema podría influir hacia el viernes 4. No implica que los tres frentes afecten directamente al estado. Consulta los avisos vigentes y evita cruzar zonas inundadas."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=tres-frentes-30nov",
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/hasta-tres-frentes-frios-llegaran-esta-semana-asi-afectaran-a-veracruz-y-al-sur-del-estado-20261130-0028.html"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "quetzalli-digital-30nov",
+      "title": "Quetzalli deja de aceptar efectivo: cómo pagar el autobús",
+      "summary": "Desde el 30 de noviembre se anuncia el cobro exclusivamente digital.",
+      "body": [
+        "Desde el 30 de noviembre se anuncia el cobro exclusivamente digital.",
+        "Los pasajeros pueden utilizar la tarjeta electrónica o generar un boleto QR mediante Apolo BusPay. Diario del Istmo reporta escasez de tarjetas en puntos de venta; conviene comprobar disponibilidad y saldo antes de salir."
+      ],
+      "date": "2026-11-29",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=quetzalli-digital-30nov",
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/quetzalli-aplica-cobro-digital-obligatorio-desde-manana-30-de-noviembre-en-coatzacoalcos-20261129-0017.html"
+        ]
+      ]
+    },
+    {
       "id": "lagarto-colonia-mexico-28nov2026",
       "section": "las-choapas",
       "title": "Vecinos reportan un lagarto en un canal de la colonia México",
@@ -647,7 +823,7 @@
         ]
       ],
       "date": "2026-11-26",
-      "published": true,
+      "published": false,
       "author": "Redacción Bruja Tiangüera",
       "url": "/articulo.html?id=frente-frio8-tabasco-26nov2026"
     },
@@ -703,7 +879,7 @@
         "Verifica garantías, devoluciones, identidad del comercio y cargos de envío. Evita financiar compras cuya mensualidad no puedas cubrir. Una oferta solo representa ahorro si responde a una necesidad real."
       ],
       "sources": [],
-      "published": true,
+      "published": false,
       "author": "Redacción Bruja Tiangüera",
       "url": "/articulo.html?id=black-friday-presupuesto",
       "correspondent": "angel"
@@ -911,7 +1087,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=aguinaldo-26nov2026",
       "correspondent": "angel"
     },
@@ -1288,7 +1464,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=logistica-coatza-26nov2026"
     },
     {
@@ -1644,7 +1820,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=navidad-coatza-cultura-26nov2026",
       "sources": [
         [
@@ -1668,7 +1844,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=navidad-coatza-coatzacoalcos-26nov2026",
       "sources": [
         [
