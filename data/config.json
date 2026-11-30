@@ -45,6 +45,286 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "nacional",
+      "id": "agua-guadalajara-29nov",
+      "title": "Distribución de agua busca atender comunidades de Guadalajara",
+      "summary": "Se reportan acciones de abastecimiento mediante pipas y plantas potabilizadoras.",
+      "body": [
+        "Se reportan acciones de abastecimiento mediante pipas y plantas potabilizadoras.",
+        "La cobertura local informa de medidas para atender la crisis hídrica en la zona metropolitana. Los habitantes deben consultar los calendarios de distribución de sus autoridades."
+      ],
+      "date": "2026-11-29",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=agua-guadalajara-29nov",
+      "sources": [
+        [
+          "Noticias de Guadalajara",
+          "https://noticias.ciudaddeguadalajara.com/"
+        ]
+      ]
+    },
+    {
+      "section": "deportes",
+      "id": "liguilla-30nov",
+      "title": "Chivas avanza a semifinales del Apertura",
+      "summary": "El Informador reporta la remontada ante Pachuca.",
+      "body": [
+        "El Informador reporta la remontada ante Pachuca.",
+        "La clasificación mantiene al Guadalajara en la lucha por el campeonato. Consulta el calendario oficial para conocer los próximos encuentros."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=liguilla-30nov",
+      "sources": [
+        [
+          "El Informador",
+          "https://www.informador.mx/%3Balisco/"
+        ]
+      ]
+    },
+    {
+      "section": "gamers",
+      "id": "agenda-gaming-30nov",
+      "title": "Noviembre termina con novedades en videojuegos",
+      "summary": "Los calendarios especializados señalan varios lanzamientos al cierre del mes.",
+      "body": [
+        "Los calendarios especializados señalan varios lanzamientos al cierre del mes.",
+        "Entre los títulos anunciados figuran GrimKeep y una nueva edición de The Wolf Among Us para Switch. Comprueba disponibilidad y fechas en la tienda oficial de tu plataforma."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=agenda-gaming-30nov",
+      "sources": [
+        [
+          "SavePoint",
+          "https://savepointmag.com/es/agenda/lanzamientos/"
+        ]
+      ]
+    },
+    {
+      "section": "espectaculos",
+      "id": "teatro-navidad-30nov",
+      "title": "La temporada navideña llega a los escenarios",
+      "summary": "La Jornada destaca actividades del Teatro Balderas y la Pastorela de Tepotzotlán.",
+      "body": [
+        "La Jornada destaca actividades del Teatro Balderas y la Pastorela de Tepotzotlán.",
+        "Las artes escénicas ofrecen alternativas para disfrutar las fiestas en familia. Verifica fechas y disponibilidad con los organizadores antes de viajar."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=teatro-navidad-30nov",
+      "sources": [
+        [
+          "La Jornada, edición del día",
+          "https://www.jornada.com.mx/2026/11/30/index.php?gallery=politica&photo=014n1pol&section=fotografia"
+        ]
+      ]
+    },
+    {
+      "section": "ciencia",
+      "id": "ninas-stem-2026",
+      "title": "Más oportunidades para niñas y adolescentes en ciencia",
+      "summary": "UNICEF México destaca la importancia de abrir caminos hacia las disciplinas STEM.",
+      "body": [
+        "UNICEF México destaca la importancia de abrir caminos hacia las disciplinas STEM.",
+        "Acercar la ciencia mediante experimentos, referentes diversos y actividades escolares ayuda a despertar vocaciones sin estereotipos."
+      ],
+      "date": "2026-11-25",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=ninas-stem-2026",
+      "sources": [
+        [
+          "UNICEF México, centro de prensa",
+          "https://www.unicef.org/mexico/centro-de-prensa"
+        ]
+      ]
+    },
+    {
+      "section": "familia",
+      "id": "nutrimovil-2026",
+      "title": "Educación alimentaria para las comunidades de Yucatán",
+      "summary": "UNICEF informa de la entrega de tres unidades Nutrimóvil.",
+      "body": [
+        "UNICEF informa de la entrega de tres unidades Nutrimóvil.",
+        "La iniciativa busca reforzar la educación alimentaria comunitaria. En casa, involucrar a los niños en la preparación de alimentos variados puede complementar el aprendizaje."
+      ],
+      "date": "2026-11-26",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=nutrimovil-2026",
+      "sources": [
+        [
+          "UNICEF México, centro de prensa",
+          "https://www.unicef.org/mexico/centro-de-prensa"
+        ]
+      ]
+    },
+    {
+      "section": "salud",
+      "id": "vih-infancia-2026",
+      "title": "Día Mundial del Sida: UNICEF advierte brechas de tratamiento infantil",
+      "summary": "El organismo pide garantizar el diagnóstico y tratamiento de menores con VIH.",
+      "body": [
+        "El organismo pide garantizar el diagnóstico y tratamiento de menores con VIH.",
+        "Con motivo del 1 de diciembre, UNICEF recuerda que el acceso sostenido a tratamientos puede salvar vidas. La OPS promueve ampliar la prevención y combatir el estigma."
+      ],
+      "date": "2026-11-27",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=vih-infancia-2026",
+      "sources": [
+        [
+          "UNICEF",
+          "https://www.unicef.es/noticia/dia-mundial-de-la-lucha-contra-el-sida"
+        ]
+      ]
+    },
+    {
+      "section": "saberes",
+      "id": "literaturas-indigenas-2026",
+      "title": "Las lenguas originarias tienen un espacio en la FIL",
+      "summary": "El premio de Literaturas Indígenas de América se entregará el 4 de diciembre.",
+      "body": [
+        "El premio de Literaturas Indígenas de América se entregará el 4 de diciembre.",
+        "El reconocimiento distingue al escritor guatemalteco Wingston González por Un poquito más allá y promueve la creación literaria en lenguas originarias."
+      ],
+      "date": "2026-11-28",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=literaturas-indigenas-2026",
+      "sources": [
+        [
+          "Secretaría de Cultura",
+          "https://www.gob.mx/cultura/prensa/secretaria-claudia-curiel-de-icaza-inaugura-la-40-fil-y-destaca-la-politica-integral-del-gobierno-de-mexico-en-favor-del-libro-y-la-lectura"
+        ]
+      ]
+    },
+    {
+      "section": "cultura",
+      "id": "fil-40-2026",
+      "title": "La Feria Internacional del Libro celebra su edición número 40",
+      "summary": "La FIL de Guadalajara abrió el 28 de noviembre con Italia como invitado de honor.",
+      "body": [
+        "La FIL de Guadalajara abrió el 28 de noviembre con Italia como invitado de honor.",
+        "La Secretaría de Cultura anunció apoyo a la circulación editorial y a las ferias estatales. El encuentro es también una oportunidad para descubrir nuevas voces literarias."
+      ],
+      "date": "2026-11-28",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=fil-40-2026",
+      "sources": [
+        [
+          "Secretaría de Cultura",
+          "https://www.gob.mx/cultura/prensa/secretaria-claudia-curiel-de-icaza-inaugura-la-40-fil-y-destaca-la-politica-integral-del-gobierno-de-mexico-en-favor-del-libro-y-la-lectura"
+        ]
+      ]
+    },
+    {
+      "section": "internacional",
+      "id": "espana-30nov",
+      "title": "Elecciones españolas abren una etapa de negociaciones",
+      "summary": "La prensa informa de la victoria del PP y la posibilidad de acuerdos con Vox.",
+      "body": [
+        "La prensa informa de la victoria del PP y la posibilidad de acuerdos con Vox.",
+        "La composición del próximo gobierno dependerá de las negociaciones políticas. No debe confundirse el resultado electoral con la formación definitiva de gobierno."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=espana-30nov",
+      "sources": [
+        [
+          "El Informador",
+          "https://www.informador.mx/%3Balisco/"
+        ]
+      ]
+    },
+    {
+      "section": "finanzas",
+      "id": "vivienda-30nov",
+      "title": "El costo de la vivienda sigue presionando a los hogares",
+      "summary": "La Jornada destaca la persistencia de la inflación en renta y venta de viviendas.",
+      "body": [
+        "La Jornada destaca la persistencia de la inflación en renta y venta de viviendas.",
+        "Para las familias que planean mudarse conviene comparar el costo total, incluidos depósitos, transporte y servicios, antes de comprometer el presupuesto."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=vivienda-30nov",
+      "sources": [
+        [
+          "La Jornada, edición del día",
+          "https://www.jornada.com.mx/2026/11/30/index.php?gallery=politica&photo=014n1pol&section=fotografia"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "lluvias-sur-30nov",
+      "title": "Frente frío 9: lluvias previstas en el sur de Veracruz",
+      "summary": "El pronóstico contempla acumulados de 25 a 50 mm.",
+      "body": [
+        "El pronóstico contempla acumulados de 25 a 50 mm.",
+        "Minatitlán, Acayucan y municipios vecinos deben mantenerse atentos a los avisos meteorológicos. Evita cruzar calles inundadas."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=lluvias-sur-30nov",
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/estado-del-tiempo-hoy-lunes-30-de-noviembre-en-coatzacoalcos-minatitlan-y-acayucan-20261130-0003.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "protocolos-sismo-30nov",
+      "title": "Veracruz activa monitoreo preventivo tras el sismo",
+      "summary": "Autoridades estatales iniciaron revisiones en coordinación con municipios.",
+      "body": [
+        "Autoridades estatales iniciaron revisiones en coordinación con municipios.",
+        "El movimiento se percibió en el centro y sur del estado. La activación de protocolos no equivale a un balance definitivo de daños; sigue los comunicados oficiales."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=protocolos-sismo-30nov",
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/gobierno-de-veracruz-activa-protocolos-y-monitoreo-tras-sismo-se-cimbra-zona-sur-y-centro-del-estado-20261130-0021.html"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "norte-30nov",
+      "title": "Norte y lluvias marcan el inicio de semana en Coatzacoalcos",
+      "summary": "El pronóstico del lunes anticipa rachas de 60 a 70 km/h y lluvias matutinas.",
+      "body": [
+        "El pronóstico del lunes anticipa rachas de 60 a 70 km/h y lluvias matutinas.",
+        "El meteorólogo Isidro Cano Luna recomienda precaución en zonas abiertas y costeras. Consulta las restricciones vigentes de navegación y los avisos de Protección Civil."
+      ],
+      "date": "2026-11-30",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=norte-30nov",
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/coatzacoalcos-tendra-lluvias-y-vientos-de-hasta-70-kmh-este-lunes-informa-isidro-cano-luna-20261130-0004.html"
+        ]
+      ]
+    },
+    {
       "id": "sismo-68-chiapas-30nov2026",
       "section": "las-choapas",
       "title": "Sismo de magnitud 6.8 en Chiapas se percibe en el sur de Veracruz",
@@ -232,7 +512,7 @@
         ]
       ],
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=atenas-xalapa"
     },
     {
@@ -276,7 +556,7 @@
         ]
       ],
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=corredor-inversiones-comce"
     },
     {
@@ -588,7 +868,7 @@
         ]
       ],
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=congreso-parteria-veracruz",
       "correspondent": "partera"
     },
@@ -632,7 +912,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=diciembre-sin-deuda-26nov2026",
       "correspondent": "angel"
     },
@@ -1302,7 +1582,7 @@
       ],
       "date": "2026-11-25",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=muelles-nanchital-26nov2026",
       "sources": [
         [
@@ -1607,7 +1887,7 @@
       "summary": "Una réplica de 22 metros y la primera pista de hielo del municipio forman parte de los preparativos decembrinos en el Parque Benito Juárez.",
       "date": "2026-11-24",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=villa-navidena-2026",
       "body": [
         "La temporada navideña comienza a tomar forma en el centro de Las Choapas. Los preparativos de la Villa Navideña incluyen una réplica de la Torre Eiffel de aproximadamente 22 metros de altura, una pista de hielo, un nacimiento y otras decoraciones pensadas para la convivencia familiar.",
@@ -1857,7 +2137,7 @@
       "summary": "Inventario, precios claros y promociones sostenibles pueden ayudar a emprendedores durante la temporada navideña.",
       "date": "2026-11-24",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=economia-navidad",
       "body": [
         "La temporada decembrina suele traer oportunidades de venta para comercios, prestadores de servicios y emprendedores. Pero vender más no siempre significa ganar más.",
