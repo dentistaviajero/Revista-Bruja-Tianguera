@@ -45,6 +45,67 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "chatgpt-transformacion-diciembre-2026",
+      "section": "ciencia",
+      "title": "ChatGPT se transforma: del chatbot a un asistente personal capaz de trabajar contigo",
+      "summary": "Dots, Work, Codex y Space: cómo la inteligencia artificial puede ayudar a organizar la vida, estudiar y administrar un negocio, y qué funciones llegan a México.",
+      "date": "2026-12-02",
+      "author": "Dentista Viajero",
+      "correspondent": "dentista",
+      "published": true,
+      "url": "/articulo.html?id=chatgpt-transformacion-diciembre-2026",
+      "body": [
+        "Investigación y redacción: Revista Bruja Tiangüera. Especial Tecnociencia.",
+        "ChatGPT evoluciona de responder preguntas a colaborar en proyectos de varios pasos. Los agentes pueden utilizar aplicaciones autorizadas, organizar información y preparar entregables. Su disponibilidad depende del plan, dispositivo y despliegue.",
+        "Dots: asistentes personales que mantienen objetivos y pueden avanzar entre conversaciones. Su expansión anunciada en diciembre incluye Plus; la disponibilidad individual debe comprobarse. Pueden ayudar a revisar compromisos y preparar seguimientos. El correo propio y la participación activa en reuniones son posibilidades anunciadas, no prestaciones universales. Wallet está limitado inicialmente a Estados Unidos.",
+        "Work: permite delegar proyectos de investigación, análisis y elaboración de documentos, con aplicaciones y archivos autorizados. Codex se especializa en programación, revisión de código y desarrollo de aplicaciones. Ambos requieren supervisión y pruebas, especialmente si se manejan datos personales.",
+        "Space: espacio de colaboración y materiales interactivos, con acceso sujeto a permisos y cuentas compatibles. Su despliegue es gradual y reorganiza funciones antes asociadas a Library.",
+        "Meetings: herramienta de notas y resúmenes de reuniones en beta para cuentas elegibles. La participación activa de agentes es una posibilidad en desarrollo. Informa a los participantes antes de grabar o procesar conversaciones y respeta las obligaciones de privacidad.",
+        "Privacidad: los controles de memoria, aplicaciones conectadas y conversaciones bloqueadas permiten gestionar diferentes aspectos de la información. El bloqueo de chats no equivale a eliminar datos ni a desactivar su uso para entrenamiento. La disponibilidad de bloqueos depende del despliegue.",
+        "Modelos: GPT-6.2 y las variantes especializadas de Work y Codex amplían las opciones de razonamiento y programación; GPT-Live-1.1 se orienta a voz. Las opciones concretas dependen de la suscripción. Library, el directorio de aplicaciones y la experiencia de escritorio atraviesan cambios; Canvas se sustituye por herramientas de escritura y Work.",
+        "Planes y precios: Free es gratuito; Go y Plus ofrecen mayor capacidad, con referencias internacionales de 8 y 20 dólares mensuales respectivamente, pendientes de reconfirmar. Pro cuenta con niveles de 100, 200 y 500 dólares según la documentación consultada; Business Standard y Premium tienen referencias mensuales de 25 y 125 dólares por usuario, con tarifas anuales equivalentes inferiores. Enterprise y Edu requieren cotización. Consulta el precio vigente en pesos mexicanos antes de contratar.",
+        "Límites: las cuotas varían según modelo, tarea y plan. Work y Codex pueden consumir recursos en función de la complejidad; algunos planes permiten créditos adicionales. No debe interpretarse una suscripción como acceso ilimitado a todas las funciones.",
+        "Emprendedores y pequeñas empresas pueden investigar mercados, preparar campañas, cotizaciones e inventarios. Estudiantes pueden organizar entregas y estudiar con explicaciones adaptadas. Profesionales pueden reducir carga administrativa sin compartir información confidencial sin autorización.",
+        "TDAH y organización: dividir tareas en pasos pequeños, priorizar tres actividades diarias y programar recordatorios puede ser útil como apoyo práctico. No es un tratamiento clínicamente validado ni sustituye atención profesional.",
+        "México: ChatGPT está disponible con planes gratuitos y de pago; Work y Codex dependen del plan, y Dots, Space, GPT-6.2 y controles de privacidad pueden llegar gradualmente. Meetings tiene disponibilidad beta restringida; Wallet y Health están limitados a usuarios elegibles de Estados Unidos. No todos los anuncios globales implican acceso inmediato en México.",
+        "Conclusión: el reto no es solamente utilizar inteligencia artificial, sino aprender a delegar sin perder el control. Verifica resultados, revisa permisos y supervisa decisiones económicas y profesionales."
+      ],
+      "sources": [
+        [
+          "OpenAI · Dots",
+          "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        ],
+        [
+          "OpenAI · Actualizaciones",
+          "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        ],
+        [
+          "OpenAI · Work y Codex",
+          "https://help.openai.com/es-419/articles/20001275-chatgpt-work-and-codex"
+        ],
+        [
+          "OpenAI · Meetings",
+          "https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt"
+        ],
+        [
+          "OpenAI · Memoria",
+          "https://help.openai.com/en/articles/8590148-memory-in-chatgpt"
+        ],
+        [
+          "OpenAI · Precios",
+          "https://chatgpt.com/es-419/pricing/"
+        ],
+        [
+          "OpenAI · Pro",
+          "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        ],
+        [
+          "OpenAI · Business",
+          "https://help.openai.com/en/articles/8792828-chatgpt-business-overview"
+        ]
+      ]
+    },
+    {
       "section": "espectaculos",
       "id": "nadia-coatza-1dic",
       "title": "Nadia ofrecerá dos conciertos gratuitos en Coatzacoalcos",
@@ -1148,7 +1209,7 @@
           "https://about.fb.com/es/news/2026/09/todo-lo-que-hemos-anunciado-en-meta-connect-2026/"
         ]
       ],
-      "published": true,
+      "published": false,
       "author": "Redacción Bruja Tiangüera",
       "url": "/articulo.html?id=gafas-meta"
     },
