@@ -45,6 +45,54 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "las-choapas",
+      "id": "traslado-alcalde-1dic2026",
+      "title": "Alcalde de Las Choapas explica traslado aéreo a informe municipal",
+      "summary": "El edil atribuyó su viaje a Coatzacoalcos a compromisos de agenda; el costo y financiamiento no fueron aclarados.",
+      "body": [
+        "El 1 de diciembre, Jesús Uribe Esquivel acudió al informe de gobierno de Coatzacoalcos por vía aérea. En declaraciones recogidas por América Mateos, de Imagen de Veracruz, explicó que tenía otro compromiso en Las Choapas y buscaba llegar a tiempo.",
+        "El informe municipal confirma la realización del acto. La información disponible no permite establecer quién cubrió el traslado ni su costo. No corresponde inferir un uso irregular de recursos sin documentación."
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        [
+          "Imagen de Veracruz — América Mateos",
+          "https://imagendeveracruz.mx/estado/alcalde-de-las-choapas-llega-en-helicoptero-a-informe-de-pedro-miguel-rosaldo-en-coatzacoalcos--video-20261201-0100.html"
+        ],
+        [
+          "Ayuntamiento de Coatzacoalcos",
+          "https://coatzacoalcos.gob.mx/comunicados_prensa/orden-finanzas-sanas-y-cercania-el-primer-ano-de-pedro-miguel-rosaldo-en-coatzacoalcos-tiene-un-rumbo-claro-contra-la-pobreza/"
+        ]
+      ],
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=traslado-alcalde-1dic2026"
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "informe-coatza-1dic2026",
+      "title": "Coatzacoalcos presenta su primer informe municipal",
+      "summary": "La administración presentó su balance de once meses y señaló el combate a la pobreza como prioridad.",
+      "body": [
+        "Pedro Miguel Rosaldo García rindió su primer informe de gobierno el 1 de diciembre. El comunicado municipal describe un balance de 335 días de gestión y destaca el acceso a servicios, alimentación, vivienda y educación como componentes de su estrategia social.",
+        "Los resultados expuestos corresponden a la versión de la administración municipal. Su evaluación independiente requiere consultar indicadores, presupuestos y documentos de fiscalización."
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        [
+          "Ayuntamiento de Coatzacoalcos — comunicado 0465",
+          "https://coatzacoalcos.gob.mx/comunicados_prensa/orden-finanzas-sanas-y-cercania-el-primer-ano-de-pedro-miguel-rosaldo-en-coatzacoalcos-tiene-un-rumbo-claro-contra-la-pobreza/"
+        ],
+        [
+          "Imagen de Veracruz",
+          "https://imagendeveracruz.mx/estado/alcalde-de-las-choapas-llega-en-helicoptero-a-informe-de-pedro-miguel-rosaldo-en-coatzacoalcos--video-20261201-0100.html"
+        ]
+      ],
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=informe-coatza-1dic2026"
+    },
+    {
       "section": "veracruz",
       "id": "peajes-sur-30nov2026",
       "title": "Suben los peajes en el sur de Veracruz",
@@ -1701,7 +1749,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=serpiente-parque-26nov2026",
       "sources": [
         [
@@ -1782,7 +1830,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=comedor-morelos-26nov2026",
       "sources": [
         [
