@@ -45,6 +45,47 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "agenda-navidad-sur-2dic2026",
+      "section": "cultura",
+      "title": "Agenda navideña del sur de Veracruz: seis eventos para disfrutar en diciembre",
+      "summary": "Ferias, cine, caravanas, ramas y villas navideñas en Las Choapas, Minatitlán y Coatzacoalcos.",
+      "body": [
+        "Información recopilada por Muse y facilitada a la redacción el 2 de diciembre. Fechas y condiciones sujetas a confirmación de los organizadores.",
+        "2 al 5 de diciembre · Coatzacoalcos: FICMAR 2026, actividades infantiles y entrada gratuita según el reporte.",
+        "5 de diciembre · Las Choapas: apertura prevista de la Villa Navideña en el Parque Central Benito Juárez, entrada gratuita. Horarios y acceso a la pista pendientes de confirmar.",
+        "5 de diciembre · Minatitlán, 16:00: 5.ª Gran Caravana Navideña del Bicentenario, del Monumento a Lázaro Cárdenas al Parque Reforma, con encendido de árboles. Informes de inscripción: Turismo y Cultura, 922 217 5705 y 922 112 9532.",
+        "10 al 13 de diciembre · Minatitlán: Expo Feria Ganadera del Bicentenario, Recinto Ferial, con conciertos y actividades familiares. Precios pendientes de confirmar.",
+        "13 de diciembre · Coatzacoalcos, 18:00: concurso de ramas navideñas Naranjas y Limas, Parque Independencia, dentro de NaviCoatza. Registro anunciado gratuito hasta el 12 de diciembre a las 23:00, WhatsApp 921 305 3064.",
+        "19 y 20 de diciembre · Las Choapas: Villa Navideña CEUNIV 2026, CEUNIV Siglo XXI, con espectáculos familiares. Horarios y precios pendientes de confirmar."
+      ],
+      "sources": [],
+      "date": "2026-12-02",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=agenda-navidad-sur-2dic2026"
+    },
+    {
+      "id": "villa-navidad-las-choapas-5dic2026",
+      "section": "las-choapas",
+      "title": "Villa Navideña de Las Choapas prevé abrir el sábado 5 de diciembre",
+      "summary": "La apertura está prevista en el Parque Central Benito Juárez, con entrada gratuita.",
+      "body": [
+        "Según información recopilada por Muse y facilitada a la redacción el 2 de diciembre, la apertura se retrasó por las lluvias, de acuerdo con declaraciones atribuidas al alcalde.",
+        "La villa contempla pista de hielo, réplica de la Torre Eiffel de 22 metros, nacimiento y cabañas decoradas, incluida una del DIF.",
+        "La entrada a la villa se anuncia gratuita. Horarios, condiciones de acceso a la pista y posibles costos de servicios específicos siguen pendientes de confirmación. Consulta al Ayuntamiento antes de acudir."
+      ],
+      "sources": [
+        [
+          "Portal municipal para confirmar información",
+          "https://www.laschoapas.gob.mx/"
+        ]
+      ],
+      "date": "2026-12-02",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=villa-navidad-las-choapas-5dic2026"
+    },
+    {
       "section": "las-choapas",
       "id": "traslado-alcalde-1dic2026",
       "title": "Alcalde de Las Choapas explica traslado aéreo a informe municipal",
@@ -741,7 +782,7 @@
         ]
       ],
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=greenpeace-krem1-noviembre"
     },
     {
@@ -1851,7 +1892,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=stop-motion-ficmar-26nov2026",
       "sources": [
         [
