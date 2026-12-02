@@ -45,6 +45,101 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "espectaculos",
+      "id": "nadia-coatza-1dic",
+      "title": "Nadia ofrecerá dos conciertos gratuitos en Coatzacoalcos",
+      "summary": "Según Diario del Istmo, los conciertos se anuncian para el 5 y 6 de diciembre a las 18:00 en la Expoferia. Confirma el programa antes de acudir.",
+      "body": [
+        "Según Diario del Istmo, los conciertos se anuncian para el 5 y 6 de diciembre a las 18:00 en la Expoferia. Confirma el programa antes de acudir."
+      ],
+      "sources": [
+        [
+          "Medio original",
+          "https://diariodelistmo.com/"
+        ]
+      ],
+      "date": "2026-12-01",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=nadia-coatza-1dic"
+    },
+    {
+      "section": "las-choapas",
+      "id": "krem-seguimiento-1dic",
+      "title": "Reportan afectaciones en 25 comunidades por derrame del pozo Krem 1",
+      "summary": "Diario del Istmo reporta cerca de cinco mil personas afectadas y testimonios de molestias cutáneas. Los síntomas reportados no equivalen a diagnósticos confirmados.",
+      "body": [
+        "Diario del Istmo reporta cerca de cinco mil personas afectadas y testimonios de molestias cutáneas. Los síntomas reportados no equivalen a diagnósticos confirmados."
+      ],
+      "sources": [
+        [
+          "Medio original",
+          "https://diariodelistmo.com/seccion/estatal/page/1"
+        ]
+      ],
+      "date": "2026-12-01",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=krem-seguimiento-1dic"
+    },
+    {
+      "section": "veracruz",
+      "id": "lluvias-2dic",
+      "title": "Lluvias matutinas y recuperación de temperaturas en el sur de Veracruz",
+      "summary": "El meteorólogo Isidro Cano Luna prevé nubosidad y posibles lluvias matutinas, con ambiente cálido por la tarde en la cuenca de Coatzacoalcos.",
+      "body": [
+        "El meteorólogo Isidro Cano Luna prevé nubosidad y posibles lluvias matutinas, con ambiente cálido por la tarde en la cuenca de Coatzacoalcos."
+      ],
+      "sources": [
+        [
+          "Medio original",
+          "https://diariodelistmo.com/coatzacoalcos/lluvias-por-la-manana-y-calor-por-la-tarde-isidro-cano-luna-explica-el-clima-en-coatzacoalcos-20261202-0013.html"
+        ]
+      ],
+      "date": "2026-12-02",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=lluvias-2dic"
+    },
+    {
+      "section": "sureste",
+      "id": "caseta-2dic",
+      "title": "Reportan cierre parcial en carretera Coatzacoalcos–Villahermosa",
+      "summary": "La Guardia Nacional reportó afectaciones en la caseta Sánchez Magallanes. Consulta el estado de la vía antes de salir; el reporte no garantiza que el cierre continúe.",
+      "body": [
+        "La Guardia Nacional reportó afectaciones en la caseta Sánchez Magallanes. Consulta el estado de la vía antes de salir; el reporte no garantiza que el cierre continúe."
+      ],
+      "sources": [
+        [
+          "Medio original",
+          "https://imagendeveracruz.mx/policiaca/guardia-nacional-alerta-por-presencia-de-personas-en-carretera-que-conecta-a-veracruz-hay-cierre-parcial-20261202-0033.html"
+        ]
+      ],
+      "date": "2026-12-02",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=caseta-2dic"
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "nochebuenas-2dic",
+      "title": "Frentes fríos afectan ventas de nochebuenas en Coatzacoalcos",
+      "summary": "Comerciantes reportan daños en entre 300 y 400 plantas y una reducción de ventas durante la temporada.",
+      "body": [
+        "Comerciantes reportan daños en entre 300 y 400 plantas y una reducción de ventas durante la temporada."
+      ],
+      "sources": [
+        [
+          "Medio original",
+          "https://e-veracruz.mx/municipios/por-frentes-frios-caen-ventas-de-nochebuena-en-coatzacoalcos"
+        ]
+      ],
+      "date": "2026-12-02",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=nochebuenas-2dic"
+    },
+    {
       "id": "agenda-navidad-sur-2dic2026",
       "section": "cultura",
       "title": "Agenda navideña del sur de Veracruz: seis eventos para disfrutar en diciembre",
@@ -704,7 +799,7 @@
       ],
       "date": "2026-11-27",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=norte-sur-27nov2026"
     },
     {
@@ -822,7 +917,7 @@
         ]
       ],
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=agua-dulce-lagarto"
     },
     {
@@ -1555,7 +1650,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=derrame-golfo-26nov2026"
     },
     {
@@ -1681,7 +1776,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=festival-cine-mar-26nov2026"
     },
     {
