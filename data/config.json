@@ -45,6 +45,27 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "camino-pueblo-viejo-2dic2026",
+      "section": "las-choapas",
+      "title": "Restablecen acceso a cinco comunidades rurales de Las Choapas",
+      "summary": "La rehabilitación de un tramo cercano al ejido Pueblo Viejo permitió recuperar la circulación vehicular.",
+      "date": "2026-12-02",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=camino-pueblo-viejo-2dic2026",
+      "body": [
+        "Cinco comunidades rurales recuperaron su conexión por carretera después de una interrupción registrada desde la noche del lunes, informó Alfredo Santiago Hernández en Diario del Istmo el 2 de diciembre.",
+        "Los trabajos incluyeron la instalación de un tubo para facilitar el paso del agua y la colocación de relleno en la superficie afectada. La reapertura permite recuperar el tránsito, aunque no acredita una reparación definitiva.",
+        "La conectividad rural es fundamental para el acceso a servicios, el transporte de alimentos y los desplazamientos cotidianos. Conviene comprobar las condiciones del tramo antes de viajar."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · Alfredo Santiago Hernández",
+          "https://diariodelistmo.com/estatal/rehabilitan-camino-rural-en-las-choapas-tras-interrupcion-que-afecto-a-cinco-comunidades-20261202-0062.html"
+        ]
+      ]
+    },
+    {
       "id": "chatgpt-transformacion-diciembre-2026",
       "section": "ciencia",
       "title": "ChatGPT se transforma: del chatbot a un asistente personal capaz de trabajar contigo",
@@ -521,7 +542,7 @@
       ],
       "date": "2026-11-28",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=lagarto-colonia-mexico-28nov2026",
       "sources": [
         [
