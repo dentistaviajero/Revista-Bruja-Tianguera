@@ -45,6 +45,51 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "uribe-helicoptero-2dic2026",
+      "title": "Traslado en helicóptero del alcalde de Las Choapas genera preguntas",
+      "summary": "El edil explicó que tenía compromisos coincidentes; quedan preguntas sobre el financiamiento del viaje.",
+      "body": [
+        "El 1 de diciembre, Jesús Uribe Esquivel acudió al informe municipal de Coatzacoalcos en helicóptero. Según Diario del Istmo, explicó que recurrió a ese transporte por la coincidencia de dos compromisos.",
+        "El medio señala que todavía falta aclarar la propiedad actual de la aeronave, quién pagó el traslado y su costo. Estas preguntas no constituyen prueba de uso indebido de recursos públicos."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo, 2 de diciembre",
+          "https://diariodelistmo.com/estatal/de-las-choapas-a-coatzacoalcos-en-15-minutos-la-polemica-detras-del-helicoptero-de-jesus-uribe-y-lo-que-falta-aclarar-20261202-0040.html"
+        ]
+      ],
+      "section": "las-choapas",
+      "date": "2026-12-02",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=uribe-helicoptero-2dic2026"
+    },
+    {
+      "id": "uribe-norona-cuenta-2dic2026",
+      "title": "Uribe y Noroña: una cuenta de restaurante desata controversia política",
+      "summary": "El senador anuncia una queja ante Morena; el alcalde de Las Choapas atribuye el episodio a una confusión.",
+      "body": [
+        "El encuentro ocurrió el 28 de noviembre, tras el informe de gobierno de Veracruz. Fernández Noroña sostiene que cubrió 1,590 pesos correspondientes a otra mesa para evitar un perjuicio a una trabajadora del restaurante.",
+        "Jesús Uribe Esquivel afirma que dejó efectivo con un acompañante y que recibió aviso de que el consumo estaba liquidado. Según su versión, pretendía invitar al legislador.",
+        "El 2 de diciembre, Noroña anunció que acudiría a la instancia de justicia interna de Morena. No se ha confirmado en las fuentes consultadas la presentación formal de la queja ni el reembolso."
+      ],
+      "sources": [
+        [
+          "Radio Fórmula, 2 de diciembre",
+          "https://www.radioformula.com.mx/politica/norona-impondra-queja-en-morena-contra-alcalde-de-las-choapas-por-cargarle-la-cuenta-no-me-ha-pagado-20261202-0055.html"
+        ],
+        [
+          "El Financiero, 1 de diciembre",
+          "https://www.elfinanciero.com.mx/estados/2026/12/01/alcalde-de-las-choapas-explica-por-que-norona-termino-pagando-su-cuenta-pensaron-que-veniamos-juntos/"
+        ]
+      ],
+      "section": "las-choapas",
+      "date": "2026-12-02",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=uribe-norona-cuenta-2dic2026"
+    },
+    {
       "id": "camino-pueblo-viejo-2dic2026",
       "section": "las-choapas",
       "title": "Restablecen acceso a cinco comunidades rurales de Las Choapas",
@@ -283,7 +328,7 @@
         ]
       ],
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=traslado-alcalde-1dic2026"
     },
     {
@@ -843,7 +888,7 @@
       ],
       "date": "2026-11-30",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=sismo-68-chiapas-30nov2026",
       "sources": [
         [
