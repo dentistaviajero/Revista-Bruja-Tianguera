@@ -45,6 +45,31 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "bruno-presentacion",
+      "section": "magic-kids",
+      "title": "¡Guau! ¿Hace cuánto tiempo dejaste de ser niño?",
+      "summary": "Bruno llega a Magic Kids para ayudarte a conocer el mundo de tus hijos y conectar con su infancia.",
+      "author": "Bruno, el sabueso reportero · Dentista Viajero Odontopediatra",
+      "date": "2026-12-05",
+      "published": true,
+      "url": "/articulo.html?id=bruno-presentacion",
+      "image": "/assets/botones/magic-kids.webp",
+      "body": [
+        "¡Guau, guau! Soy Bruno, un sabueso curioso del Club de Pippo, perteneciente al universo de Dentista Viajero Odontopediatra, donde hemos descubierto que la mejor manera de ganarnos la confianza de un niño es comprender su mundo y convertirnos en sus amigos.",
+        "Ahora llego a Bruja Magazine Lifestyle con Magic Kids, una sección donde te contaré cuáles son los juguetes de moda, qué caricaturas ven tus hijos, cómo funcionan sus videojuegos favoritos y qué contenidos merecen tu atención. Mi misión no es enseñarte a criar, sino ayudarte a conocer, comprender y conectar con tus pequeños.",
+        "¿Recuerdas cuando pedías un Nintendo y te regalaban ropa? ¿O cuando tus papás compraban en algún callejón del centro una supuesta versión de Super Mario Bros que terminaba siendo Las increíbles aventuras de Pancho, el plomero del barrio?",
+        "¡Por mis orejotas! ¿Y aquellas mamás que le decían «Dragons Boys» a Dragon Ball?",
+        "Nuestros padres tenían las mejores intenciones, pero desconocían nuestro mundo. Ahora que somos adultos, entre tantas responsabilidades, nos está pasando lo mismo.",
+        "¿Recuerdas las revistas de Club Nintendo y sus códigos secretos?",
+        "Pues aquí encontrarás algo parecido, pero para papás. Desde cómo fabricar una espada de diamante en Minecraft hasta cómo jugar con las cartas Pokémon de tus hijos, elegir un buen regalo o reconocer contenidos que podrían resultar inapropiados.",
+        "Porque conocer sus gustos no significa comprarles todo, sino encontrar nuevas maneras de acercarte a ellos.",
+        "¡Deja que mi nariz investigue por ti!",
+        "¡Hasta la próxima pista!",
+        "Bruno, el sabueso reportero. Club de Pippo · Dentista Viajero Odontopediatra.",
+        "Magic Kids — Conoce su mundo, conecta con su infancia."
+      ]
+    },
+    {
       "section": "asia-pop",
       "author": "Redacción Bruja Magazine Lifestyle",
       "date": "2026-12-05",
