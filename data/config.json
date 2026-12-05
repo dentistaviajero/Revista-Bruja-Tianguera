@@ -45,6 +45,37 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "bruno-que-estoy-viendo-dic26",
+      "section": "magic-kids",
+      "title": "Mamá, papá… ¿saben realmente qué estoy viendo?",
+      "summary": "Bruno investiga por qué muchos niños prefieren ver a otras personas jugando videojuegos y cómo conocer mejor sus contenidos favoritos.",
+      "author": "Bruno, el sabueso reportero",
+      "date": "2026-12-05",
+      "published": true,
+      "url": "/articulo.html?id=bruno-que-estoy-viendo-dic26",
+      "image": "/assets/botones/magic-kids.webp",
+      "body": [
+        "¡Guau, guau! Hoy salí a investigar cuáles eran las caricaturas favoritas de los pequeños humanos y encontré algo que me dejó con las orejas levantadas: muchos niños prefieren ver a otras personas jugando videojuegos.",
+        "Antes esperábamos toda una semana para ver un nuevo episodio de Dragon Ball. Ahora los niños tienen miles de videos disponibles en cualquier momento. Pero ¿sabemos realmente qué contienen?",
+        "En nuestras conversaciones con pequeños pacientes de Dentista Viajero encontramos algo curioso: varios nos cuentan que, como no tienen determinados videojuegos o sus padres no les permiten jugarlos, se entretienen viendo a otras personas jugar.",
+        "¡Por mis orejotas! Quizá tu hijo no tenga permitido jugar GTA, pero podría estar viendo sus partidas en YouTube.",
+        "¿Qué están viendo?",
+        "Gameplays: grabaciones de personas jugando videojuegos.",
+        "Streamings: transmisiones en directo donde los jugadores pueden interactuar con sus espectadores.",
+        "Shorts: videos breves de bromas, retos, curiosidades y videojuegos.",
+        "Unboxings: personas abriendo juguetes y productos nuevos.",
+        "Animaciones virales: personajes e historias que nacen en internet, no necesariamente dirigidos a niños.",
+        "Algunos contenidos enseñan estrategias, creatividad o conocimientos interesantes. Otros contienen insultos, violencia, publicidad o simplemente ofrecen entretenimiento pasajero.",
+        "El código secreto de Bruno",
+        "Esta noche, en lugar de preguntarle a tu hijo cuánto tiempo lleva utilizando el celular, pregúntale:",
+        "—¿Quién es tu youtuber favorito? ¿Me enseñas uno de sus videos?",
+        "Quizá descubras algo interesante. Quizá encuentres algo que merezca una conversación. Pero, sobre todo, habrás dado un pequeño paso para conocer mejor su mundo.",
+        "¡Deja que mi nariz siga investigando!",
+        "¡Hasta la próxima pista!",
+        "Bruno, el sabueso reportero. Dentista Viajero Odontopediatra · Magic Kids."
+      ]
+    },
+    {
       "id": "bruno-presentacion",
       "section": "magic-kids",
       "title": "¡Guau! ¿Hace cuánto tiempo dejaste de ser niño?",
