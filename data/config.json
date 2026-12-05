@@ -45,6 +45,35 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "agenda-cultural-veracruz-dic26",
+      "section": "cultura",
+      "title": "Veracruz celebra diciembre con música, danza y arte",
+      "summary": "La Universidad Veracruzana y los espacios culturales del estado ofrecen actividades durante diciembre.",
+      "body": [
+        "En Xico, Tlen Huicani y Javier Camarena tienen anunciado un concierto el 5 de diciembre a las 19:00 en la explanada parroquial. El 6 de diciembre Tlen Huicani se presenta en el Teatro del Estado de Xalapa a las 17:00.",
+        "El 9 de diciembre habrá música navideña en la parroquia de San Jerónimo de Coatepec a las 19:00. El 11, la Orquesta Sinfónica de Xalapa y Tlen Huicani actuarán en Tlaqná a las 20:00.",
+        "En el puerto de Veracruz, el 6 de diciembre se anuncia danzón a las 18:00 y una gala folclórica a las 20:00 en el Zócalo. La Pinacoteca Diego Rivera de Xalapa anunció la exposición de Maribel Portela Donde la tierra se eleva, inaugurada el 4 de diciembre según su programación. Consulta disponibilidad y horarios con los recintos."
+      ],
+      "sources": [
+        [
+          "Universidad Veracruzana",
+          "https://www.uv.mx/difusioncultural/general/grupos-artisticos-uv-cerraran-2026-con-mucha-musica-en-xalapa/"
+        ],
+        [
+          "SECVER",
+          "https://www.veracruz.gob.mx/2026/12/02/presenta-la-secver-donde-la-tierra-se-eleva-en-la-pinacoteca-diego-rivera/"
+        ],
+        [
+          "Diario de Xalapa",
+          "https://oem.com.mx/diariodexalapa/cultura/conciertos-danzon-y-exposiciones-gratis-que-hacer-en-veracruz-del-3-al-6-de-diciembre-33415381"
+        ]
+      ],
+      "date": "2026-12-05",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=agenda-cultural-veracruz-dic26"
+    },
+    {
       "id": "dragon-ball-dic26",
       "section": "asia-pop",
       "title": "Dragon Ball Z vuelve a reunir a sus aficionados",
@@ -60,7 +89,7 @@
       ],
       "date": "2026-12-05",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=dragon-ball-dic26"
     },
     {
@@ -79,7 +108,7 @@
       ],
       "date": "2026-12-05",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=roblox-estudiantes-dic26"
     },
     {
