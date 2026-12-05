@@ -71,7 +71,41 @@
           "https://www.archivecenter.net/kaitArchive/attach/190000/198705/20261125082144967.pdf#page=49"
         ]
       ],
-      "url": "/articulo.html?id=doramas-favoritos-dic26"
+      "url": "/articulo.html?id=doramas-favoritos-dic26",
+      "image": "/assets/dorama-si-la-vida-te-da-mandarinas.webp",
+      "image_caption": "Cartel promocional con marca Netflix; procedencia exacta pendiente.",
+      "inline_images": [
+        {
+          "src": "/assets/dorama-juego-del-calamar.webp",
+          "after_paragraph": 2,
+          "alt": "juego del calamar",
+          "caption": "Cartel promocional. Netflix, referencia. Procedencia exacta y permisos pendientes."
+        },
+        {
+          "src": "/assets/dorama-si-la-vida-te-da-mandarinas.webp",
+          "after_paragraph": 3,
+          "alt": "si la vida te da mandarinas",
+          "caption": "Cartel promocional. Netflix, referencia. Procedencia exacta y permisos pendientes."
+        },
+        {
+          "src": "/assets/dorama-bon-appetit-your-majesty.webp",
+          "after_paragraph": 4,
+          "alt": "bon appetit your majesty",
+          "caption": "Cartel promocional. Netflix, referencia. Procedencia exacta y permisos pendientes."
+        },
+        {
+          "src": "/assets/dorama-reina-de-las-lagrimas.webp",
+          "after_paragraph": 5,
+          "alt": "reina de las lagrimas",
+          "caption": "Cartel promocional. Netflix, referencia. Procedencia exacta y permisos pendientes."
+        },
+        {
+          "src": "/assets/dorama-aterrizaje-de-emergencia.webp",
+          "after_paragraph": 6,
+          "alt": "aterrizaje de emergencia",
+          "caption": "Cartel promocional. CJ ENM / Studio Dragon, referencia. Procedencia exacta y permisos pendientes."
+        }
+      ]
     },
     {
       "section": "asia-pop",
@@ -124,7 +158,37 @@
         [
           "Oricon News",
           "https://www.oricon-group.com/news/6629/"
+        ],
+        [
+          "Portal oficial del anime",
+          "https://kusuriyanohitorigoto.jp/"
+        ],
+        [
+          "Galería oficial",
+          "https://kusuriyanohitorigoto.jp/season2/gallery/seasonvisual.php"
         ]
+      ],
+      "image": "/assets/los-diarios-de-la-boticaria.webp",
+      "image_caption": "Ilustración de Kusuriya no Hitorigoto; galería oficial del anime. Derechos de sus respectivos titulares.",
+      "inline_images": [
+        {
+          "src": "/assets/los-diarios-de-la-boticaria-escena.webp",
+          "after_paragraph": 2,
+          "alt": "escena",
+          "caption": "Escena del anime; procedencia exacta pendiente."
+        },
+        {
+          "src": "/assets/los-diarios-de-la-boticaria-temporada-3.webp",
+          "after_paragraph": 4,
+          "alt": "temporada-3",
+          "caption": "Cartel de la tercera temporada; portal oficial del anime."
+        },
+        {
+          "src": "/assets/los-diarios-de-la-boticaria-pelicula.webp",
+          "after_paragraph": 4,
+          "alt": "pelicula",
+          "caption": "Cartel cinematográfico; portal oficial de referencia."
+        }
       ]
     },
     {
