@@ -45,6 +45,62 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "asia-pop",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "date": "2026-12-05",
+      "published": true,
+      "id": "doramas-favoritos-dic26",
+      "title": "Cinco doramas favoritos del público para disfrutar en Netflix",
+      "summary": "Una encuesta internacional revela las preferencias de los aficionados a las series coreanas.",
+      "body": [
+        "La Overseas Hallyu Survey 2026, realizada entre 27,400 consumidores de cultura coreana de 30 regiones, recoge las preferencias de 2025. Los porcentajes siguientes corresponden a respuestas sobre el drama favorito, no a reproducciones ni calificaciones.",
+        "1. El juego del calamar (12.4%): suspenso y crítica social en una competencia extrema.",
+        "2. Si la vida te da mandarinas... (4.6%): amor y vida familiar en Jeju. En México alcanzó 10.1% de preferencia.",
+        "3. Bon Appétit, Your Majesty (2.1%): gastronomía, fantasía y romance histórico.",
+        "3. La reina de las lágrimas (2.1%): una pareja afronta una crisis matrimonial.",
+        "4. Aterrizaje de emergencia en tu corazón (1.7%): un romance entre dos personas de países enfrentados.",
+        "La disponibilidad en Netflix puede variar. ¿Cuál es tu favorito?"
+      ],
+      "sources": [
+        [
+          "Ministerio de Cultura de Corea",
+          "https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=622"
+        ],
+        [
+          "Overseas Hallyu Survey 2026",
+          "https://www.archivecenter.net/kaitArchive/attach/190000/198705/20261125082144967.pdf#page=49"
+        ]
+      ],
+      "url": "/articulo.html?id=doramas-favoritos-dic26"
+    },
+    {
+      "section": "asia-pop",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "date": "2026-12-05",
+      "published": true,
+      "id": "one-piece-doble-aventura-dic26",
+      "title": "One Piece: dos aventuras regresan a los cines mexicanos",
+      "summary": "El 10 de diciembre llega una doble función de películas clásicas y dos cortometrajes.",
+      "body": [
+        "Los Sombreros de Paja regresan a la pantalla grande. Cinemex anuncia el estreno mexicano de One Piece: Doble Aventura para el 10 de diciembre de 2026.",
+        "Aventura en la Isla Espiral (2001) sigue a Luffy y sus compañeros en la búsqueda de su barco y el rescate de Nami.",
+        "El Reino de Chopper en la Isla de los Animales Raros (2002) lleva al pequeño reno a una isla donde los animales hablan y lo consideran su rey.",
+        "La función incluye dos cortometrajes de fútbol y béisbol. Ambas películas fueron dirigidas por Junji Shimizu.",
+        "Cinemex anuncia 125 minutos de duración, versiones dobladas y subtituladas y distribución de Corazón Films. La cartelera de nuestra región aún no está confirmada."
+      ],
+      "sources": [
+        [
+          "Cinemex",
+          "https://cinemex.com/proximamente/4673/one-piece-doble-aventura"
+        ],
+        [
+          "ANMTV",
+          "https://www.anmtvla.com/2026/11/one-piece-doble-aventura-dos-pelicula.html?m=0"
+        ]
+      ],
+      "url": "/articulo.html?id=one-piece-doble-aventura-dic26"
+    },
+    {
       "id": "diarios-boticaria-dic26",
       "section": "asia-pop",
       "title": "Los diarios de la boticaria: inteligencia, medicina y misterio",
