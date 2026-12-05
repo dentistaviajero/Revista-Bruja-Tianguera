@@ -163,7 +163,8 @@
         "En invierno representó a Guaymas, Mazatlán y Los Mochis, con 71 jonrones y 243 carreras producidas. En 1966-1967 consiguió 27 dobles con Guaymas.",
         "Ingresó al Salón de la Fama en 1984. Falleció el 24 de septiembre de 2005.",
         "En Bruja Magazine Lifestyle queremos acercar a las nuevas generaciones a la historia deportiva de su comunidad. Las Choapas es tierra de talento y personajes extraordinarios.",
-        "¿Conociste a Miguel Becerril? Invitamos a nuestros lectores a compartir fotografías, recuerdos y testimonios para preservar la memoria histórica de Las Choapas."
+        "¿Conociste a Miguel Becerril? Invitamos a nuestros lectores a compartir fotografías, recuerdos y testimonios para preservar la memoria histórica de Las Choapas.",
+        "Fotografía histórica complementaria: Salón de la Fama del Beisbol Mexicano, publicación conmemorativa de 2022. Autor fotográfico no identificado."
       ],
       "sources": [
         [
@@ -186,7 +187,10 @@
       "date": "2026-12-05",
       "author": "Redacción Bruja Magazine Lifestyle",
       "published": true,
-      "url": "/articulo.html?id=becerril-perfil-dic26"
+      "url": "/articulo.html?id=becerril-perfil-dic26",
+      "image": "/assets/Screenshot_2026-12-05-07-23-23-733_com.openai.chatgpt-edit.jpg",
+      "image_caption": "Fuente: Salón de la Fama del Beisbol Mexicano, publicación conmemorativa de 2020. Autor fotográfico no identificado.",
+      "media_url": "https://brujarevista.pages.dev/assets/Screenshot_2026-12-05-07-23-50-461_com.openai.chatgpt-edit.jpg"
     },
     {
       "id": "cuadra-navidad-dic26",
