@@ -45,6 +45,90 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "dengue-veracruz-4dic2026",
+      "title": "Veracruz registra menos casos de dengue que en el mismo periodo de 2025",
+      "summary": "Medios estatales reportan 1,594 casos confirmados y cinco defunciones en el corte epidemiológico 47.",
+      "body": [
+        "Formato Siete y Meganoticias publicaron el 4 de diciembre cifras atribuidas al panorama epidemiológico federal. En el periodo comparable de 2025 se habían registrado 2,623 casos.",
+        "La disminución no elimina la necesidad de prevenir criaderos de mosquitos. El documento federal original queda pendiente de consulta."
+      ],
+      "sources": [
+        [
+          "Formato Siete, 4 de diciembre",
+          "https://formato7.com/2026/12/04/veracruz-suma-5-muertes-y-1594-casos-casos-de-dengue/"
+        ],
+        [
+          "Luis Felipe Ruiz Palacios, Meganoticias",
+          "https://www.meganoticias.mx/veracruz/noticia/dengue-en-veracruz-confirman-1594-casos-y-cinco-defunciones-en-2026/795173"
+        ]
+      ],
+      "section": "veracruz",
+      "date": "2026-12-04",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=dengue-veracruz-4dic2026"
+    },
+    {
+      "id": "taxi-volcadura-coatza-4dic2026",
+      "title": "Conductor de taxi resulta lesionado en choque en Puerto México",
+      "summary": "Un accidente en Coatzacoalcos motivó el traslado del taxista a un hospital.",
+      "body": [
+        "N+ informó que el taxi volcó tras una colisión con una camioneta en el cruce de Bellavista y Constitución. Personal de tránsito acudió para atender el incidente.",
+        "La responsabilidad definitiva y la evolución clínica del conductor no están confirmadas."
+      ],
+      "sources": [
+        [
+          "Redacción N+, 4 de diciembre",
+          "https://www.nmas.com.mx/veracruz/seguridad/accidentes/taxi-termina-volcado-tras-ser-impactado-por-camioneta-en-coatzacoalcos/"
+        ]
+      ],
+      "section": "coatzacoalcos",
+      "date": "2026-12-04",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=taxi-volcadura-coatza-4dic2026"
+    },
+    {
+      "id": "orfis-coatza-3dic2026",
+      "title": "Coatzacoalcos recibe capacitación municipal sobre rendición de cuentas",
+      "summary": "El Ayuntamiento informó de una jornada de capacitación del ORFIS.",
+      "body": [
+        "El comunicado municipal 0469 del 3 de diciembre da cuenta de una actividad de capacitación orientada a fortalecer la rendición de cuentas de los municipios.",
+        "La realización de la jornada no equivale a una certificación de cumplimiento de las obligaciones de fiscalización."
+      ],
+      "sources": [
+        [
+          "Ayuntamiento de Coatzacoalcos, comunicado 0469",
+          "https://coatzacoalcos.gob.mx/comunicados_prensa/coatzacoalcos-alberga-jornada-de-capacitacion-del-orfis-para-fortalecer-la-rendicion-de-cuentas-municipales/"
+        ]
+      ],
+      "section": "coatzacoalcos",
+      "date": "2026-12-03",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=orfis-coatza-3dic2026"
+    },
+    {
+      "id": "crit-minatitlan-calendario-3dic2026",
+      "title": "CRIT de Minatitlán anuncia calendario previsto de atención para 2027",
+      "summary": "El registro de familias se prevé para agosto y la apertura para octubre.",
+      "body": [
+        "Diario del Istmo informó el 3 de diciembre que el proyecto contempla valoraciones médicas en septiembre de 2027, después de una etapa de registro en agosto.",
+        "El calendario constituye una novedad respecto a la preparación del terreno. Las fechas son previsiones y deben confirmarse con la institución antes de realizar trámites."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo, 3 de diciembre",
+          "https://diariodelistmo.com/estatal/crit-de-minatitlan-abrira-en-2027-asi-sera-el-acceso-a-terapias-y-atencion-especializada-20261203-0076.html"
+        ]
+      ],
+      "section": "sureste",
+      "date": "2026-12-03",
+      "author": "Redacción Bruja Tiangüera",
+      "published": true,
+      "url": "/articulo.html?id=crit-minatitlan-calendario-3dic2026"
+    },
+    {
       "id": "uribe-helicoptero-2dic2026",
       "title": "Traslado en helicóptero del alcalde de Las Choapas genera preguntas",
       "summary": "El edil explicó que tenía compromisos coincidentes; quedan preguntas sobre el financiamiento del viaje.",
@@ -566,7 +650,7 @@
       ],
       "date": "2026-11-29",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=quetzalli-digital-30nov",
       "sources": [
         [
@@ -1024,7 +1108,7 @@
         ]
       ],
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=artesanas-finabien-acayucan"
     },
     {
@@ -1088,7 +1172,7 @@
         ]
       ],
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=nuevo-frente-frio-30nov"
     },
     {
@@ -1198,7 +1282,7 @@
           "https://diariodelistmo.com/coatzacoalcos/coatzacoalcos-acumula-mil-36-casos-notificados-de-dengue-y-173-confirmados-20261126-0034.html"
         ]
       ],
-      "published": true,
+      "published": false,
       "author": "Redacción Bruja Tiangüera",
       "url": "/articulo.html?id=dengue-coatza"
     },
