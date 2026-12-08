@@ -45,6 +45,120 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "sureste",
+      "id": "mina-caminos-7dic2026",
+      "title": "Comunidades rurales de Minatitlán plantean necesidades de caminos",
+      "summary": "Representantes comunitarios solicitaron rehabilitación de caminos, puentes y cunetas, incluyendo el tramo El Valedor–El Chiflido. La reunión no equivale a obras concluidas.",
+      "date": "2026-12-07",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=mina-caminos-7dic2026",
+      "body": [
+        "Representantes comunitarios solicitaron rehabilitación de caminos, puentes y cunetas, incluyendo el tramo El Valedor–El Chiflido. La reunión no equivale a obras concluidas."
+      ],
+      "sources": [
+        [
+          "El Diario de Minatitlán",
+          "https://eldiariodeminatitlan.com.mx/2026/12/07/alcalde-dialoga-y-busca-soluciones-para-la-zona-rural/"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "mina-drenaje-7dic2026",
+      "title": "Minatitlán realiza reparaciones de agua potable y drenaje",
+      "summary": "Se reportaron trabajos en las colonias Centro, Miguel Hidalgo y Petrolera para atender necesidades de infraestructura hidráulica y sanitaria.",
+      "date": "2026-12-07",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=mina-drenaje-7dic2026",
+      "body": [
+        "Se reportaron trabajos en las colonias Centro, Miguel Hidalgo y Petrolera para atender necesidades de infraestructura hidráulica y sanitaria."
+      ],
+      "sources": [
+        [
+          "El Diario de Minatitlán · Angélica Joaquín",
+          "https://eldiariodeminatitlan.com.mx/2026/12/07/atienden-fugas-de-drenaje-y-agua-potable/"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "gas-lp-6dic2026",
+      "title": "Actualizan precios máximos del gas LP en el sur de Veracruz",
+      "summary": "Las tarifas reportadas para la región corresponden al periodo del 6 al 12 de diciembre; consulta el precio aplicable a tu municipio en la fuente.",
+      "date": "2026-12-06",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=gas-lp-6dic2026",
+      "body": [
+        "Las tarifas reportadas para la región corresponden al periodo del 6 al 12 de diciembre; consulta el precio aplicable a tu municipio en la fuente."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/estatal/sube-el-precio-del-gas-lp-en-coatzacoalcos-y-la-zona-sur-de-veracruz-asi-costara-del-6-al-12-de-diciembre-20261206-0010.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "frente11-7dic2026",
+      "title": "Prevén lluvias en Veracruz por el frente frío 11",
+      "summary": "La cobertura meteorológica anticipa precipitaciones para el 8 y 9 de diciembre. Conviene consultar los avisos vigentes de Protección Civil antes de viajar.",
+      "date": "2026-12-07",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=frente11-7dic2026",
+      "body": [
+        "La cobertura meteorológica anticipa precipitaciones para el 8 y 9 de diciembre. Conviene consultar los avisos vigentes de Protección Civil antes de viajar."
+      ],
+      "sources": [
+        [
+          "Imagen de Veracruz · Lexi Mendez",
+          "https://imagendeveracruz.mx/estado/en-estos-municipios-de-veracruz-impactaran-lluvias-este-martes-8-y-miercoles-9-de-diciembre-por-frente-frio-11-20261207-0095.html"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "peregrinaciones-7dic2026",
+      "title": "Trabajadores y comerciantes preparan peregrinaciones guadalupanas",
+      "summary": "Grupos de trabajadores petroleros, telefonistas y comerciantes participarán en las actividades religiosas de esta semana en el centro de Coatzacoalcos.",
+      "date": "2026-12-07",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=peregrinaciones-7dic2026",
+      "body": [
+        "Grupos de trabajadores petroleros, telefonistas y comerciantes participarán en las actividades religiosas de esta semana en el centro de Coatzacoalcos."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/trabajadores-petroleros-telefonistas-y-comerciantes-participan-en-peregrinaciones-guadalupanas-20261207-0071.html"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
+      "id": "nacimiento-taxi-6dic2026",
+      "title": "Protección Civil auxilia a madre y bebé tras nacimiento en un taxi",
+      "summary": "El personal de emergencias atendió a ambos y los trasladó al hospital Doctor Pedro Coronel Pérez.",
+      "date": "2026-12-06",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=nacimiento-taxi-6dic2026",
+      "body": [
+        "El personal de emergencias atendió a ambos y los trasladó al hospital Doctor Pedro Coronel Pérez."
+      ],
+      "sources": [
+        [
+          "Más Noticias · Tonantzin Zapata",
+          "https://www.masnoticias.mx/bebe-nace-a-bordo-de-un-taxi-en-las-choapas/"
+        ]
+      ]
+    },
+    {
       "id": "cronica-navidad-dentista-viajero-dic26",
       "section": "las-choapas",
       "title": "La noche en que la magia de la Navidad envolvió a Las Choapas",
@@ -614,7 +728,7 @@
       "summary": "La rehabilitación de un tramo cercano al ejido Pueblo Viejo permitió recuperar la circulación vehicular.",
       "date": "2026-12-02",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=camino-pueblo-viejo-2dic2026",
       "body": [
         "Cinco comunidades rurales recuperaron su conexión por carretera después de una interrupción registrada desde la noche del lunes, informó Alfredo Santiago Hernández en Diario del Istmo el 2 de diciembre.",
@@ -724,7 +838,7 @@
       ],
       "date": "2026-12-01",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=krem-seguimiento-1dic"
     },
     {
@@ -872,7 +986,7 @@
         ]
       ],
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=informe-coatza-1dic2026"
     },
     {
@@ -1046,7 +1160,7 @@
       ],
       "date": "2026-11-29",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=bachilleratos-tabasco-29nov",
       "sources": [
         [
@@ -1066,7 +1180,7 @@
       ],
       "date": "2026-11-30",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=tres-frentes-30nov",
       "sources": [
         [
@@ -1287,7 +1401,7 @@
       ],
       "date": "2026-11-28",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=fil-40-2026",
       "sources": [
         [
@@ -1347,7 +1461,7 @@
       ],
       "date": "2026-11-30",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=lluvias-sur-30nov",
       "sources": [
         [
@@ -1367,7 +1481,7 @@
       ],
       "date": "2026-11-30",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=protocolos-sismo-30nov",
       "sources": [
         [
@@ -1387,7 +1501,7 @@
       ],
       "date": "2026-11-30",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=norte-30nov",
       "sources": [
         [
@@ -2402,7 +2516,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=agenda-fin-semana-26nov2026"
     },
     {
@@ -2518,7 +2632,7 @@
       ],
       "date": "2026-11-26",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=agenda-diciembre-26nov2026"
     },
     {
@@ -3039,7 +3153,7 @@
       "summary": "Desde su llegada a la televisión hasta las nuevas plataformas, Goku y sus amigos siguen reuniendo a públicos de distintas edades.",
       "date": "2026-11-24",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=dragon-ball-generaciones",
       "body": [
         "Dragon Ball comenzó como manga de Akira Toriyama en 1984 y llegó al anime televisivo en 1986. Lo que parecía una aventura de artes marciales y fantasía se transformó en una de las franquicias japonesas más reconocibles del mundo.",
