@@ -45,6 +45,46 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "bruno-roblox-conoce-su-mundo",
+      "section": "magic-kids",
+      "title": "Mamá, papá… ¿qué es Roblox?",
+      "summary": "Bruno explora los juegos populares de Roblox y qué conviene revisar antes de permitirlos.",
+      "author": "Bruno, el sabueso reportero",
+      "date": "2026-12-08",
+      "published": true,
+      "url": "/articulo.html?id=bruno-roblox-conoce-su-mundo",
+      "body": [
+        "¡Guau, guau! Roblox no es un solo videojuego: es una plataforma de experiencias creadas por usuarios y desarrolladores. Muchas son gratuitas, aunque ofrecen compras con Robux, su moneda virtual.",
+        "Entre los títulos populares encontramos Adopt Me!: cuidar mascotas e intercambiarlas (vigila compras y engaños); Brookhaven: representar personajes en una ciudad (vigila el contacto con desconocidos); Blox Fruits: explorar islas y combatir (revisa violencia); Pet Simulator 99: coleccionar mascotas (vigila gastos); Steal An Egg: conseguir huevos y competir (vigila frustración y compras); y 99 Nights in the Forest: sobrevivir en un bosque (contiene terror y combate). La popularidad cambia constantemente.",
+        "Adopt Me! tiene clasificación mínima según la ficha consultada. Para los demás, revisa la clasificación vigente antes de autorizar el acceso: estas advertencias no son edades oficiales. Los juegos de terror pueden no ser adecuados para pequeños sensibles.",
+        "¡Por mis orejotas! El chat de voz puede exponer a insultos, acoso o solicitudes de datos personales. No hace falta activarlo para jugar juntos. Enseña a tu hijo a bloquear, denunciar y acudir a ti si algo le incomoda.",
+        "No todos los juegos tienen la misma calidad ni son educativos. Tampoco tienen que serlo para divertirnos. Conoce cada experiencia antes de decidir.",
+        "Consulta las fichas en https://www.roblox.com/discover y la información familiar en https://www.roblox.com/families .",
+        "¡Hasta la próxima pista! Bruno, el sabueso reportero del Club de Pippo."
+      ]
+    },
+    {
+      "id": "bruno-roblox-primeros-pasos",
+      "section": "magic-kids",
+      "title": "Mamá, papá… ¡aprendamos a jugar Roblox!",
+      "summary": "Entrena tus movimientos, aprende a leer las fichas de los juegos y configura los permisos de tus hijos.",
+      "author": "Bruno, el sabueso reportero",
+      "date": "2026-12-08",
+      "published": true,
+      "url": "/articulo.html?id=bruno-roblox-primeros-pasos",
+      "body": [
+        "¡Guau! Antes de invitar a tu pequeño a jugar, instala Roblox y crea tu propia cuenta con tu edad real. Practiquemos unos minutos para que tu hijo no tenga que enseñarte todo desde cero.",
+        "En computadora: W avanza, S retrocede, A y D desplazan a los lados; espacio salta. Mantén pulsado el botón derecho del ratón y muévelo para girar la cámara. La rueda acerca o aleja la vista y Esc abre el menú.",
+        "En celular: mueve el círculo virtual izquierdo para caminar, desliza el dedo por la zona derecha para girar la cámara y pulsa el botón de salto. Los controles adicionales dependen de cada juego.",
+        "Tu entrenamiento: camina, gira, salta un obstáculo y practica mover la cámara mientras avanzas. Después agrega a tu hijo como conexión y únete a su partida si sus permisos lo permiten.",
+        "Antes de jugar: busca el título y toca su ficha sin pulsar Jugar. Lee la descripción, el creador y la clasificación de madurez y sus descriptores. Mínima, leve y moderada indican contenidos de intensidad creciente; las experiencias restringidas son para adultos. Revisa también los requisitos de edad que muestra la ficha. Las valoraciones y la popularidad no garantizan seguridad.",
+        "Control parental: desde la cuenta de tu hijo abre Configuración > Controles parentales y sigue la opción para vincular una cuenta de padre o tutor. Completa la verificación de edad solicitada. Desde tu cuenta vinculada selecciona al menor y abre Restricciones de contenido para ajustar la madurez permitida.",
+        "Para bloquear un juego concreto, busca Experiencias bloqueadas dentro de las restricciones, pulsa añadir, busca el título y confirma. Revisa también comunicación, chat de voz, gastos y tiempo de pantalla. Los nombres de los menús y permisos pueden variar según edad, región y versión.",
+        "Consulta la guía oficial en https://www.roblox.com/families .",
+        "¡Misión cumplida! Ahora pídele a tu hijo que te invite a su aventura favorita. Bruno, el sabueso reportero del Club de Pippo."
+      ]
+    },
+    {
       "section": "sureste",
       "id": "mina-caminos-7dic2026",
       "title": "Comunidades rurales de Minatitlán plantean necesidades de caminos",
