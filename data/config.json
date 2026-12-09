@@ -45,6 +45,120 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "las-choapas",
+      "id": "arroyo-control-8dic26",
+      "title": "Retiran lirio acuático del arroyo El Control",
+      "summary": "El municipio realiza labores de limpieza para facilitar el flujo del agua y prevenir obstrucciones.",
+      "date": "2026-12-08",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=arroyo-control-8dic26",
+      "body": [
+        "El municipio realiza labores de limpieza para facilitar el flujo del agua y prevenir obstrucciones."
+      ],
+      "sources": [
+        [
+          "Sureste Sur",
+          "https://surestesur.com/realizan-limpieza-y-retiro-de-lirio-acuatico-en-el-arroyo-el-control-en-las-choapas"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "cine-bibliotecas-8dic26",
+      "title": "Cinco bibliotecas ofrecerán cine navideño gratuito",
+      "summary": "Las funciones familiares se realizarán del 9 al 11 de diciembre. Consulta las sedes y horarios en el comunicado municipal.",
+      "date": "2026-12-08",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cine-bibliotecas-8dic26",
+      "body": [
+        "Las funciones familiares se realizarán del 9 al 11 de diciembre. Consulta las sedes y horarios en el comunicado municipal."
+      ],
+      "sources": [
+        [
+          "Ayuntamiento de Coatzacoalcos",
+          "https://coatzacoalcos.gob.mx/comunicados_prensa/llega-cine-infantil-en-tu-biblioteca-con-funciones-navidenas-gratuitas-en-coatzacoalcos/"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "ficmar-7dic26",
+      "title": "Festival de Cine del Mar reúne a más de tres mil asistentes",
+      "summary": "El encuentro celebrado del 2 al 5 de diciembre presentó 27 producciones, talleres y conferencias, según el Ayuntamiento.",
+      "date": "2026-12-07",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=ficmar-7dic26",
+      "body": [
+        "El encuentro celebrado del 2 al 5 de diciembre presentó 27 producciones, talleres y conferencias, según el Ayuntamiento."
+      ],
+      "sources": [
+        [
+          "Ayuntamiento de Coatzacoalcos",
+          "https://coatzacoalcos.gob.mx/comunicados_prensa/hace-historia-en-coatzacoalcos-el-primer-festival-internacional-de-cine-del-mar/"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "mercado-mina-8dic26",
+      "title": "Locatarios buscan reactivar el mercado Miguel Hidalgo de Minatitlán",
+      "summary": "La representación de comerciantes propone mejorar el inmueble y aprovechar espacios comerciales desocupados.",
+      "date": "2026-12-08",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=mercado-mina-8dic26",
+      "body": [
+        "La representación de comerciantes propone mejorar el inmueble y aprovechar espacios comerciales desocupados."
+      ],
+      "sources": [
+        [
+          "Sureste Sur · Omar Vázquez",
+          "https://surestesur.com/buscan-reactivar-el-mercado-miguel-hidalgo-con-mejoras-y-nuevos-espacios-comerciales"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "deportiva-nanchital-8dic26",
+      "title": "Rehabilitan unidad deportiva de Guadalupe Tepeyac en Nanchital",
+      "summary": "La obra cuenta con una inversión aproximada de seis millones de pesos y registra 30% de avance, según el representante del Corredor Interoceánico citado por el medio.",
+      "date": "2026-12-08",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=deportiva-nanchital-8dic26",
+      "body": [
+        "La obra cuenta con una inversión aproximada de seis millones de pesos y registra 30% de avance, según el representante del Corredor Interoceánico citado por el medio."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · Areliz Sosa Arredonda",
+          "https://diariodelistmo.com/estatal/corredor-interoceanico-invierte-6-millones-de-pesos-en-unidad-deportiva-de-nanchital-20261208-0048.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "boletin-pc-8dic26",
+      "title": "Protección Civil prevé lluvias en el sur de Veracruz",
+      "summary": "El boletín de las 09:00 del 8 de diciembre señala mayores acumulados probables en Los Tuxtlas y las cuencas del Coatzacoalcos al Tonalá. Consultar la Alerta Gris vigente.",
+      "date": "2026-12-08",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=boletin-pc-8dic26",
+      "body": [
+        "El boletín de las 09:00 del 8 de diciembre señala mayores acumulados probables en Los Tuxtlas y las cuencas del Coatzacoalcos al Tonalá. Consultar la Alerta Gris vigente."
+      ],
+      "sources": [
+        [
+          "Protección Civil Veracruz",
+          "https://www.veracruz.gob.mx/proteccioncivil/wp-content/uploads/sites/5/2026/12/BMM_08122026-1.pdf"
+        ]
+      ]
+    },
+    {
       "id": "bruno-roblox-conoce-su-mundo",
       "section": "magic-kids",
       "title": "Mamá, papá… ¿qué es Roblox?",
@@ -693,7 +807,7 @@
       "section": "coatzacoalcos",
       "date": "2026-12-03",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=orfis-coatza-3dic2026"
     },
     {
@@ -758,7 +872,7 @@
       "section": "las-choapas",
       "date": "2026-12-02",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=uribe-norona-cuenta-2dic2026"
     },
     {
@@ -916,7 +1030,7 @@
       ],
       "date": "2026-12-02",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=caseta-2dic"
     },
     {
@@ -935,7 +1049,7 @@
       ],
       "date": "2026-12-02",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=nochebuenas-2dic"
     },
     {
@@ -1040,7 +1154,7 @@
       ],
       "date": "2026-11-30",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=peajes-sur-30nov2026",
       "sources": [
         [
@@ -1064,7 +1178,7 @@
       ],
       "date": "2026-11-30",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=desfile-realizado-agua-dulce-30nov",
       "sources": [
         [
