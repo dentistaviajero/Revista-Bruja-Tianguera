@@ -46,6 +46,139 @@
   "editorial_articles": [
     {
       "section": "las-choapas",
+      "id": "mapaches-profepa-10dic26",
+      "date": "2026-12-10",
+      "title": "Profepa recibe denuncia por presunta venta de mapaches",
+      "summary": "La oficina estatal recibió el reporte difundido por Huellas D’amore. Según Más Noticias, todavía no se confirma una inspección ni el paradero de los animales.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=mapaches-profepa-10dic26",
+      "body": [
+        "La oficina estatal recibió el reporte difundido por Huellas D’amore. Según Más Noticias, todavía no se confirma una inspección ni el paradero de los animales."
+      ],
+      "sources": [
+        [
+          "Más Noticias · Enrique Burgos",
+          "https://www.masnoticias.mx/profepa-investigara-presunta-venta-de-crias-de-mapache-en-las-choapas/"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
+      "id": "vigilancia-escolar-10dic26",
+      "date": "2026-12-10",
+      "title": "Familias organizan vigilancia escolar durante vacaciones",
+      "summary": "El supervisor de la zona 19 informó de acuerdos para contratar vigilancia en secundarias técnicas de varios municipios, entre ellos Las Choapas.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=vigilancia-escolar-10dic26",
+      "body": [
+        "El supervisor de la zona 19 informó de acuerdos para contratar vigilancia en secundarias técnicas de varios municipios, entre ellos Las Choapas."
+      ],
+      "sources": [
+        [
+          "Foro Coatza",
+          "https://forocoatza.com/noticias-locales/contrataran-vigilantes-para-evitar-robos-en-secundarias-tecnicas-durante-las-vacaciones/"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "carritos-malecón-10dic26",
+      "date": "2026-12-10",
+      "title": "Entregan 12 carritos a vendedores de cocos del malecón",
+      "summary": "El Ayuntamiento informó que entregó nuevas unidades de trabajo a comerciantes del malecón como primera etapa de renovación de imagen urbana.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=carritos-malecón-10dic26",
+      "body": [
+        "El Ayuntamiento informó que entregó nuevas unidades de trabajo a comerciantes del malecón como primera etapa de renovación de imagen urbana."
+      ],
+      "sources": [
+        [
+          "Ayuntamiento de Coatzacoalcos",
+          "https://coatzacoalcos.gob.mx/comunicados_prensa/da-pedro-miguel-rosaldo-impulso-historico-a-coqueros-del-malecon-con-la-entrega-de-12-nuevos-carritos/"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "feria-ganadera-mina-10dic26",
+      "date": "2026-12-10",
+      "title": "Minatitlán celebra su feria ganadera del Bicentenario",
+      "summary": "La exposición se realiza del 10 al 13 de diciembre en el Polideportivo Hidalgo. El medio local informa que el acceso y los conciertos son gratuitos.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=feria-ganadera-mina-10dic26",
+      "body": [
+        "La exposición se realiza del 10 al 13 de diciembre en el Polideportivo Hidalgo. El medio local informa que el acceso y los conciertos son gratuitos."
+      ],
+      "sources": [
+        [
+          "El Diario de Minatitlán",
+          "https://eldiariodeminatitlan.com.mx/2026/12/10/minatitlan-inaugura-la-expo-feria-ganadera-del-bicentenario/"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "reforma-inmobiliaria-10dic26",
+      "date": "2026-12-10",
+      "title": "Congreso aprueba reformas a la legislación inmobiliaria",
+      "summary": "El dictamen recibió 36 votos favorables e incorpora datos para verificar licencias y certificaciones en el padrón de prestadores de servicios inmobiliarios.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=reforma-inmobiliaria-10dic26",
+      "body": [
+        "El dictamen recibió 36 votos favorables e incorpora datos para verificar licencias y certificaciones en el padrón de prestadores de servicios inmobiliarios."
+      ],
+      "sources": [
+        [
+          "El Diario de Minatitlán",
+          "https://eldiariodeminatitlan.com.mx/2026/12/10/congreso-a-favor-de-reformas-en-materia-inmobiliaria/"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "smn-frente11-11dic26",
+      "date": "2026-12-11",
+      "title": "SMN advierte lluvias intensas en Veracruz y Tabasco este viernes",
+      "summary": "El aviso 689 de las 06:00 prevé precipitaciones intensas en zonas de ambos estados y viento del norte fuerte a intenso en el litoral del Golfo. Evita cruzar zonas inundadas y consulta avisos oficiales antes de viajar. El pronóstico no confirma cierres de carreteras.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=smn-frente11-11dic26",
+      "body": [
+        "El aviso 689 de las 06:00 prevé precipitaciones intensas en zonas de ambos estados y viento del norte fuerte a intenso en el litoral del Golfo. Evita cruzar zonas inundadas y consulta avisos oficiales antes de viajar. El pronóstico no confirma cierres de carreteras."
+      ],
+      "sources": [
+        [
+          "SMN / Conagua",
+          "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "pensiones-iniciativa-10dic26",
+      "date": "2026-12-10",
+      "title": "Proponen reforzar normas contra evasión de pensiones alimenticias",
+      "summary": "La diputada Naomi Santos presentó una iniciativa para precisar conductas de simulación de insolvencia. Se trata de una propuesta, no de una reforma ya vigente.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=pensiones-iniciativa-10dic26",
+      "body": [
+        "La diputada Naomi Santos presentó una iniciativa para precisar conductas de simulación de insolvencia. Se trata de una propuesta, no de una reforma ya vigente."
+      ],
+      "sources": [
+        [
+          "El Diario de Minatitlán",
+          "https://eldiariodeminatitlan.com.mx/2026/12/10/la-infancia-no-puede-ponerse-en-pausa/"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
       "id": "arroyo-control-8dic26",
       "title": "Retiran lirio acuático del arroyo El Control",
       "summary": "El municipio realiza labores de limpieza para facilitar el flujo del agua y prevenir obstrucciones.",
@@ -243,7 +376,7 @@
       "summary": "Las tarifas reportadas para la región corresponden al periodo del 6 al 12 de diciembre; consulta el precio aplicable a tu municipio en la fuente.",
       "date": "2026-12-06",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=gas-lp-6dic2026",
       "body": [
         "Las tarifas reportadas para la región corresponden al periodo del 6 al 12 de diciembre; consulta el precio aplicable a tu municipio en la fuente."
@@ -253,7 +386,8 @@
           "Diario del Istmo",
           "https://diariodelistmo.com/estatal/sube-el-precio-del-gas-lp-en-coatzacoalcos-y-la-zona-sur-de-veracruz-asi-costara-del-6-al-12-de-diciembre-20261206-0010.html"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-11T12:18:33Z"
     },
     {
       "section": "veracruz",
@@ -767,8 +901,9 @@
       "section": "veracruz",
       "date": "2026-12-04",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
-      "url": "/articulo.html?id=dengue-veracruz-4dic2026"
+      "published": false,
+      "url": "/articulo.html?id=dengue-veracruz-4dic2026",
+      "archivedAt": "2026-12-11T12:18:33Z"
     },
     {
       "id": "taxi-volcadura-coatza-4dic2026",
@@ -787,8 +922,9 @@
       "section": "coatzacoalcos",
       "date": "2026-12-04",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
-      "url": "/articulo.html?id=taxi-volcadura-coatza-4dic2026"
+      "published": false,
+      "url": "/articulo.html?id=taxi-volcadura-coatza-4dic2026",
+      "archivedAt": "2026-12-11T12:18:33Z"
     },
     {
       "id": "orfis-coatza-3dic2026",
@@ -827,8 +963,9 @@
       "section": "sureste",
       "date": "2026-12-03",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
-      "url": "/articulo.html?id=crit-minatitlan-calendario-3dic2026"
+      "published": false,
+      "url": "/articulo.html?id=crit-minatitlan-calendario-3dic2026",
+      "archivedAt": "2026-12-11T12:18:33Z"
     },
     {
       "id": "uribe-helicoptero-2dic2026",
@@ -847,8 +984,9 @@
       "section": "las-choapas",
       "date": "2026-12-02",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
-      "url": "/articulo.html?id=uribe-helicoptero-2dic2026"
+      "published": false,
+      "url": "/articulo.html?id=uribe-helicoptero-2dic2026",
+      "archivedAt": "2026-12-11T12:18:33Z"
     },
     {
       "id": "uribe-norona-cuenta-2dic2026",
@@ -1011,8 +1149,9 @@
       ],
       "date": "2026-12-02",
       "author": "Redacción Bruja Tiangüera",
-      "published": true,
-      "url": "/articulo.html?id=lluvias-2dic"
+      "published": false,
+      "url": "/articulo.html?id=lluvias-2dic",
+      "archivedAt": "2026-12-11T12:18:33Z"
     },
     {
       "section": "sureste",
@@ -1092,8 +1231,9 @@
       ],
       "date": "2026-12-05",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
-      "url": "/articulo.html?id=villa-navidad-las-choapas-5dic2026"
+      "published": false,
+      "url": "/articulo.html?id=villa-navidad-las-choapas-5dic2026",
+      "archivedAt": "2026-12-11T12:18:33Z"
     },
     {
       "section": "las-choapas",
