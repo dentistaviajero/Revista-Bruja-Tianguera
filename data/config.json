@@ -45,6 +45,82 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "sureste",
+      "id": "recuperacion-tiempo-sur-11dic26",
+      "date": "2026-12-11",
+      "title": "Minatitlán y Acayucan esperan mejoría meteorológica el sábado",
+      "summary": "El pronóstico regional difundido por Diario del Istmo anticipa menos precipitaciones y recuperación de temperaturas durante el sábado 12, con noches frescas. La mejoría no garantiza que los caminos afectados estén transitables.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=recuperacion-tiempo-sur-11dic26",
+      "body": [
+        "El pronóstico regional difundido por Diario del Istmo anticipa menos precipitaciones y recuperación de temperaturas durante el sábado 12, con noches frescas. La mejoría no garantiza que los caminos afectados estén transitables."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/clima-en-coatzacoalcos-minatitlan-y-acayucan-hoy-sabado-12-de-diciembre-20261211-0088.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "smn-frente12-12dic26",
+      "date": "2026-12-12",
+      "title": "Disminuyen lluvias y se aproxima otro frente frío",
+      "summary": "El aviso 691 del SMN, emitido a las 06:00, prevé lluvias aisladas en Veracruz y Tabasco y recuperación térmica gradual. El frente 12 ingresaría por la frontera norte entre esta noche y el domingo.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=smn-frente12-12dic26",
+      "body": [
+        "El aviso 691 del SMN, emitido a las 06:00, prevé lluvias aisladas en Veracruz y Tabasco y recuperación térmica gradual. El frente 12 ingresaría por la frontera norte entre esta noche y el domingo."
+      ],
+      "sources": [
+        [
+          "SMN / Conagua",
+          "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "tomate-precio-11dic26",
+      "date": "2026-12-11",
+      "title": "Tomate alcanza casi 80 pesos por kilo en Coatzacoalcos",
+      "summary": "Diario del Istmo reportó un aumento del precio del tomate en comercios locales; la cifra no representa una tarifa uniforme en toda la ciudad.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=tomate-precio-11dic26",
+      "body": [
+        "Diario del Istmo reportó un aumento del precio del tomate en comercios locales; la cifra no representa una tarifa uniforme en toda la ciudad."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/se-dispara-precio-del-tomate-en-coatzacoalcos-alcanza-casi-los-80-pesos-por-kilo-20261211-0046.html"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
+      "id": "colapso-rio-playas-11dic26",
+      "date": "2026-12-11",
+      "title": "Colapso de camino afecta a más de 70 comunidades rurales",
+      "summary": "Las lluvias dañaron el tramo 58 entre Las Marías y Río Playas. La Jornada informó que el municipio desplegó maquinaria para iniciar la rehabilitación; no se ha confirmado la reapertura.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=colapso-rio-playas-11dic26",
+      "body": [
+        "Las lluvias dañaron el tramo 58 entre Las Marías y Río Playas. La Jornada informó que el municipio desplegó maquinaria para iniciar la rehabilitación; no se ha confirmado la reapertura."
+      ],
+      "sources": [
+        [
+          "La Jornada · Iván Sánchez",
+          "https://www.jornada.com.mx/noticia/2026/12/11/estados/veracruz-lluvias-colapsan-carretera-afectando-a-mas-de-70-comunidades-de-las-choapas"
+        ]
+      ]
+    },
+    {
       "section": "las-choapas",
       "id": "mapaches-profepa-10dic26",
       "date": "2026-12-10",
@@ -357,7 +433,7 @@
       "summary": "Se reportaron trabajos en las colonias Centro, Miguel Hidalgo y Petrolera para atender necesidades de infraestructura hidráulica y sanitaria.",
       "date": "2026-12-07",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=mina-drenaje-7dic2026",
       "body": [
         "Se reportaron trabajos en las colonias Centro, Miguel Hidalgo y Petrolera para atender necesidades de infraestructura hidráulica y sanitaria."
@@ -367,7 +443,8 @@
           "El Diario de Minatitlán · Angélica Joaquín",
           "https://eldiariodeminatitlan.com.mx/2026/12/07/atienden-fugas-de-drenaje-y-agua-potable/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-12T12:38:06Z"
     },
     {
       "section": "veracruz",
@@ -396,7 +473,7 @@
       "summary": "La cobertura meteorológica anticipa precipitaciones para el 8 y 9 de diciembre. Conviene consultar los avisos vigentes de Protección Civil antes de viajar.",
       "date": "2026-12-07",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=frente11-7dic2026",
       "body": [
         "La cobertura meteorológica anticipa precipitaciones para el 8 y 9 de diciembre. Conviene consultar los avisos vigentes de Protección Civil antes de viajar."
@@ -406,7 +483,8 @@
           "Imagen de Veracruz · Lexi Mendez",
           "https://imagendeveracruz.mx/estado/en-estos-municipios-de-veracruz-impactaran-lluvias-este-martes-8-y-miercoles-9-de-diciembre-por-frente-frio-11-20261207-0095.html"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-12T12:38:06Z"
     },
     {
       "section": "coatzacoalcos",
@@ -453,7 +531,7 @@
       "summary": "Entre luces, sonrisas y una misteriosa niebla, Las Choapas vivió una inauguración navideña que difícilmente olvidaremos.",
       "author": "Dentista Viajero | Corresponsal de Bruja Magazine Lifestyle",
       "date": "2026-12-05",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=cronica-navidad-dentista-viajero-dic26",
       "body": [
         "Las Choapas, Veracruz, 5 de diciembre de 2026.",
@@ -470,7 +548,8 @@
         "Y si aquella misteriosa niebla fue obra de la naturaleza, podríamos decir que hasta los mismísimos dioses de la Navidad dieron su visto bueno a esta celebración.",
         "Esta noche, Las Choapas no solamente celebró la Navidad. Por un instante, la vivimos como en los cuentos.",
         "— Dentista Viajero, corresponsal de Bruja Magazine Lifestyle."
-      ]
+      ],
+      "archivedAt": "2026-12-12T12:38:06Z"
     },
     {
       "id": "bruno-que-estoy-viendo-dic26",
@@ -877,8 +956,9 @@
       ],
       "date": "2026-12-05",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
-      "url": "/articulo.html?id=pinatas-coatza-dic26"
+      "published": false,
+      "url": "/articulo.html?id=pinatas-coatza-dic26",
+      "archivedAt": "2026-12-12T12:38:06Z"
     },
     {
       "id": "dengue-veracruz-4dic2026",
