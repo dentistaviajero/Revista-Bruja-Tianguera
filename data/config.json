@@ -45,6 +45,120 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "las-choapas",
+      "id": "rio-playas-obra-12dic26",
+      "date": "2026-12-12",
+      "title": "Trasladan 12 alcantarillas para recuperar el paso a Río Playas",
+      "summary": "El Ayuntamiento inició el traslado de estructuras para reparar la carretera dañada. La reapertura prevista depende del avance de las obras; no está confirmada.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=rio-playas-obra-12dic26",
+      "body": [
+        "El Ayuntamiento inició el traslado de estructuras para reparar la carretera dañada. La reapertura prevista depende del avance de las obras; no está confirmada."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · Miguel Ángel Rodríguez",
+          "https://diariodelistmo.com/estatal/colapsa-carretera-a-rio-playas-en-las-choapas-instalan-12-alcantarillas-para-recuperar-el-paso-20261212-0035.html"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "manchas-playas-12dic26",
+      "date": "2026-12-12",
+      "title": "Reportan manchas aceitosas en playas de Coatzacoalcos",
+      "summary": "Ciudadanos notificaron a Profepa y Protección Civil tras observar manchas en agua y arena. No se ha identificado la sustancia ni su relación con otros reportes.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=manchas-playas-12dic26",
+      "body": [
+        "Ciudadanos notificaron a Profepa y Protección Civil tras observar manchas en agua y arena. No se ha identificado la sustancia ni su relación con otros reportes."
+      ],
+      "sources": [
+        [
+          "E-Veracruz · Heidi Castellanos",
+          "https://e-veracruz.mx/municipios/ahora-aparecen-manchas-aceitosas-en-playas-de-coatzacoalcos-tras-reportes-en-rio-y-arroyo"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "trafico-carretera-ancha-12dic26",
+      "date": "2026-12-12",
+      "title": "Vecinos reportan problemas viales por tráileres rumbo al puerto",
+      "summary": "Diario del Istmo recoge reportes de vecinos sobre dificultades de circulación en la Carretera Ancha hacia ASIPONA.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=trafico-carretera-ancha-12dic26",
+      "body": [
+        "Diario del Istmo recoge reportes de vecinos sobre dificultades de circulación en la Carretera Ancha hacia ASIPONA."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · Luis Alberto Ponce Rodríguez",
+          "https://diariodelistmo.com/coatzacoalcos/traileres-provocan-caos-vial-en-la-carretera-ancha-de-coatzacoalcos-rumbo-a-la-asipona-20261213-0001.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "alerta-gris-frente12-12dic26",
+      "date": "2026-12-12",
+      "title": "Alerta Gris: prevén Norte de hasta 95 km/h el lunes",
+      "summary": "Protección Civil estatal prevé rachas de 80 a 95 km/h el 14 de diciembre, con lluvias y descenso térmico, según explicó su meteorólogo Francisco Moreno Rodríguez a Diario de Xalapa. El pronóstico puede cambiar.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=alerta-gris-frente12-12dic26",
+      "body": [
+        "Protección Civil estatal prevé rachas de 80 a 95 km/h el 14 de diciembre, con lluvias y descenso térmico, según explicó su meteorólogo Francisco Moreno Rodríguez a Diario de Xalapa. El pronóstico puede cambiar."
+      ],
+      "sources": [
+        [
+          "Diario de Xalapa · Maribel Sánchez",
+          "https://oem.com.mx/diariodexalapa/local/veracruz-tendra-surada-y-luego-evento-de-norte-con-rachas-de-hasta-95-km-h-pc-emite-nueva-alerta-gris-33562589"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "tabasco-viviendas-12dic26",
+      "date": "2026-12-12",
+      "title": "Lluvias afectan 699 viviendas en cuatro municipios de Tabasco",
+      "summary": "Protección Civil de Tabasco reportó afectaciones en Cárdenas, Teapa, Centro y Paraíso, incluidas acumulaciones de agua en patios. La Jornada informó de dos refugios temporales en Cárdenas.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=tabasco-viviendas-12dic26",
+      "body": [
+        "Protección Civil de Tabasco reportó afectaciones en Cárdenas, Teapa, Centro y Paraíso, incluidas acumulaciones de agua en patios. La Jornada informó de dos refugios temporales en Cárdenas."
+      ],
+      "sources": [
+        [
+          "La Jornada · Iván Sánchez y René Alberto",
+          "https://www.jornada.com.mx/2026/12/12/estados/023n2est"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "cfe-nanchital-12dic26",
+      "date": "2026-12-12",
+      "title": "Continúan labores de mantenimiento del tendido eléctrico en Nanchital",
+      "summary": "Trabajadores retiran vegetación cercana a instalaciones eléctricas en el corredor Nanchital-Las Choapas, incluida la localidad El Chapo, según Diario del Istmo.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cfe-nanchital-12dic26",
+      "body": [
+        "Trabajadores retiran vegetación cercana a instalaciones eléctricas en el corredor Nanchital-Las Choapas, incluida la localidad El Chapo, según Diario del Istmo."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · Jairo Torres",
+          "https://diariodelistmo.com/estatal/cfe-extiende-trabajos-de-libranza-a-coatzacoalcos-y-la-carretera-nanchital-las-choapas-20261212-0027.html"
+        ]
+      ]
+    },
+    {
       "section": "sureste",
       "id": "recuperacion-tiempo-sur-11dic26",
       "date": "2026-12-11",
@@ -298,7 +412,7 @@
       "summary": "El encuentro celebrado del 2 al 5 de diciembre presentó 27 producciones, talleres y conferencias, según el Ayuntamiento.",
       "date": "2026-12-07",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=ficmar-7dic26",
       "body": [
         "El encuentro celebrado del 2 al 5 de diciembre presentó 27 producciones, talleres y conferencias, según el Ayuntamiento."
@@ -308,7 +422,8 @@
           "Ayuntamiento de Coatzacoalcos",
           "https://coatzacoalcos.gob.mx/comunicados_prensa/hace-historia-en-coatzacoalcos-el-primer-festival-internacional-de-cine-del-mar/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-13T12:42:26Z"
     },
     {
       "section": "sureste",
@@ -336,7 +451,7 @@
       "summary": "La obra cuenta con una inversión aproximada de seis millones de pesos y registra 30% de avance, según el representante del Corredor Interoceánico citado por el medio.",
       "date": "2026-12-08",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=deportiva-nanchital-8dic26",
       "body": [
         "La obra cuenta con una inversión aproximada de seis millones de pesos y registra 30% de avance, según el representante del Corredor Interoceánico citado por el medio."
@@ -346,7 +461,8 @@
           "Diario del Istmo · Areliz Sosa Arredonda",
           "https://diariodelistmo.com/estatal/corredor-interoceanico-invierte-6-millones-de-pesos-en-unidad-deportiva-de-nanchital-20261208-0048.html"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-13T12:42:26Z"
     },
     {
       "section": "veracruz",
@@ -355,7 +471,7 @@
       "summary": "El boletín de las 09:00 del 8 de diciembre señala mayores acumulados probables en Los Tuxtlas y las cuencas del Coatzacoalcos al Tonalá. Consultar la Alerta Gris vigente.",
       "date": "2026-12-08",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=boletin-pc-8dic26",
       "body": [
         "El boletín de las 09:00 del 8 de diciembre señala mayores acumulados probables en Los Tuxtlas y las cuencas del Coatzacoalcos al Tonalá. Consultar la Alerta Gris vigente."
@@ -365,7 +481,8 @@
           "Protección Civil Veracruz",
           "https://www.veracruz.gob.mx/proteccioncivil/wp-content/uploads/sites/5/2026/12/BMM_08122026-1.pdf"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-13T12:42:26Z"
     },
     {
       "id": "bruno-roblox-conoce-su-mundo",
@@ -414,7 +531,7 @@
       "summary": "Representantes comunitarios solicitaron rehabilitación de caminos, puentes y cunetas, incluyendo el tramo El Valedor–El Chiflido. La reunión no equivale a obras concluidas.",
       "date": "2026-12-07",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=mina-caminos-7dic2026",
       "body": [
         "Representantes comunitarios solicitaron rehabilitación de caminos, puentes y cunetas, incluyendo el tramo El Valedor–El Chiflido. La reunión no equivale a obras concluidas."
@@ -424,7 +541,8 @@
           "El Diario de Minatitlán",
           "https://eldiariodeminatitlan.com.mx/2026/12/07/alcalde-dialoga-y-busca-soluciones-para-la-zona-rural/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-13T12:42:26Z"
     },
     {
       "section": "sureste",
@@ -493,7 +611,7 @@
       "summary": "Grupos de trabajadores petroleros, telefonistas y comerciantes participarán en las actividades religiosas de esta semana en el centro de Coatzacoalcos.",
       "date": "2026-12-07",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=peregrinaciones-7dic2026",
       "body": [
         "Grupos de trabajadores petroleros, telefonistas y comerciantes participarán en las actividades religiosas de esta semana en el centro de Coatzacoalcos."
@@ -503,7 +621,8 @@
           "Diario del Istmo",
           "https://diariodelistmo.com/coatzacoalcos/trabajadores-petroleros-telefonistas-y-comerciantes-participan-en-peregrinaciones-guadalupanas-20261207-0071.html"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-13T12:42:26Z"
     },
     {
       "section": "las-choapas",
@@ -512,7 +631,7 @@
       "summary": "El personal de emergencias atendió a ambos y los trasladó al hospital Doctor Pedro Coronel Pérez.",
       "date": "2026-12-06",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=nacimiento-taxi-6dic2026",
       "body": [
         "El personal de emergencias atendió a ambos y los trasladó al hospital Doctor Pedro Coronel Pérez."
@@ -522,7 +641,8 @@
           "Más Noticias · Tonantzin Zapata",
           "https://www.masnoticias.mx/bebe-nace-a-bordo-de-un-taxi-en-las-choapas/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-13T12:42:26Z"
     },
     {
       "id": "cronica-navidad-dentista-viajero-dic26",
