@@ -46,6 +46,120 @@
   "editorial_articles": [
     {
       "section": "las-choapas",
+      "id": "tronconada-12dic26",
+      "date": "2026-12-12",
+      "title": "Rehabilitan camino a Tronconada; persisten restricciones",
+      "summary": "La reparación permitió recuperar el tránsito de vehículos ligeros. El terreno sigue siendo inadecuado para unidades pesadas.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=tronconada-12dic26",
+      "body": [
+        "La reparación permitió recuperar el tránsito de vehículos ligeros. El terreno sigue siendo inadecuado para unidades pesadas."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/estatal/rehabilitan-camino-a-tronconada-en-las-choapas-tras-danos-provocados-por-las-lluvias-20261212-0038.html"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
+      "id": "guadalupe-parroquia-12dic26",
+      "date": "2026-12-12",
+      "title": "Celebran a la Virgen de Guadalupe mientras reconstruyen parroquia",
+      "summary": "La comunidad celebró bajo una lona mientras continúa la reconstrucción del templo del Sagrado Corazón de Jesús.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=guadalupe-parroquia-12dic26",
+      "body": [
+        "La comunidad celebró bajo una lona mientras continúa la reconstrucción del templo del Sagrado Corazón de Jesús."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/estatal/las-choapas-celebra-a-la-virgen-de-guadalupe-en-parroquia-que-sigue-en-reconstruccion-20261212-0037.html"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "gas-lp-13dic26",
+      "date": "2026-12-13",
+      "title": "Gas LP mantiene precio máximo semanal en Coatzacoalcos",
+      "summary": "Según las tarifas de la CNE recogidas por el medio, el cilindro de 20 kg tiene un máximo de $428.80 hasta el 19 de diciembre; en Acayucan, $430.20.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=gas-lp-13dic26",
+      "body": [
+        "Según las tarifas de la CNE recogidas por el medio, el cilindro de 20 kg tiene un máximo de $428.80 hasta el 19 de diciembre; en Acayucan, $430.20."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/economia/gas-lp-en-coatzacoalcos-y-sur-de-veracruz-estos-seran-los-precios-del-14-al-19-de-diciembre-20261213-0034.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "norte-110-13dic26",
+      "date": "2026-12-13",
+      "title": "Actualizan pronóstico de Norte: posibles rachas de 110 km/h",
+      "summary": "Meganoticias informa que Protección Civil prevé ráfagas de 85 a 110 km/h en la costa norte y central y de 70 a 85 en el sur el lunes 14. El cambio de viento se estima hacia el mediodía en el puerto y al anochecer en Coatzacoalcos. Son previsiones, no mediciones.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=norte-110-13dic26",
+      "body": [
+        "Meganoticias informa que Protección Civil prevé ráfagas de 85 a 110 km/h en la costa norte y central y de 70 a 85 en el sur el lunes 14. El cambio de viento se estima hacia el mediodía en el puerto y al anochecer en Coatzacoalcos. Son previsiones, no mediciones."
+      ],
+      "sources": [
+        [
+          "Meganoticias",
+          "https://www.meganoticias.mx/veracruz/noticia/prev%C3%A9n-norte-con-rachas-de-hasta-110-kmh-en-veracruz/797697"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "prevencion-norte-13dic26",
+      "date": "2026-12-13",
+      "title": "Protección Civil pide asegurar objetos y paneles solares",
+      "summary": "La directora municipal de Protección Civil de Veracruz recomendó asegurar instalaciones en techos, retirar objetos sueltos y evitar estacionar bajo árboles ante el Norte.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=prevencion-norte-13dic26",
+      "body": [
+        "La directora municipal de Protección Civil de Veracruz recomendó asegurar instalaciones en techos, retirar objetos sueltos y evitar estacionar bajo árboles ante el Norte."
+      ],
+      "sources": [
+        [
+          "XEU · entrevista a Protección Civil municipal",
+          "https://xeu.mx/veracruz/1443568/tienes-macetas-o-paneles-solares-pc-lanza-advertencia-por-norte-en-veracruz"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "posada-nanchital-13dic26",
+      "date": "2026-12-13",
+      "title": "Nanchital mantiene tradición de posada petrolera",
+      "summary": "La celebración comunitaria cuenta con más de 25 años de tradición y contempla actividades familiares y religiosas, según el medio local.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=posada-nanchital-13dic26",
+      "body": [
+        "La celebración comunitaria cuenta con más de 25 años de tradición y contempla actividades familiares y religiosas, según el medio local."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/estatal/mega-posada-petrolera-de-nanchital-mas-de-25-anos-fortaleciendo-la-convivencia-familiar-20261213-0029.html"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
       "id": "rio-playas-obra-12dic26",
       "date": "2026-12-12",
       "title": "Trasladan 12 alcantarillas para recuperar el paso a Río Playas",
@@ -108,7 +222,7 @@
       "title": "Alerta Gris: prevén Norte de hasta 95 km/h el lunes",
       "summary": "Protección Civil estatal prevé rachas de 80 a 95 km/h el 14 de diciembre, con lluvias y descenso térmico, según explicó su meteorólogo Francisco Moreno Rodríguez a Diario de Xalapa. El pronóstico puede cambiar.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=alerta-gris-frente12-12dic26",
       "body": [
         "Protección Civil estatal prevé rachas de 80 a 95 km/h el 14 de diciembre, con lluvias y descenso térmico, según explicó su meteorólogo Francisco Moreno Rodríguez a Diario de Xalapa. El pronóstico puede cambiar."
@@ -118,7 +232,8 @@
           "Diario de Xalapa · Maribel Sánchez",
           "https://oem.com.mx/diariodexalapa/local/veracruz-tendra-surada-y-luego-evento-de-norte-con-rachas-de-hasta-95-km-h-pc-emite-nueva-alerta-gris-33562589"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-14T12:48:49Z"
     },
     {
       "section": "sureste",
@@ -260,7 +375,7 @@
       "title": "Familias organizan vigilancia escolar durante vacaciones",
       "summary": "El supervisor de la zona 19 informó de acuerdos para contratar vigilancia en secundarias técnicas de varios municipios, entre ellos Las Choapas.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=vigilancia-escolar-10dic26",
       "body": [
         "El supervisor de la zona 19 informó de acuerdos para contratar vigilancia en secundarias técnicas de varios municipios, entre ellos Las Choapas."
@@ -270,7 +385,8 @@
           "Foro Coatza",
           "https://forocoatza.com/noticias-locales/contrataran-vigilantes-para-evitar-robos-en-secundarias-tecnicas-durante-las-vacaciones/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-14T12:48:49Z"
     },
     {
       "section": "coatzacoalcos",
@@ -355,7 +471,7 @@
       "title": "Proponen reforzar normas contra evasión de pensiones alimenticias",
       "summary": "La diputada Naomi Santos presentó una iniciativa para precisar conductas de simulación de insolvencia. Se trata de una propuesta, no de una reforma ya vigente.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=pensiones-iniciativa-10dic26",
       "body": [
         "La diputada Naomi Santos presentó una iniciativa para precisar conductas de simulación de insolvencia. Se trata de una propuesta, no de una reforma ya vigente."
@@ -365,7 +481,8 @@
           "El Diario de Minatitlán",
           "https://eldiariodeminatitlan.com.mx/2026/12/10/la-infancia-no-puede-ponerse-en-pausa/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-14T12:48:49Z"
     },
     {
       "section": "las-choapas",
@@ -374,7 +491,7 @@
       "summary": "El municipio realiza labores de limpieza para facilitar el flujo del agua y prevenir obstrucciones.",
       "date": "2026-12-08",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=arroyo-control-8dic26",
       "body": [
         "El municipio realiza labores de limpieza para facilitar el flujo del agua y prevenir obstrucciones."
@@ -384,7 +501,8 @@
           "Sureste Sur",
           "https://surestesur.com/realizan-limpieza-y-retiro-de-lirio-acuatico-en-el-arroyo-el-control-en-las-choapas"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-14T12:48:49Z"
     },
     {
       "section": "coatzacoalcos",
@@ -393,7 +511,7 @@
       "summary": "Las funciones familiares se realizarán del 9 al 11 de diciembre. Consulta las sedes y horarios en el comunicado municipal.",
       "date": "2026-12-08",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=cine-bibliotecas-8dic26",
       "body": [
         "Las funciones familiares se realizarán del 9 al 11 de diciembre. Consulta las sedes y horarios en el comunicado municipal."
@@ -403,7 +521,8 @@
           "Ayuntamiento de Coatzacoalcos",
           "https://coatzacoalcos.gob.mx/comunicados_prensa/llega-cine-infantil-en-tu-biblioteca-con-funciones-navidenas-gratuitas-en-coatzacoalcos/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-14T12:48:49Z"
     },
     {
       "section": "coatzacoalcos",
@@ -432,7 +551,7 @@
       "summary": "La representación de comerciantes propone mejorar el inmueble y aprovechar espacios comerciales desocupados.",
       "date": "2026-12-08",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=mercado-mina-8dic26",
       "body": [
         "La representación de comerciantes propone mejorar el inmueble y aprovechar espacios comerciales desocupados."
@@ -442,7 +561,8 @@
           "Sureste Sur · Omar Vázquez",
           "https://surestesur.com/buscan-reactivar-el-mercado-miguel-hidalgo-con-mejoras-y-nuevos-espacios-comerciales"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-14T12:48:49Z"
     },
     {
       "section": "sureste",
