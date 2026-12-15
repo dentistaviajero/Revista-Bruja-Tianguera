@@ -45,6 +45,63 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "veracruz",
+      "id": "smn-aviso697-15dic26",
+      "date": "2026-12-15",
+      "title": "SMN actualiza aviso: Norte de 60 a 80 km/h en costas de Veracruz",
+      "summary": "El aviso 697 de las 06:00 prevé lluvias intensas en zonas de Veracruz y Tabasco, rachas de 60 a 80 km/h en sus costas y oleaje de 2 a 3.5 metros. El frente frío 12 ingresará al Caribe durante la noche.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=smn-aviso697-15dic26",
+      "body": [
+        "El aviso 697 de las 06:00 prevé lluvias intensas en zonas de Veracruz y Tabasco, rachas de 60 a 80 km/h en sus costas y oleaje de 2 a 3.5 metros. El frente frío 12 ingresará al Caribe durante la noche."
+      ],
+      "sources": [
+        [
+          "SMN / Conagua",
+          "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general?s=09"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "clima-coatza-15dic26",
+      "date": "2026-12-15",
+      "title": "Coatzacoalcos bajo vigilancia por lluvias y Norte",
+      "summary": "El pronóstico regional contempla lluvias y viento del Norte; las cuencas del sur permanecen bajo vigilancia por posibles crecidas. Los acumulados locales pueden variar.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=clima-coatza-15dic26",
+      "body": [
+        "El pronóstico regional contempla lluvias y viento del Norte; las cuencas del sur permanecen bajo vigilancia por posibles crecidas. Los acumulados locales pueden variar."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/clima-en-coatzacoalcos-cual-es-el-pronostico-este-martes-15-de-diciembre-20261214-0086.html"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
+      "id": "baches-km8-15dic26",
+      "date": "2026-12-15",
+      "title": "Baches en carretera de Las Choapas ponen en riesgo a motociclistas",
+      "summary": "Un motociclista resultó lesionado tras caer en un bache en el kilómetro 8 de la carretera a Cerro de Nanchital. Protección Civil lo trasladó al hospital. El incidente evidencia el riesgo vial del tramo.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=baches-km8-15dic26",
+      "body": [
+        "Un motociclista resultó lesionado tras caer en un bache en el kilómetro 8 de la carretera a Cerro de Nanchital. Protección Civil lo trasladó al hospital. El incidente evidencia el riesgo vial del tramo."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/policiaca/baches-ponen-en-riesgo-a-motociclistas-en-las-choapas-joven-sufre-cortadura-en-el-cuello-20261215-0009.html"
+        ]
+      ]
+    },
+    {
       "section": "las-choapas",
       "id": "puente-las-marias-14dic26",
       "date": "2026-12-14",
@@ -375,7 +432,7 @@
       "title": "Tomate alcanza casi 80 pesos por kilo en Coatzacoalcos",
       "summary": "Diario del Istmo reportó un aumento del precio del tomate en comercios locales; la cifra no representa una tarifa uniforme en toda la ciudad.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=tomate-precio-11dic26",
       "body": [
         "Diario del Istmo reportó un aumento del precio del tomate en comercios locales; la cifra no representa una tarifa uniforme en toda la ciudad."
@@ -394,7 +451,7 @@
       "title": "Colapso de camino afecta a más de 70 comunidades rurales",
       "summary": "Las lluvias dañaron el tramo 58 entre Las Marías y Río Playas. La Jornada informó que el municipio desplegó maquinaria para iniciar la rehabilitación; no se ha confirmado la reapertura.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=colapso-rio-playas-11dic26",
       "body": [
         "Las lluvias dañaron el tramo 58 entre Las Marías y Río Playas. La Jornada informó que el municipio desplegó maquinaria para iniciar la rehabilitación; no se ha confirmado la reapertura."
@@ -512,7 +569,7 @@
       "title": "SMN advierte lluvias intensas en Veracruz y Tabasco este viernes",
       "summary": "El aviso 689 de las 06:00 prevé precipitaciones intensas en zonas de ambos estados y viento del norte fuerte a intenso en el litoral del Golfo. Evita cruzar zonas inundadas y consulta avisos oficiales antes de viajar. El pronóstico no confirma cierres de carreteras.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=smn-frente11-11dic26",
       "body": [
         "El aviso 689 de las 06:00 prevé precipitaciones intensas en zonas de ambos estados y viento del norte fuerte a intenso en el litoral del Golfo. Evita cruzar zonas inundadas y consulta avisos oficiales antes de viajar. El pronóstico no confirma cierres de carreteras."
