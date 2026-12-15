@@ -46,6 +46,63 @@
   "editorial_articles": [
     {
       "section": "las-choapas",
+      "id": "puente-las-marias-14dic26",
+      "date": "2026-12-14",
+      "title": "Reconstrucción del puente de Las Marías prevista antes de fin de año",
+      "summary": "El alcalde Jesús Uribe Esquivel informó en entrevista que ya se permitió el paso de motocicletas y automóviles pequeños y que prevé concluir la reconstrucción antes de finalizar diciembre. La conclusión de la obra todavía no está confirmada.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=puente-las-marias-14dic26",
+      "body": [
+        "El alcalde Jesús Uribe Esquivel informó en entrevista que ya se permitió el paso de motocicletas y automóviles pequeños y que prevé concluir la reconstrucción antes de finalizar diciembre. La conclusión de la obra todavía no está confirmada."
+      ],
+      "sources": [
+        [
+          "Revista Icono",
+          "https://www.iconoveracruz.com.mx/vernota.php?id=16865"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "incendio-trailer-14dic26",
+      "date": "2026-12-14",
+      "title": "Incendio de tráiler afectó la circulación en la carretera a Ocozocoautla",
+      "summary": "El 14 de diciembre se reportó un cierre parcial cerca de Cinco de Mayo, en Coatzacoalcos, por el incendio de una unidad de carga. No se ha confirmado aquí la reapertura.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=incendio-trailer-14dic26",
+      "body": [
+        "El 14 de diciembre se reportó un cierre parcial cerca de Cinco de Mayo, en Coatzacoalcos, por el incendio de una unidad de carga. No se ha confirmado aquí la reapertura."
+      ],
+      "sources": [
+        [
+          "Vanguardia de Veracruz",
+          "https://vanguardiaveracruz.com/cierre-de-carretera-por-incendio-de-trailer-en-la-via-las-choapas-ocozocoautla/"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "lluvias-frente12-15dic26",
+      "date": "2026-12-14",
+      "title": "Prevén fuertes lluvias en Veracruz este martes por el frente frío 12",
+      "summary": "El pronóstico difundido la noche del 14 de diciembre advierte fuertes precipitaciones para el martes 15 en municipios veracruzanos. Se recomienda consultar los avisos vigentes de Protección Civil.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=lluvias-frente12-15dic26",
+      "body": [
+        "El pronóstico difundido la noche del 14 de diciembre advierte fuertes precipitaciones para el martes 15 en municipios veracruzanos. Se recomienda consultar los avisos vigentes de Protección Civil."
+      ],
+      "sources": [
+        [
+          "Imagen de Veracruz",
+          "https://imagendeveracruz.mx/estado/estos-municipios-de-veracruz-tendran-fuertes-lluvias-este-martes-15-de-diciembre-por-frente-frio-12-20261214-0107.html"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
       "id": "tronconada-12dic26",
       "date": "2026-12-12",
       "title": "Rehabilitan camino a Tronconada; persisten restricciones",
@@ -356,7 +413,7 @@
       "title": "Profepa recibe denuncia por presunta venta de mapaches",
       "summary": "La oficina estatal recibió el reporte difundido por Huellas D’amore. Según Más Noticias, todavía no se confirma una inspección ni el paradero de los animales.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=mapaches-profepa-10dic26",
       "body": [
         "La oficina estatal recibió el reporte difundido por Huellas D’amore. Según Más Noticias, todavía no se confirma una inspección ni el paradero de los animales."
@@ -366,7 +423,8 @@
           "Más Noticias · Enrique Burgos",
           "https://www.masnoticias.mx/profepa-investigara-presunta-venta-de-crias-de-mapache-en-las-choapas/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-15T12:37:31Z"
     },
     {
       "section": "las-choapas",
@@ -395,7 +453,7 @@
       "title": "Entregan 12 carritos a vendedores de cocos del malecón",
       "summary": "El Ayuntamiento informó que entregó nuevas unidades de trabajo a comerciantes del malecón como primera etapa de renovación de imagen urbana.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=carritos-malecón-10dic26",
       "body": [
         "El Ayuntamiento informó que entregó nuevas unidades de trabajo a comerciantes del malecón como primera etapa de renovación de imagen urbana."
@@ -405,7 +463,8 @@
           "Ayuntamiento de Coatzacoalcos",
           "https://coatzacoalcos.gob.mx/comunicados_prensa/da-pedro-miguel-rosaldo-impulso-historico-a-coqueros-del-malecon-con-la-entrega-de-12-nuevos-carritos/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-15T12:37:31Z"
     },
     {
       "section": "sureste",
@@ -433,7 +492,7 @@
       "title": "Congreso aprueba reformas a la legislación inmobiliaria",
       "summary": "El dictamen recibió 36 votos favorables e incorpora datos para verificar licencias y certificaciones en el padrón de prestadores de servicios inmobiliarios.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=reforma-inmobiliaria-10dic26",
       "body": [
         "El dictamen recibió 36 votos favorables e incorpora datos para verificar licencias y certificaciones en el padrón de prestadores de servicios inmobiliarios."
@@ -443,7 +502,8 @@
           "El Diario de Minatitlán",
           "https://eldiariodeminatitlan.com.mx/2026/12/10/congreso-a-favor-de-reformas-en-materia-inmobiliaria/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-15T12:37:31Z"
     },
     {
       "section": "veracruz",
