@@ -45,6 +45,82 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "las-choapas",
+      "id": "semilla-maiz-16dic26",
+      "date": "2026-12-16",
+      "title": "Productores de Las Choapas pueden solicitar semilla gratuita de maíz",
+      "summary": "La Dirección de Fomento Agropecuario difundió un apoyo de SEDARPA con semilla suficiente para una hectárea. La convocatoria termina esta semana. Los interesados pueden acudir a la oficina municipal del centro, en el antiguo local de Minoni, de lunes a viernes de 8:00 a 16:00.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=semilla-maiz-16dic26",
+      "body": [
+        "La Dirección de Fomento Agropecuario difundió un apoyo de SEDARPA con semilla suficiente para una hectárea. La convocatoria termina esta semana. Los interesados pueden acudir a la oficina municipal del centro, en el antiguo local de Minoni, de lunes a viernes de 8:00 a 16:00."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/estatal/productores-de-las-choapas-podran-recibir-semilla-gratuita-de-maiz-asi-pueden-solicitarla-20261216-0045.html"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "caretta-playas-16dic26",
+      "date": "2026-12-16",
+      "title": "Caretta MX anuncia registro federal de playas de Agua Dulce y Coatzacoalcos",
+      "summary": "La fundación informó que obtuvo reconocimiento federal del litoral de ambos municipios para fortalecer la conservación de tortugas marinas. También anunció colaboración educativa con la Universidad Veracruzana y contempla iniciativas de ecoturismo.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=caretta-playas-16dic26",
+      "body": [
+        "La fundación informó que obtuvo reconocimiento federal del litoral de ambos municipios para fortalecer la conservación de tortugas marinas. También anunció colaboración educativa con la Universidad Veracruzana y contempla iniciativas de ecoturismo."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/fundacion-caretta-mx-logra-registro-federal-de-playas-de-coatzacoalcos-y-agua-dulce-20261216-0067.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "torre-pemex-16dic26",
+      "date": "2026-12-16",
+      "title": "Torre Pemex será entregada en comodato al Gobierno de Veracruz",
+      "summary": "El gobierno estatal anunció que Pemex autorizó la entrega del edificio. Se prevé comenzar su rehabilitación en 2027 y estudiar la instalación de un museo en planta baja. La formalización del comodato y el diagnóstico de inversión siguen pendientes.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=torre-pemex-16dic26",
+      "body": [
+        "El gobierno estatal anunció que Pemex autorizó la entrega del edificio. Se prevé comenzar su rehabilitación en 2027 y estudiar la instalación de un museo en planta baja. La formalización del comodato y el diagnóstico de inversión siguen pendientes."
+      ],
+      "sources": [
+        [
+          "Gobierno de Veracruz",
+          "https://www.veracruz.gob.mx/2026/12/16/lo-logramos-la-torre-pemex-queda-a-cargo-de-veracruz-gobernadora-rocio-nahle/"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "turismo-fin-ano-16dic26",
+      "date": "2026-12-16",
+      "title": "Veracruz anuncia promoción turística de fin de año y Carnaval",
+      "summary": "El gobierno estatal informó que promueve las celebraciones de Año Viejo en el puerto, incluido el desfile de mediodía en avenida Independencia. También anunció respaldo al Carnaval de febrero y participación en FITUR en enero.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=turismo-fin-ano-16dic26",
+      "body": [
+        "El gobierno estatal informó que promueve las celebraciones de Año Viejo en el puerto, incluido el desfile de mediodía en avenida Independencia. También anunció respaldo al Carnaval de febrero y participación en FITUR en enero."
+      ],
+      "sources": [
+        [
+          "Gobierno de Veracruz",
+          "https://www.veracruz.gob.mx/2026/12/16/prepara-veracruz-una-amplia-agenda-de-promocion-turistica-para-atraer-visitantes/"
+        ]
+      ]
+    },
+    {
       "id": "avengers-doomsday-maraton-marvel-2026",
       "section": "espectaculos",
       "title": "Avengers: Doomsday — Cuando los universos de Marvel finalmente colisionan",
@@ -955,7 +1031,7 @@
       "title": "Celebran a la Virgen de Guadalupe mientras reconstruyen parroquia",
       "summary": "La comunidad celebró bajo una lona mientras continúa la reconstrucción del templo del Sagrado Corazón de Jesús.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=guadalupe-parroquia-12dic26",
       "body": [
         "La comunidad celebró bajo una lona mientras continúa la reconstrucción del templo del Sagrado Corazón de Jesús."
@@ -993,7 +1069,7 @@
       "title": "Actualizan pronóstico de Norte: posibles rachas de 110 km/h",
       "summary": "Meganoticias informa que Protección Civil prevé ráfagas de 85 a 110 km/h en la costa norte y central y de 70 a 85 en el sur el lunes 14. El cambio de viento se estima hacia el mediodía en el puerto y al anochecer en Coatzacoalcos. Son previsiones, no mediciones.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=norte-110-13dic26",
       "body": [
         "Meganoticias informa que Protección Civil prevé ráfagas de 85 a 110 km/h en la costa norte y central y de 70 a 85 en el sur el lunes 14. El cambio de viento se estima hacia el mediodía en el puerto y al anochecer en Coatzacoalcos. Son previsiones, no mediciones."
@@ -1012,7 +1088,7 @@
       "title": "Protección Civil pide asegurar objetos y paneles solares",
       "summary": "La directora municipal de Protección Civil de Veracruz recomendó asegurar instalaciones en techos, retirar objetos sueltos y evitar estacionar bajo árboles ante el Norte.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=prevencion-norte-13dic26",
       "body": [
         "La directora municipal de Protección Civil de Veracruz recomendó asegurar instalaciones en techos, retirar objetos sueltos y evitar estacionar bajo árboles ante el Norte."
@@ -1127,7 +1203,7 @@
       "title": "Lluvias afectan 699 viviendas en cuatro municipios de Tabasco",
       "summary": "Protección Civil de Tabasco reportó afectaciones en Cárdenas, Teapa, Centro y Paraíso, incluidas acumulaciones de agua en patios. La Jornada informó de dos refugios temporales en Cárdenas.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=tabasco-viviendas-12dic26",
       "body": [
         "Protección Civil de Tabasco reportó afectaciones en Cárdenas, Teapa, Centro y Paraíso, incluidas acumulaciones de agua en patios. La Jornada informó de dos refugios temporales en Cárdenas."
