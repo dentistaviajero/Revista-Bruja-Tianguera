@@ -46,6 +46,82 @@
   "editorial_articles": [
     {
       "section": "las-choapas",
+      "id": "prevencion-cohetes-18dic26",
+      "date": "2026-12-18",
+      "title": "Accidente con cohetes en Las Choapas recuerda la importancia de prevenir lesiones",
+      "summary": "N+ informó este 18 de diciembre que un menor del ejido Las Granjas requiere atención especializada tras lesionarse con pirotecnia. Su familia solicita apoyo para el tratamiento. Como medida preventiva, se recomienda evitar que los niños manipulen cohetes.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=prevencion-cohetes-18dic26",
+      "body": [
+        "N+ informó este 18 de diciembre que un menor del ejido Las Granjas requiere atención especializada tras lesionarse con pirotecnia. Su familia solicita apoyo para el tratamiento. Como medida preventiva, se recomienda evitar que los niños manipulen cohetes."
+      ],
+      "sources": [
+        [
+          "N+",
+          "https://www.nmas.com.mx/veracruz/seguridad/accidentes/nino-resulta-lesionado-al-quemar-cohetes-en-ejido-las-granjas-de-las-choapas-al-sur-de-veracruz/"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "rama-seminaristas-18dic26",
+      "date": "2026-12-18",
+      "title": "Seminaristas mantienen viva La Rama en Coatzacoalcos",
+      "summary": "Catorce integrantes del Seminario Mayor María Inmaculada recorrieron el centro de Coatzacoalcos durante la novena navideña, según el reportaje de E-Veracruz del 17 de diciembre. El rector explicó que la actividad busca conservar la tradición y acercarse a la comunidad.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=rama-seminaristas-18dic26",
+      "body": [
+        "Catorce integrantes del Seminario Mayor María Inmaculada recorrieron el centro de Coatzacoalcos durante la novena navideña, según el reportaje de E-Veracruz del 17 de diciembre. El rector explicó que la actividad busca conservar la tradición y acercarse a la comunidad."
+      ],
+      "sources": [
+        [
+          "E-Veracruz",
+          "https://e-veracruz.mx/municipios/seminaristas-llevan-la-rama-al-centro-de-coatzacoalcos-para-preservar-la-tradicion"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "ventas-nanchital-18dic26",
+      "date": "2026-12-18",
+      "title": "Comerciantes de Nanchital esperan repunte de ventas navideñas",
+      "summary": "Vendedores de nacimientos y figuras religiosas instalados junto al mercado Antonio J. Bermúdez reportaron ventas bajas antes de Navidad, de acuerdo con Diario del Istmo este 18 de diciembre. Esperan una recuperación en los próximos días.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=ventas-nanchital-18dic26",
+      "body": [
+        "Vendedores de nacimientos y figuras religiosas instalados junto al mercado Antonio J. Bermúdez reportaron ventas bajas antes de Navidad, de acuerdo con Diario del Istmo este 18 de diciembre. Esperan una recuperación en los próximos días."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/estatal/comerciantes-de-figuras-religiosas-en-nanchital-reportan-bajas-ventas-previo-a-navidad-20261218-0025.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "norte-fin-semana-18dic26",
+      "date": "2026-12-18",
+      "title": "Disminuye el Norte en Veracruz; advierten nuevo aumento del viento el sábado",
+      "summary": "Imagen de Veracruz informó este viernes, con base en Protección Civil estatal, que el viento disminuiría a 15–30 km/h en la costa. Para el sábado 19 se prevén rachas de 40–60 km/h y oleaje de dos a tres metros. Conviene consultar los avisos actualizados antes de acudir a la playa.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=norte-fin-semana-18dic26",
+      "body": [
+        "Imagen de Veracruz informó este viernes, con base en Protección Civil estatal, que el viento disminuiría a 15–30 km/h en la costa. Para el sábado 19 se prevén rachas de 40–60 km/h y oleaje de dos a tres metros. Conviene consultar los avisos actualizados antes de acudir a la playa."
+      ],
+      "sources": [
+        [
+          "Imagen de Veracruz",
+          "https://imagendeveracruz.mx/veracruz/asi-estara-el-clima-en-veracruz-y-boca-del-rio-hoy-viernes-18-de-diciembre-de-2026-20261218-0017.html"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
       "id": "coppel-reapertura-17dic26",
       "date": "2026-12-17",
       "title": "Coppel reabre en Las Choapas con instalaciones renovadas",
@@ -203,7 +279,7 @@
       "title": "Veracruz anuncia promoción turística de fin de año y Carnaval",
       "summary": "El gobierno estatal informó que promueve las celebraciones de Año Viejo en el puerto, incluido el desfile de mediodía en avenida Independencia. También anunció respaldo al Carnaval de febrero y participación en FITUR en enero.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=turismo-fin-ano-16dic26",
       "body": [
         "El gobierno estatal informó que promueve las celebraciones de Año Viejo en el puerto, incluido el desfile de mediodía en avenida Independencia. También anunció respaldo al Carnaval de febrero y participación en FITUR en enero."
@@ -974,7 +1050,7 @@
       "title": "Madre solicita aclarar lesión de su hija en preescolar de Minatitlán",
       "summary": "Una madre denunció que su hija salió de un colegio de Nuevo Tacoteno con una lesión cerca del ojo y pidió conocer lo ocurrido. La versión del plantel no está confirmada en la información consultada.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=preescolar-mina-15dic26",
       "body": [
         "Una madre denunció que su hija salió de un colegio de Nuevo Tacoteno con una lesión cerca del ojo y pidió conocer lo ocurrido. La versión del plantel no está confirmada en la información consultada."
@@ -1050,7 +1126,7 @@
       "title": "Reconstrucción del puente de Las Marías prevista antes de fin de año",
       "summary": "El alcalde Jesús Uribe Esquivel informó en entrevista que ya se permitió el paso de motocicletas y automóviles pequeños y que prevé concluir la reconstrucción antes de finalizar diciembre. La conclusión de la obra todavía no está confirmada.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=puente-las-marias-14dic26",
       "body": [
         "El alcalde Jesús Uribe Esquivel informó en entrevista que ya se permitió el paso de motocicletas y automóviles pequeños y que prevé concluir la reconstrucción antes de finalizar diciembre. La conclusión de la obra todavía no está confirmada."
@@ -1145,7 +1221,7 @@
       "title": "Gas LP mantiene precio máximo semanal en Coatzacoalcos",
       "summary": "Según las tarifas de la CNE recogidas por el medio, el cilindro de 20 kg tiene un máximo de $428.80 hasta el 19 de diciembre; en Acayucan, $430.20.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=gas-lp-13dic26",
       "body": [
         "Según las tarifas de la CNE recogidas por el medio, el cilindro de 20 kg tiene un máximo de $428.80 hasta el 19 de diciembre; en Acayucan, $430.20."
