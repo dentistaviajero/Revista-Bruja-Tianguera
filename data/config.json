@@ -46,6 +46,67 @@
   "editorial_articles": [
     {
       "section": "las-choapas",
+      "id": "sismo-choapas-19dic26",
+      "date": "2026-12-19",
+      "title": "Sismológico registra movimiento de magnitud 4.0 al sur de Las Choapas",
+      "summary": "El Servicio Sismológico Nacional registró el 18 de diciembre a las 18:25 un sismo de magnitud 4.0, localizado a 60 kilómetros al sur de Las Choapas, con profundidad aproximada de 69 kilómetros. Los reportes consultados no confirman daños; se recomienda seguir los avisos oficiales.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=sismo-choapas-19dic26",
+      "body": [
+        "El Servicio Sismológico Nacional registró el 18 de diciembre a las 18:25 un sismo de magnitud 4.0, localizado a 60 kilómetros al sur de Las Choapas, con profundidad aproximada de 69 kilómetros. Los reportes consultados no confirman daños; se recomienda seguir los avisos oficiales."
+      ],
+      "sources": [
+        [
+          "SSN, reporte original",
+          "https://t.co/A8iZkH9GqS"
+        ],
+        [
+          "Imagen de Veracruz",
+          "https://imagendeveracruz.mx/estado/tiembla-en-veracruz-sismologico-registra-sismo-de-magnitud-4-0-hoy-18-de-diciembre-20261218-0095.html"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "canchas-coatza-19dic26",
+      "date": "2026-12-19",
+      "title": "Rehabilitan cancha en López Mateos y anuncian cuatro espacios deportivos más",
+      "summary": "El alcalde Pedro Miguel Rosaldo García inauguró el 18 de diciembre una cancha rehabilitada en la colonia López Mateos y anunció cuatro entregas adicionales antes de finalizar el año. Indicó que los espacios públicos no deben utilizarse para obtener lucro.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=canchas-coatza-19dic26",
+      "body": [
+        "El alcalde Pedro Miguel Rosaldo García inauguró el 18 de diciembre una cancha rehabilitada en la colonia López Mateos y anunció cuatro entregas adicionales antes de finalizar el año. Indicó que los espacios públicos no deben utilizarse para obtener lucro."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo, cobertura directa",
+          "https://diariodelistmo.com/coatzacoalcos/cuatro-canchas-deportivas-seran-entregadas-en-coatzacoalcos-antes-de-terminar-el-ano-alcalde-pedro-miguel-rosaldo-20261218-0041.html"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "fraudes-bienestar-19dic26",
+      "date": "2026-12-19",
+      "title": "Bienestar alerta sobre falsos apoyos en Coatzacoalcos",
+      "summary": "La delegación regional de Bienestar alertó el 18 de diciembre sobre engaños telefónicos tras conocer el caso de un adulto mayor que perdió ocho mil pesos por un supuesto apoyo de vivienda. Se recomienda verificar cualquier oferta directamente con la dependencia antes de entregar dinero.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=fraudes-bienestar-19dic26",
+      "body": [
+        "La delegación regional de Bienestar alertó el 18 de diciembre sobre engaños telefónicos tras conocer el caso de un adulto mayor que perdió ocho mil pesos por un supuesto apoyo de vivienda. Se recomienda verificar cualquier oferta directamente con la dependencia antes de entregar dinero."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo, entrevista a delegación regional",
+          "https://diariodelistmo.com/coatzacoalcos/adulto-mayor-pierde-dinero-por-falso-apoyo-de-conavi-alertan-por-fraudes-con-programas-sociales-en-coatzacoalcos-20261218-0006.html"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
       "id": "mercado-hidalgo-18dic26",
       "date": "2026-12-18",
       "title": "Mercado Hidalgo enfrenta una temporada de ventas bajas",
@@ -1046,7 +1107,7 @@
       "title": "Comerciantes de El Rabón solicitan devolución de un casco",
       "summary": "Comerciantes de Las Choapas difundieron una grabación por la presunta sustracción de un casco en un negocio de la carretera al Cerro de Nanchital. Solicitan recuperarlo y consideran presentar una denuncia.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=casco-rabon-16dic26",
       "body": [
         "Comerciantes de Las Choapas difundieron una grabación por la presunta sustracción de un casco en un negocio de la carretera al Cerro de Nanchital. Solicitan recuperarlo y consideran presentar una denuncia."
@@ -1084,7 +1145,7 @@
       "title": "Frente frío 13: lluvias y Norte en Coatzacoalcos",
       "summary": "El pronóstico regional para este jueves contempla temperaturas de 18 a 25 °C en Coatzacoalcos y Minatitlán, con lluvias y viento del Norte. Se recomienda consultar los avisos de Protección Civil.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=frente13-coatza-17dic26",
       "body": [
         "El pronóstico regional para este jueves contempla temperaturas de 18 a 25 °C en Coatzacoalcos y Minatitlán, con lluvias y viento del Norte. Se recomienda consultar los avisos de Protección Civil."
@@ -1183,7 +1244,7 @@
       "title": "Coatzacoalcos bajo vigilancia por lluvias y Norte",
       "summary": "El pronóstico regional contempla lluvias y viento del Norte; las cuencas del sur permanecen bajo vigilancia por posibles crecidas. Los acumulados locales pueden variar.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=clima-coatza-15dic26",
       "body": [
         "El pronóstico regional contempla lluvias y viento del Norte; las cuencas del sur permanecen bajo vigilancia por posibles crecidas. Los acumulados locales pueden variar."
