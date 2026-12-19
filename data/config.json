@@ -46,6 +46,101 @@
   "editorial_articles": [
     {
       "section": "las-choapas",
+      "id": "mercado-hidalgo-18dic26",
+      "date": "2026-12-18",
+      "title": "Mercado Hidalgo enfrenta una temporada de ventas bajas",
+      "summary": "Locatarios de Las Choapas reportaron el 17 de diciembre pérdidas de hasta 30% en sus ventas. Evarista Sainz Ríos, tesorera del patronato, atribuyó la falta de recuperación al encarecimiento de mercancías y a las deudas familiares. La cifra corresponde al reporte de comerciantes, no a un censo municipal.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=mercado-hidalgo-18dic26",
+      "body": [
+        "Locatarios de Las Choapas reportaron el 17 de diciembre pérdidas de hasta 30% en sus ventas. Evarista Sainz Ríos, tesorera del patronato, atribuyó la falta de recuperación al encarecimiento de mercancías y a las deudas familiares. La cifra corresponde al reporte de comerciantes, no a un censo municipal."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/estatal/productos-caros-y-deudas-afectan-las-ventas-en-el-mercado-hidalgo-de-las-choapas-20261217-0051.html"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "joroba-trafico-18dic26",
+      "date": "2026-12-18",
+      "title": "Cuatro percances complicaron el tránsito en el puente Joroba",
+      "summary": "El 18 de diciembre se registraron al menos cuatro percances que agravaron las filas en los accesos a Coatzacoalcos. El congestionamiento alcanzó el distribuidor vial y la conexión con la Transístmica. No se confirma que persista esta noche.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=joroba-trafico-18dic26",
+      "body": [
+        "El 18 de diciembre se registraron al menos cuatro percances que agravaron las filas en los accesos a Coatzacoalcos. El congestionamiento alcanzó el distribuidor vial y la conexión con la Transístmica. No se confirma que persista esta noche."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/caos-vial-en-puente-joroba-de-coatzacoalcos-cuatro-percances-disparan-el-trafico-este-viernes--video-20261218-0047.html"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "vacaciones-mina-18dic26",
+      "date": "2026-12-18",
+      "title": "Inician vacaciones alumnos de 528 escuelas de Minatitlán",
+      "summary": "El regidor Juan Tena informó que el 18 de diciembre comienza el receso escolar en los planteles urbanos y rurales del municipio. El retorno anunciado es el 7 de enero de 2027.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=vacaciones-mina-18dic26",
+      "body": [
+        "El regidor Juan Tena informó que el 18 de diciembre comienza el receso escolar en los planteles urbanos y rurales del municipio. El retorno anunciado es el 7 de enero de 2027."
+      ],
+      "sources": [
+        [
+          "El Diario de Minatitlán",
+          "https://eldiariodeminatitlan.com.mx/2026/12/17/mas-de-500-escuelas-inician-vacaciones/"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "choque-acayucan-18dic26",
+      "date": "2026-12-18",
+      "title": "Choque múltiple afectó accesos carreteros de Acayucan",
+      "summary": "Tres tractocamiones y un automóvil estuvieron involucrados en un accidente reportado el 18 de diciembre cerca de la caseta 119 de la autopista La Tinaja–Cosoleacaque. El incidente complicó también los accesos por la vía libre. No se ha comprobado el estado actual de la circulación.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=choque-acayucan-18dic26",
+      "body": [
+        "Tres tractocamiones y un automóvil estuvieron involucrados en un accidente reportado el 18 de diciembre cerca de la caseta 119 de la autopista La Tinaja–Cosoleacaque. El incidente complicó también los accesos por la vía libre. No se ha comprobado el estado actual de la circulación."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/estatal/accidente-en-acayucan-afecta-la-autopista-y-los-accesos-por-la-carretera-transistmica-20261218-0050.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "betlehemita-diciembre-18dic26",
+      "date": "2026-12-18",
+      "title": "Exconvento Betlehemita ofrece actividades gratuitas durante diciembre",
+      "summary": "Margarita Peña Pineda, titular del recinto, informó que las exposiciones y actividades culturales continúan de 11 a 18 horas, con cierres el 25 de diciembre y 1 de enero. Hay talleres de grabado e ilustración digital y una muestra de tradiciones navideñas. Conviene confirmar los horarios de cada actividad.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=betlehemita-diciembre-18dic26",
+      "body": [
+        "Margarita Peña Pineda, titular del recinto, informó que las exposiciones y actividades culturales continúan de 11 a 18 horas, con cierres el 25 de diciembre y 1 de enero. Hay talleres de grabado e ilustración digital y una muestra de tradiciones navideñas. Conviene confirmar los horarios de cada actividad."
+      ],
+      "sources": [
+        [
+          "Imagen de Veracruz",
+          "https://imagendeveracruz.mx/veracruz/exconvento-betlehemita-ofrecera-talleres-cine-y-exposiciones-gratuitas-durante-diciembre-en-veracruz-20261218-0039.html"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
       "id": "prevencion-cohetes-18dic26",
       "date": "2026-12-18",
       "title": "Accidente con cohetes en Las Choapas recuerda la importancia de prevenir lesiones",
@@ -260,7 +355,7 @@
       "title": "Torre Pemex será entregada en comodato al Gobierno de Veracruz",
       "summary": "El gobierno estatal anunció que Pemex autorizó la entrega del edificio. Se prevé comenzar su rehabilitación en 2027 y estudiar la instalación de un museo en planta baja. La formalización del comodato y el diagnóstico de inversión siguen pendientes.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=torre-pemex-16dic26",
       "body": [
         "El gobierno estatal anunció que Pemex autorizó la entrega del edificio. Se prevé comenzar su rehabilitación en 2027 y estudiar la instalación de un museo en planta baja. La formalización del comodato y el diagnóstico de inversión siguen pendientes."
@@ -970,7 +1065,7 @@
       "title": "Migrante denuncia secuestro en los límites de Veracruz y Tabasco",
       "summary": "Un hombre atendido en la Casa del Migrante de Coatzacoalcos relató que él y cuatro compañeros fueron privados de la libertad y extorsionados en la frontera estatal. Su testimonio fue recogido por Diario del Istmo; no constituye una resolución judicial.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=migrante-frontera-16dic26",
       "body": [
         "Un hombre atendido en la Casa del Migrante de Coatzacoalcos relató que él y cuatro compañeros fueron privados de la libertad y extorsionados en la frontera estatal. Su testimonio fue recogido por Diario del Istmo; no constituye una resolución judicial."
@@ -1008,7 +1103,7 @@
       "title": "Nanchital: concluye reparación del acceso al mercado municipal",
       "summary": "Tras solicitudes de comerciantes, concluyó el miércoles la sustitución de la cortina metálica del acceso principal del mercado Antonio J. Bermúdez.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=mercado-nanchital-16dic26",
       "body": [
         "Tras solicitudes de comerciantes, concluyó el miércoles la sustitución de la cortina metálica del acceso principal del mercado Antonio J. Bermúdez."
@@ -1107,7 +1202,7 @@
       "title": "Baches en carretera de Las Choapas ponen en riesgo a motociclistas",
       "summary": "Un motociclista resultó lesionado tras caer en un bache en el kilómetro 8 de la carretera a Cerro de Nanchital. Protección Civil lo trasladó al hospital. El incidente evidencia el riesgo vial del tramo.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=baches-km8-15dic26",
       "body": [
         "Un motociclista resultó lesionado tras caer en un bache en el kilómetro 8 de la carretera a Cerro de Nanchital. Protección Civil lo trasladó al hospital. El incidente evidencia el riesgo vial del tramo."
@@ -1145,7 +1240,7 @@
       "title": "Incendio de tráiler afectó la circulación en la carretera a Ocozocoautla",
       "summary": "El 14 de diciembre se reportó un cierre parcial cerca de Cinco de Mayo, en Coatzacoalcos, por el incendio de una unidad de carga. No se ha confirmado aquí la reapertura.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=incendio-trailer-14dic26",
       "body": [
         "El 14 de diciembre se reportó un cierre parcial cerca de Cinco de Mayo, en Coatzacoalcos, por el incendio de una unidad de carga. No se ha confirmado aquí la reapertura."
