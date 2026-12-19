@@ -45,6 +45,25 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "veracruz",
+      "id": "cab-ruiz-cortines-19dic26",
+      "date": "2026-12-19",
+      "title": "Mantenimiento de CAB afectó circulación en Ruiz Cortines",
+      "summary": "El viernes 18 de diciembre, trabajos de mantenimiento de CAB redujeron a un carril la circulación hacia el sur del bulevar Ruiz Cortines, a la altura de La Petrolera. El reporte de Imagen de Veracruz no precisó cuándo concluirían las labores. No se ha confirmado que el cierre continúe este sábado; conviene revisar el tránsito antes de salir.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cab-ruiz-cortines-19dic26",
+      "body": [
+        "El viernes 18 de diciembre, trabajos de mantenimiento de CAB redujeron a un carril la circulación hacia el sur del bulevar Ruiz Cortines, a la altura de La Petrolera. El reporte de Imagen de Veracruz no precisó cuándo concluirían las labores. No se ha confirmado que el cierre continúe este sábado; conviene revisar el tránsito antes de salir."
+      ],
+      "sources": [
+        [
+          "Imagen de Veracruz, cobertura directa",
+          "https://imagendeveracruz.mx/veracruz/trabajos-de-cab-provocan-trafico-en-el-bulevar-ruiz-cortines-de-boca-del-rio-cierran-dos-carriles-20261218-0040.html"
+        ]
+      ]
+    },
+    {
       "section": "las-choapas",
       "id": "sismo-choapas-19dic26",
       "date": "2026-12-19",
@@ -340,7 +359,7 @@
       "title": "Operación Salvavidas refuerza seguridad en playas de Veracruz",
       "summary": "El 17 de diciembre se presentó el operativo coordinado por Marina para las vacaciones del 18 de diciembre al 6 de enero de 2027. Imagen de Veracruz reportó once puestos de atención y 183 elementos, con apoyo de autoridades municipales, Protección Civil y Cruz Roja.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=salvavidas-invierno-17dic26",
       "body": [
         "El 17 de diciembre se presentó el operativo coordinado por Marina para las vacaciones del 18 de diciembre al 6 de enero de 2027. Imagen de Veracruz reportó once puestos de atención y 183 elementos, con apoyo de autoridades municipales, Protección Civil y Cruz Roja."
