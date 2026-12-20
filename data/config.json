@@ -45,6 +45,101 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "coatzacoalcos",
+      "id": "bazares-coatza-20dic26",
+      "date": "2026-12-20",
+      "title": "Espacios gratuitos impulsaron a emprendedores de Coatzacoalcos",
+      "summary": "El balance difundido el 19 de diciembre señala un ahorro conjunto de 216 mil pesos para comerciantes participantes en bazares y exposiciones municipales durante 2026. El padrón reportado reúne a 366 comerciantes.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=bazares-coatza-20dic26",
+      "body": [
+        "El balance difundido el 19 de diciembre señala un ahorro conjunto de 216 mil pesos para comerciantes participantes en bazares y exposiciones municipales durante 2026. El padrón reportado reúne a 366 comerciantes."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo, cobertura local",
+          "https://diariodelistmo.com/coatzacoalcos/emprendedores-de-coatzacoalcos-ahorraron-216-mil-pesos-en-espacios-gratuitos-durante-2026-20261219-0010.html"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "esterilizacion-nanchital-20dic26",
+      "date": "2026-12-20",
+      "title": "Nanchital reactiva jornadas de esterilización de mascotas",
+      "summary": "La Dirección de Salud Municipal retomó las intervenciones para perros y gatos en la Unidad Deportiva Guadalupe Tepeyac. Los propietarios deben consultar el registro y las próximas fechas con la dependencia municipal.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=esterilizacion-nanchital-20dic26",
+      "body": [
+        "La Dirección de Salud Municipal retomó las intervenciones para perros y gatos en la Unidad Deportiva Guadalupe Tepeyac. Los propietarios deben consultar el registro y las próximas fechas con la dependencia municipal."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo, cobertura local",
+          "https://diariodelistmo.com/estatal/exhortan-a-duenos-de-mascotas-a-aprovechar-las-jornadas-de-esterilizacion-en-nanchital-20261219-0023.html"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "cartillas-agua-dulce-20dic26",
+      "date": "2026-12-20",
+      "title": "Agua Dulce entrega cartillas militares este domingo",
+      "summary": "Los jóvenes de la clase 2007 y remisos que realizaron el trámite podrán acudir este 20 de diciembre al primer piso del palacio municipal. La cobertura local informa atención de 8 a 13 horas; conviene confirmar los requisitos con la autoridad municipal.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cartillas-agua-dulce-20dic26",
+      "body": [
+        "Los jóvenes de la clase 2007 y remisos que realizaron el trámite podrán acudir este 20 de diciembre al primer piso del palacio municipal. La cobertura local informa atención de 8 a 13 horas; conviene confirmar los requisitos con la autoridad municipal."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo, cobertura local",
+          "https://diariodelistmo.com/estatal/anuncian-entrega-de-cartillas-militares-para-jovenes-de-la-clase-2007-y-remisos-en-agua-dulce-20261219-0036.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "vigilancia-vacaciones-20dic26",
+      "date": "2026-12-20",
+      "title": "Refuerzan vigilancia vacacional en Veracruz y Boca del Río",
+      "summary": "El comandante de la Policía Municipal de Veracruz informó el 19 de diciembre que se prevé desplegar entre 1,500 y 1,600 elementos de distintas corporaciones durante las vacaciones. La vigilancia se concentrará en áreas comerciales y turísticas.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=vigilancia-vacaciones-20dic26",
+      "body": [
+        "El comandante de la Policía Municipal de Veracruz informó el 19 de diciembre que se prevé desplegar entre 1,500 y 1,600 elementos de distintas corporaciones durante las vacaciones. La vigilancia se concentrará en áreas comerciales y turísticas."
+      ],
+      "sources": [
+        [
+          "Imagen de Veracruz, cobertura local",
+          "https://imagendeveracruz.mx/veracruz/veracruz-refuerza-seguridad-por-vacaciones-decembrinas-desplegaran-hasta-mil-600-elementos-policiacos-20261219-0034.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "ventas-navidad-veracruz-20dic26",
+      "date": "2026-12-20",
+      "title": "Comercios de Veracruz reportan repunte de ventas navideñas",
+      "summary": "Canaco reportó un aumento de las compras decembrinas, asociado al pago de aguinaldos y a la demanda de regalos, alimentos y artículos para las celebraciones.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=ventas-navidad-veracruz-20dic26",
+      "body": [
+        "Canaco reportó un aumento de las compras decembrinas, asociado al pago de aguinaldos y a la demanda de regalos, alimentos y artículos para las celebraciones."
+      ],
+      "sources": [
+        [
+          "Imagen de Veracruz, cobertura local",
+          "https://imagendeveracruz.mx/veracruz/repuntan-ventas-en-comercios-de-veracruz-por-compras-navidenas-y-pago-de-aguinaldos-canaco-20261219-0030.html"
+        ]
+      ]
+    },
+    {
       "section": "las-choapas",
       "id": "parroquia-avances-19dic26",
       "date": "2026-12-19",
@@ -268,7 +363,7 @@
       "title": "Choque múltiple afectó accesos carreteros de Acayucan",
       "summary": "Tres tractocamiones y un automóvil estuvieron involucrados en un accidente reportado el 18 de diciembre cerca de la caseta 119 de la autopista La Tinaja–Cosoleacaque. El incidente complicó también los accesos por la vía libre. No se ha comprobado el estado actual de la circulación.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=choque-acayucan-18dic26",
       "body": [
         "Tres tractocamiones y un automóvil estuvieron involucrados en un accidente reportado el 18 de diciembre cerca de la caseta 119 de la autopista La Tinaja–Cosoleacaque. El incidente complicó también los accesos por la vía libre. No se ha comprobado el estado actual de la circulación."
@@ -344,7 +439,7 @@
       "title": "Comerciantes de Nanchital esperan repunte de ventas navideñas",
       "summary": "Vendedores de nacimientos y figuras religiosas instalados junto al mercado Antonio J. Bermúdez reportaron ventas bajas antes de Navidad, de acuerdo con Diario del Istmo este 18 de diciembre. Esperan una recuperación en los próximos días.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=ventas-nanchital-18dic26",
       "body": [
         "Vendedores de nacimientos y figuras religiosas instalados junto al mercado Antonio J. Bermúdez reportaron ventas bajas antes de Navidad, de acuerdo con Diario del Istmo este 18 de diciembre. Esperan una recuperación en los próximos días."
@@ -401,7 +496,7 @@
       "title": "Obras del acueducto retrasan tránsito hacia Coatzacoalcos",
       "summary": "Automovilistas reportaron demoras superiores a 40 minutos el 17 de diciembre por trabajos junto a la carretera desde Villahermosa. Los traslados hacia Coatzacoalcos, Nanchital y Agua Dulce resultaron afectados. Conviene prever tiempo adicional y atender la señalización vial; no se confirma que las demoras continúen esta noche.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=acueducto-trafico-17dic26",
       "body": [
         "Automovilistas reportaron demoras superiores a 40 minutos el 17 de diciembre por trabajos junto a la carretera desde Villahermosa. Los traslados hacia Coatzacoalcos, Nanchital y Agua Dulce resultaron afectados. Conviene prever tiempo adicional y atender la señalización vial; no se confirma que las demoras continúen esta noche."
@@ -458,7 +553,7 @@
       "title": "Pescadores de Veracruz reportan interrupción de labores por el Norte",
       "summary": "José Ventura, representante de pescadores Bajo la Planchilla, explicó a XEU el 17 de diciembre que el viento y el oleaje han impedido salir a pescar durante varios días. La navegación menor permanece condicionada por el tiempo; no se ha confirmado una escasez de productos para Navidad.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=pescadores-norte-17dic26",
       "body": [
         "José Ventura, representante de pescadores Bajo la Planchilla, explicó a XEU el 17 de diciembre que el viento y el oleaje han impedido salir a pescar durante varios días. La navegación menor permanece condicionada por el tiempo; no se ha confirmado una escasez de productos para Navidad."
@@ -1282,7 +1377,7 @@
       "title": "Veracruz: persisten lluvias y se vigila otro frente para el fin de semana",
       "summary": "El SMN prevé lluvias muy fuertes en zonas de Veracruz este jueves por el frente 13. Protección Civil estatal también vigila otro sistema frontal para el sábado; la evolución del tiempo puede cambiar.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=tiempo-veracruz-17dic26",
       "body": [
         "El SMN prevé lluvias muy fuertes en zonas de Veracruz este jueves por el frente 13. Protección Civil estatal también vigila otro sistema frontal para el sábado; la evolución del tiempo puede cambiar."
