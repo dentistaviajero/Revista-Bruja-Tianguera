@@ -140,6 +140,64 @@
       ]
     },
     {
+      "id": "kling-45-preview-diciembre-2026",
+      "section": "ciencia",
+      "title": "Kling 4.5: ¿la inteligencia artificial acaba de poner un estudio de animación en nuestras manos?",
+      "summary": "La versión preliminar de Kling 4.5 permite generar videos de hasta 45 segundos con sonido y diálogo. Exploramos sus posibilidades para animadores, docentes y pequeños negocios, y lo que todavía debes saber antes de pagar.",
+      "date": "2026-12-20",
+      "author": "Dentista Viajero",
+      "correspondent": "dentista",
+      "published": true,
+      "url": "/articulo.html?id=kling-45-preview-diciembre-2026",
+      "body": [
+        "Por Dentista Viajero · Especial Tecnociencia · Revista Bruja Tiangüera.",
+        "Imagina que tienes un personaje dibujado en una libreta, una historia que llevas años queriendo contar y ningún estudio de animación que pueda producirla. Ahora imagina que escribes cómo debe comenzar, qué debe decir ese personaje y cómo quieres que termine la escena. En menos de un minuto de pantalla cabe una pequeña aventura. Esa es la apuesta de Kling 4.5 Preview, el nuevo modelo de inteligencia artificial para generar video de Kling AI, desarrollado por Kuaishou.",
+        "¿Qué acaba de cambiar? El 14 de diciembre de 2026 Kling anunció el acceso anticipado para suscriptores; el 16 de diciembre comunicó su apertura general en la web y el escritorio. El nombre Preview importa: se trata de una versión preliminar, no del lanzamiento de la edición definitiva ni de una garantía de que todas las funciones estén disponibles en cualquier plataforma.",
+        "De 15 a 45 segundos: el salto narrativo. Kling 3.0, presentado en febrero, permitía secuencias de hasta 15 segundos; Kling 4.0, anunciado en octubre, elevó ese límite a 30. Con 4.5 Preview se alcanza un máximo de 45 segundos por generación. No significa que el video esté listo en 45 segundos: esa es la duración del resultado, no el tiempo de procesamiento.",
+        "¿Qué se puede crear? El modelo admite instrucciones escritas, una imagen como fotograma inicial o una pareja de imágenes para marcar el comienzo y el final. Los clips duran entre 3 y 45 segundos. En la modalidad documentada se puede elegir un borrador de 480p o una salida de 1080p, con formatos horizontales, cuadrados o verticales para las redes sociales. Los textos extensos permiten describir acciones, planos y ritmo de una historia, aunque el resultado sigue exigiendo revisión.",
+        "Un cambio especialmente interesante es el audio integrado. Kling anuncia mejoras en la música ambiental, efectos, diálogo y sincronización labial, junto con más idiomas y variantes de pronunciación, incluido el español latinoamericano. Para un creador mexicano que desea narrar en su propio idioma, esto abre una alternativa a producir por separado la animación y todas las voces. La pronunciación de nombres, términos técnicos y sincronía aún deben comprobarse.",
+        "¿Para qué sirve a un creador independiente?",
+        "Un ilustrador podría probar una escena de anime original antes de contratar una producción completa. Un maestro podría convertir un personaje educativo en una pequeña explicación audiovisual. Un comercio local podría mostrar un producto mediante una historia, en vez de limitarse a publicar una fotografía. También es una herramienta para visualizar un guion, ensayar encuadres o presentar una idea ante un cliente sin fabricar primero todos los elementos de un rodaje.",
+        "Un ejemplo cercano: en el Club de Pippo, tres personajes originales podrían protagonizar un microcuento sobre el cepillado. Los primeros segundos muestran el problema; después, Pippo explica el hábito con una demostración sencilla; al final, sus amigos invitan a practicarlo. Lo importante no son los destellos ni una escena llena de acción, sino que un niño comprenda el mensaje. Es una propuesta de aplicación, no un video producido o evaluado por esta revista.",
+        "Cómo hacer tu primera prueba: 1) escribe un guion breve con inicio, desarrollo y cierre; 2) prepara un dibujo propio como primer fotograma si quieres que el personaje arranque con un diseño concreto; 3) elige la duración y el formato 9:16 si harás un Reel; 4) describe por intervalos la acción, la cámara y el diálogo; 5) prueba en 480p cuando esté disponible; 6) corrige los errores y genera la versión final en 1080p. Para historias complejas, puede convenir editar varios clips cortos en lugar de apostar todo a una sola generación larga.",
+        "¿En dónde se utiliza y cuánto cuesta? Consulta Kling AI en kling.ai desde el navegador o la aplicación de escritorio. El anuncio del 16 de diciembre señalaba que la versión móvil llegaría posteriormente; si tu teléfono muestra únicamente modelos anteriores, revisa el sitio web antes de contratar. También existe acceso mediante integraciones para desarrolladores; Vercel incorporó el modelo a su AI Gateway el 18 de diciembre.",
+        "Acceso general no equivale a generación gratuita ni ilimitada. Los créditos, modalidades y promociones pueden cambiar según el proveedor, la cuenta y la duración. Antes de pagar desde México, compara cuánto cuesta realmente generar y repetir un clip en la modalidad deseada, la moneda de cobro y los impuestos. Si tienes un presupuesto limitado, empieza con una escena corta y mide cuántos intentos necesitas para obtener un resultado publicable.",
+        "Lo que todavía no debemos confundir con una película terminada. Los modelos generativos pueden equivocarse en manos, objetos, continuidad, texto, identidad de personajes y diálogos. Que el fabricante anuncie mejoras no significa que desaparezcan esos errores. Tampoco conviene subir imágenes de menores o personas reales sin autorización; respeta los derechos de imagen, música y personajes, y evita presentar escenas sintéticas como si fueran grabaciones de hechos reales.",
+        "El veredicto editorial: Kling 4.5 Preview no sustituye al director, al escritor ni al animador. Su valor está en acercar una herramienta de producción audiovisual al alcance de proyectos pequeños, siempre que se use con criterio, presupuesto y supervisión. Para quienes tienen una historia propia que contar, estos 45 segundos pueden ser un punto de partida, no una obligación de producir más contenido."
+      ],
+      "media_url": "https://www.youtube.com/watch?v=PsKCdnXH3zY",
+      "sources": [
+        [
+          "Kling AI · Presentación oficial del 14 de diciembre de 2026",
+          "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access?tab=product-features"
+        ],
+        [
+          "Kling AI · Especificaciones de 4.5 Preview",
+          "https://kling.ai/release-note/release-notes/Kling_4_5_Preview"
+        ],
+        [
+          "Kling AI · Anuncio oficial de disponibilidad del 16 de diciembre",
+          "https://www.youtube.com/watch?v=PsKCdnXH3zY"
+        ],
+        [
+          "Kuaishou · Lanzamiento de Kling 3.0",
+          "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be"
+        ],
+        [
+          "Kuaishou · Lanzamiento de Kling 4.0",
+          "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-officially-launches-next-generation-kling-40-raising/"
+        ],
+        [
+          "Vercel · Disponibilidad y especificaciones en AI Gateway (18 de diciembre)",
+          "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway"
+        ],
+        [
+          "Kling AI · Plataforma oficial",
+          "https://kling.ai/"
+        ]
+      ]
+    },
+    {
       "section": "las-choapas",
       "id": "parroquia-avances-19dic26",
       "date": "2026-12-19",
