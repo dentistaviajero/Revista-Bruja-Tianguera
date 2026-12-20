@@ -45,21 +45,101 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "las-choapas",
+      "id": "parroquia-avances-19dic26",
+      "date": "2026-12-19",
+      "title": "Construcción de la parroquia del Sagrado Corazón sigue en etapa inicial",
+      "summary": "El reportaje del 18 de diciembre documenta avances intermitentes en la construcción del nuevo templo de Las Choapas. La obra depende de donaciones y actividades de recaudación; no existe fecha segura de conclusión.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=parroquia-avances-19dic26",
+      "body": [
+        "El reportaje del 18 de diciembre documenta avances intermitentes en la construcción del nuevo templo de Las Choapas. La obra depende de donaciones y actividades de recaudación; no existe fecha segura de conclusión."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo, cobertura directa",
+          "https://diariodelistmo.com/estatal/nueva-parroquia-del-sagrado-corazon-en-las-choapas-sigue-sin-avances-importantes-20261218-0029.html"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
+      "id": "motociclistas-19dic26",
+      "date": "2026-12-19",
+      "title": "Dos motociclistas reciben atención tras choque en avenida 20 de Noviembre",
+      "summary": "Foro Coatza informó el 19 de diciembre que dos motociclistas resultaron lesionados el viernes 18 frente a Estafeta. Protección Civil los trasladó al hospital Pedro Coronel. Las causas no están confirmadas oficialmente.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=motociclistas-19dic26",
+      "body": [
+        "Foro Coatza informó el 19 de diciembre que dos motociclistas resultaron lesionados el viernes 18 frente a Estafeta. Protección Civil los trasladó al hospital Pedro Coronel. Las causas no están confirmadas oficialmente."
+      ],
+      "sources": [
+        [
+          "Foro Coatza, cobertura local",
+          "https://forocoatza.com/noticias-locales/dos-motociclistas-resultan-lesionad0s-tras-fuerte-ch0que-en-las-choapas/"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "fugas-villahermosa-19dic26",
+      "date": "2026-12-19",
+      "title": "Villahermosa inicia programa de reparación de fugas en 28 colonias",
+      "summary": "La alcaldesa de Centro, Yolanda Osuna Huerta, anunció el 19 de diciembre un programa emergente de reparación de fugas en 28 colonias. Señaló que parte de la infraestructura tiene más de cuatro décadas de servicio y que el programa continuará en 2027.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=fugas-villahermosa-19dic26",
+      "body": [
+        "La alcaldesa de Centro, Yolanda Osuna Huerta, anunció el 19 de diciembre un programa emergente de reparación de fugas en 28 colonias. Señaló que parte de la infraestructura tiene más de cuatro décadas de servicio y que el programa continuará en 2027."
+      ],
+      "sources": [
+        [
+          "XEVT, declaraciones de la alcaldesa",
+          "https://www.xevt.com/tabasco/arranca-plan-de-atencion-a-fugas-de-agua-potable-en-villahermosa-abarcara-28-colonias/456914"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "bodas-paraiso-19dic26",
+      "date": "2026-12-19",
+      "title": "Treinta y nueve parejas celebran bodas colectivas en Paraíso",
+      "summary": "El Ayuntamiento de Paraíso, Tabasco, organizó una jornada de matrimonios colectivos en la que 39 parejas formalizaron su unión, según la cobertura de XEVT del 19 de diciembre.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=bodas-paraiso-19dic26",
+      "body": [
+        "El Ayuntamiento de Paraíso, Tabasco, organizó una jornada de matrimonios colectivos en la que 39 parejas formalizaron su unión, según la cobertura de XEVT del 19 de diciembre."
+      ],
+      "sources": [
+        [
+          "XEVT",
+          "https://www.xevt.com/tabasco/paraiso-celebra-bodas-colectivas-2026-con-39-parejas/456952"
+        ]
+      ]
+    },
+    {
       "section": "veracruz",
       "id": "cab-ruiz-cortines-19dic26",
       "date": "2026-12-19",
       "title": "Mantenimiento de CAB afectó circulación en Ruiz Cortines",
-      "summary": "El viernes 18 de diciembre, trabajos de mantenimiento de CAB redujeron a un carril la circulación hacia el sur del bulevar Ruiz Cortines, a la altura de La Petrolera. El reporte de Imagen de Veracruz no precisó cuándo concluirían las labores. No se ha confirmado que el cierre continúe este sábado; conviene revisar el tránsito antes de salir.",
+      "summary": "CAB confirmó el sábado 19 de diciembre que continúan las obras hidráulicas entre Angostura y Cerrada Cocuite Sur, sobre Ruiz Cortines. La reapertura se prevé para el domingo 20, sin confirmación de que ya haya ocurrido. Se recomienda utilizar rutas alternas.",
       "author": "Redacción Bruja Magazine Lifestyle",
       "published": true,
       "url": "/articulo.html?id=cab-ruiz-cortines-19dic26",
       "body": [
-        "El viernes 18 de diciembre, trabajos de mantenimiento de CAB redujeron a un carril la circulación hacia el sur del bulevar Ruiz Cortines, a la altura de La Petrolera. El reporte de Imagen de Veracruz no precisó cuándo concluirían las labores. No se ha confirmado que el cierre continúe este sábado; conviene revisar el tránsito antes de salir."
+        "CAB confirmó el sábado 19 de diciembre que continúan las obras hidráulicas entre Angostura y Cerrada Cocuite Sur, sobre Ruiz Cortines. La reapertura se prevé para el domingo 20, sin confirmación de que ya haya ocurrido. Se recomienda utilizar rutas alternas."
       ],
       "sources": [
         [
           "Imagen de Veracruz, cobertura directa",
           "https://imagendeveracruz.mx/veracruz/trabajos-de-cab-provocan-trafico-en-el-bulevar-ruiz-cortines-de-boca-del-rio-cierran-dos-carriles-20261218-0040.html"
+        ],
+        [
+          "XEU, aviso de CAB del 19 de diciembre",
+          "https://xeu.mx/boca-del-rio/1444293/toma-en-cuenta-la-reduccin-de-carriles-al-transitar-en-esta-zona-de-boca-del-rio"
         ]
       ]
     },
@@ -302,7 +382,7 @@
       "title": "Coppel reabre en Las Choapas con instalaciones renovadas",
       "summary": "Tras más de un año de cierre por el incendio de 2025, la sucursal retomó operaciones. El nuevo inmueble cuenta con espacios de circulación más amplios, escalera, elevador y rociadores contra incendios. Diario del Istmo informa que Protección Civil municipal inspeccionó las instalaciones antes de la reapertura.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=coppel-reapertura-17dic26",
       "body": [
         "Tras más de un año de cierre por el incendio de 2025, la sucursal retomó operaciones. El nuevo inmueble cuenta con espacios de circulación más amplios, escalera, elevador y rociadores contra incendios. Diario del Istmo informa que Protección Civil municipal inspeccionó las instalaciones antes de la reapertura."
@@ -340,7 +420,7 @@
       "title": "Acayucan cancela diez proyectos de obra pública",
       "summary": "Diario del Istmo informó el 17 de diciembre que el Ayuntamiento canceló diez proyectos por más de 34 millones de pesos. Entre ellos figuran la adquisición de un terreno para la Guardia Nacional y trabajos de drenaje en la colonia Miguel Alemán.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=acayucan-obras-17dic26",
       "body": [
         "Diario del Istmo informó el 17 de diciembre que el Ayuntamiento canceló diez proyectos por más de 34 millones de pesos. Entre ellos figuran la adquisición de un terreno para la Guardia Nacional y trabajos de drenaje en la colonia Miguel Alemán."
@@ -397,7 +477,7 @@
       "title": "Productores de Las Choapas pueden solicitar semilla gratuita de maíz",
       "summary": "La Dirección de Fomento Agropecuario difundió un apoyo de SEDARPA con semilla suficiente para una hectárea. La convocatoria termina esta semana. Los interesados pueden acudir a la oficina municipal del centro, en el antiguo local de Minoni, de lunes a viernes de 8:00 a 16:00.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=semilla-maiz-16dic26",
       "body": [
         "La Dirección de Fomento Agropecuario difundió un apoyo de SEDARPA con semilla suficiente para una hectárea. La convocatoria termina esta semana. Los interesados pueden acudir a la oficina municipal del centro, en el antiguo local de Minoni, de lunes a viernes de 8:00 a 16:00."
@@ -416,7 +496,7 @@
       "title": "Caretta MX anuncia registro federal de playas de Agua Dulce y Coatzacoalcos",
       "summary": "La fundación informó que obtuvo reconocimiento federal del litoral de ambos municipios para fortalecer la conservación de tortugas marinas. También anunció colaboración educativa con la Universidad Veracruzana y contempla iniciativas de ecoturismo.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=caretta-playas-16dic26",
       "body": [
         "La fundación informó que obtuvo reconocimiento federal del litoral de ambos municipios para fortalecer la conservación de tortugas marinas. También anunció colaboración educativa con la Universidad Veracruzana y contempla iniciativas de ecoturismo."
