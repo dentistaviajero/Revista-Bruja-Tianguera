@@ -45,6 +45,82 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "sureste",
+      "id": "presupuesto-agua-dulce-20dic26",
+      "date": "2026-12-20",
+      "title": "Diputada informa asignación de más de 238 millones para Agua Dulce en 2027",
+      "summary": "La diputada local Ingrid Calderón declaró el 19 de diciembre que Agua Dulce contará con 238 millones 369 mil 424.99 pesos en 2027. Rechazó versiones sobre un recorte de 49 por ciento. La cifra se atribuye a la legisladora; no se cotejó directamente con el decreto presupuestario.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=presupuesto-agua-dulce-20dic26",
+      "body": [
+        "La diputada local Ingrid Calderón declaró el 19 de diciembre que Agua Dulce contará con 238 millones 369 mil 424.99 pesos en 2027. Rechazó versiones sobre un recorte de 49 por ciento. La cifra se atribuye a la legisladora; no se cotejó directamente con el decreto presupuestario."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo, 19 de diciembre",
+          "https://diariodelistmo.com/estatal/agua-dulce-recibira-mas-de-238-millones-de-pesos-de-presupuesto-en-2027-afirma-diputada-20261219-0038.html"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "alerta-lluvias-tabasco-20dic26",
+      "date": "2026-12-20",
+      "title": "Tabasco: advierten lluvias intensas para Nochebuena",
+      "summary": "Protección Civil advirtió, según El Heraldo de Tabasco del 20 de diciembre, sobre lluvias muy fuertes a torrenciales aisladas para el 24 de diciembre y rachas de hasta 80 km/h. Se vigilan posibles aumentos en nueve ríos. Consulta los avisos oficiales actualizados antes de viajar y evita cruzar corrientes de agua.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=alerta-lluvias-tabasco-20dic26",
+      "body": [
+        "Protección Civil advirtió, según El Heraldo de Tabasco del 20 de diciembre, sobre lluvias muy fuertes a torrenciales aisladas para el 24 de diciembre y rachas de hasta 80 km/h. Se vigilan posibles aumentos en nueve ríos. Consulta los avisos oficiales actualizados antes de viajar y evita cruzar corrientes de agua."
+      ],
+      "sources": [
+        [
+          "El Heraldo de Tabasco, 20 de diciembre",
+          "https://oem.com.mx/elheraldodetabasco/local/alerta-amarilla-habran-lluvias-torrenciales-y-vientos-de-80-km-h-en-tabasco-33683781"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "norte-nochebuena-20dic26",
+      "date": "2026-12-20",
+      "title": "Prevén Norte de hasta 80 km/h en Nochebuena",
+      "summary": "El meteorólogo Roel Ayala, de Conagua, informó a XEU el 20 de diciembre que un nuevo frente frío podría generar rachas de 70 a 80 km/h en Veracruz y Boca del Río durante la tarde del 24 de diciembre. Es un pronóstico sujeto a cambios; consulta los avisos oficiales antes de realizar actividades al aire libre.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=norte-nochebuena-20dic26",
+      "body": [
+        "El meteorólogo Roel Ayala, de Conagua, informó a XEU el 20 de diciembre que un nuevo frente frío podría generar rachas de 70 a 80 km/h en Veracruz y Boca del Río durante la tarde del 24 de diciembre. Es un pronóstico sujeto a cambios; consulta los avisos oficiales antes de realizar actividades al aire libre."
+      ],
+      "sources": [
+        [
+          "XEU, 20 de diciembre",
+          "https://xeu.mx/boca-del-rio/1444364/preven-norte-con-rachas-de-hasta-80-kmh-para-nochebuena-en-veracruz-checa-a-que-hora-ingresa"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "cab-juan-pablo-20dic26",
+      "date": "2026-12-20",
+      "title": "Anuncian trabajos hidráulicos en avenida Juan Pablo II",
+      "summary": "CAB anunció trabajos en avenida Juan Pablo II entre Balboa y Almagro, fraccionamiento Virginia, a partir de las 9:00 del lunes 21 de diciembre, con duración prevista de 48 horas. Se recomienda utilizar rutas alternas y respetar los señalamientos. La conclusión de los trabajos aún no está confirmada.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cab-juan-pablo-20dic26",
+      "body": [
+        "CAB anunció trabajos en avenida Juan Pablo II entre Balboa y Almagro, fraccionamiento Virginia, a partir de las 9:00 del lunes 21 de diciembre, con duración prevista de 48 horas. Se recomienda utilizar rutas alternas y respetar los señalamientos. La conclusión de los trabajos aún no está confirmada."
+      ],
+      "sources": [
+        [
+          "Meganoticias, 19 de diciembre",
+          "https://www.meganoticias.mx/veracruz/noticia/cierres-viales-en-boca-del-r%C3%ADo-por-trabajos-en-drenaje-sanitario/799690"
+        ]
+      ]
+    },
+    {
       "section": "coatzacoalcos",
       "id": "bazares-coatza-20dic26",
       "date": "2026-12-20",
@@ -684,7 +760,7 @@
       "title": "Treinta y nueve parejas celebran bodas colectivas en Paraíso",
       "summary": "El Ayuntamiento de Paraíso, Tabasco, organizó una jornada de matrimonios colectivos en la que 39 parejas formalizaron su unión, según la cobertura de XEVT del 19 de diciembre.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=bodas-paraiso-19dic26",
       "body": [
         "El Ayuntamiento de Paraíso, Tabasco, organizó una jornada de matrimonios colectivos en la que 39 parejas formalizaron su unión, según la cobertura de XEVT del 19 de diciembre."
@@ -825,7 +901,7 @@
       "title": "Inician vacaciones alumnos de 528 escuelas de Minatitlán",
       "summary": "El regidor Juan Tena informó que el 18 de diciembre comienza el receso escolar en los planteles urbanos y rurales del municipio. El retorno anunciado es el 7 de enero de 2027.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=vacaciones-mina-18dic26",
       "body": [
         "El regidor Juan Tena informó que el 18 de diciembre comienza el receso escolar en los planteles urbanos y rurales del municipio. El retorno anunciado es el 7 de enero de 2027."
@@ -863,7 +939,7 @@
       "title": "Exconvento Betlehemita ofrece actividades gratuitas durante diciembre",
       "summary": "Margarita Peña Pineda, titular del recinto, informó que las exposiciones y actividades culturales continúan de 11 a 18 horas, con cierres el 25 de diciembre y 1 de enero. Hay talleres de grabado e ilustración digital y una muestra de tradiciones navideñas. Conviene confirmar los horarios de cada actividad.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=betlehemita-diciembre-18dic26",
       "body": [
         "Margarita Peña Pineda, titular del recinto, informó que las exposiciones y actividades culturales continúan de 11 a 18 horas, con cierres el 25 de diciembre y 1 de enero. Hay talleres de grabado e ilustración digital y una muestra de tradiciones navideñas. Conviene confirmar los horarios de cada actividad."
@@ -939,7 +1015,7 @@
       "title": "Disminuye el Norte en Veracruz; advierten nuevo aumento del viento el sábado",
       "summary": "Imagen de Veracruz informó este viernes, con base en Protección Civil estatal, que el viento disminuiría a 15–30 km/h en la costa. Para el sábado 19 se prevén rachas de 40–60 km/h y oleaje de dos a tres metros. Conviene consultar los avisos actualizados antes de acudir a la playa.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=norte-fin-semana-18dic26",
       "body": [
         "Imagen de Veracruz informó este viernes, con base en Protección Civil estatal, que el viento disminuiría a 15–30 km/h en la costa. Para el sábado 19 se prevén rachas de 40–60 km/h y oleaje de dos a tres metros. Conviene consultar los avisos actualizados antes de acudir a la playa."
