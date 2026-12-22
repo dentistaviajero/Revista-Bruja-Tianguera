@@ -45,6 +45,126 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "las-choapas",
+      "id": "choapas-menor-mordedura-21dic26",
+      "date": "2026-12-21",
+      "title": "Menor recibe atención médica tras mordeduras de perro en Las Choapas",
+      "summary": "Un niño de cuatro años fue atendido por lesiones en la colonia Anáhuac; su evolución posterior al traslado no ha sido confirmada.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=choapas-menor-mordedura-21dic26",
+      "body": [
+        "Un niño de cuatro años fue atendido por lesiones en la colonia Anáhuac; su evolución posterior al traslado no ha sido confirmada.",
+        "El medio informó que el menor recibió atención en el Hospital Pedro Coronel y que sus familiares solicitaron trasladarlo a otra institución."
+      ],
+      "sources": [
+        [
+          "Diario de Xalapa",
+          "https://oem.com.mx/diariodexalapa/local/nino-de-4-anos-atacado-por-un-perro-en-las-choapas-sigue-grave-en-el-hospital-33695757"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "cuadra-navidad-coatza-22dic26",
+      "date": "2026-12-22",
+      "title": "Reconocen a la cuadra más navideña de Coatzacoalcos",
+      "summary": "La calle Prolongación Juárez, en Benito Juárez Norte, ganó el concurso municipal de decoración.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cuadra-navidad-coatza-22dic26",
+      "body": [
+        "La calle Prolongación Juárez, en Benito Juárez Norte, ganó el concurso municipal de decoración.",
+        "Vecinos decoraron jardines y fachadas con iluminación y figuras festivas."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/luces-figuras-y-adornos-asi-luce-la-calle-ganadora-del-concurso-navideno-en-coatzacoalcos-20261222-0008.html"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "villa-navidad-coatza-21dic26",
+      "date": "2026-12-21",
+      "title": "Abre la Villa Navideña de Coatzacoalcos",
+      "summary": "El Ayuntamiento inauguró el espacio festivo en el parque Miguel Hidalgo.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=villa-navidad-coatza-21dic26",
+      "body": [
+        "El Ayuntamiento inauguró el espacio festivo en el parque Miguel Hidalgo.",
+        "El comunicado municipal describe actividades familiares, iluminación y espectáculos."
+      ],
+      "sources": [
+        [
+          "Ayuntamiento de Coatzacoalcos",
+          "https://coatzacoalcos.gob.mx/comunicados_prensa/con-luces-videomapping-y-espectaculos-pedro-miguel-rosaldo-inaugura-la-villa-navidena-en-coatzacoalcos/"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "nanchital-bacheo-21dic26",
+      "date": "2026-12-21",
+      "title": "Nanchital realiza bacheo en carretera hacia Ixhuatlán",
+      "summary": "El municipio efectúa reparaciones provisionales; conductores solicitan una rehabilitación integral.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=nanchital-bacheo-21dic26",
+      "body": [
+        "El municipio efectúa reparaciones provisionales; conductores solicitan una rehabilitación integral.",
+        "Los trabajos buscan reducir riesgos y daños a vehículos en la conexión entre ambos municipios."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/estatal/conductores-piden-rehabilitacion-de-la-carretera-nanchitalixhuatlan-tras-trabajos-de-bacheo-20261221-0060.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "transito-veracruz-22dic26",
+      "date": "2026-12-22",
+      "title": "Veracruz prevé ampliar su plantilla de Tránsito en 2027",
+      "summary": "La alcaldesa anunció un incremento aproximado del 30 por ciento en el personal vial.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=transito-veracruz-22dic26",
+      "body": [
+        "La alcaldesa anunció un incremento aproximado del 30 por ciento en el personal vial.",
+        "Actualmente hay 125 agentes, según la presidenta municipal; el objetivo es ampliar la cobertura."
+      ],
+      "sources": [
+        [
+          "Imagen de Veracruz",
+          "https://imagendeveracruz.mx/veracruz/ayuntamiento-contratara-mas-elementos-de-transito-municipal-para-veracruz-en-2027-20261222-0033.html"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "prevencion-fraudes-tabasco-22dic26",
+      "date": "2026-12-22",
+      "title": "Mesa Ciudadana de Villahermosa difunde recomendaciones contra robos y fraudes",
+      "summary": "El organismo pide reforzar la seguridad durante las compras y viajes de fin de año.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=prevencion-fraudes-tabasco-22dic26",
+      "body": [
+        "El organismo pide reforzar la seguridad durante las compras y viajes de fin de año.",
+        "Entre las recomendaciones están resguardar pertenencias y no dejar objetos de valor visibles en vehículos."
+      ],
+      "sources": [
+        [
+          "Al Aire Noticias",
+          "https://alairenoticias.mx/tabasco-local/alerta-mesa-ciudadana-por-robos-y-fraudes-en-navidad-y-fin-de-ano-emite-recomendaciones"
+        ]
+      ]
+    },
+    {
       "id": "elegir-odontopediatra-dentista-viajero",
       "section": "salud",
       "title": "¿Cómo elegir al odontopediatra ideal para tu hijo?",
@@ -294,7 +414,7 @@
       "title": "Nanchital reactiva jornadas de esterilización de mascotas",
       "summary": "La Dirección de Salud Municipal retomó las intervenciones para perros y gatos en la Unidad Deportiva Guadalupe Tepeyac. Los propietarios deben consultar el registro y las próximas fechas con la dependencia municipal.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=esterilizacion-nanchital-20dic26",
       "body": [
         "La Dirección de Salud Municipal retomó las intervenciones para perros y gatos en la Unidad Deportiva Guadalupe Tepeyac. Los propietarios deben consultar el registro y las próximas fechas con la dependencia municipal."
@@ -313,7 +433,7 @@
       "title": "Agua Dulce entrega cartillas militares este domingo",
       "summary": "Los jóvenes de la clase 2007 y remisos que realizaron el trámite podrán acudir este 20 de diciembre al primer piso del palacio municipal. La cobertura local informa atención de 8 a 13 horas; conviene confirmar los requisitos con la autoridad municipal.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=cartillas-agua-dulce-20dic26",
       "body": [
         "Los jóvenes de la clase 2007 y remisos que realizaron el trámite podrán acudir este 20 de diciembre al primer piso del palacio municipal. La cobertura local informa atención de 8 a 13 horas; conviene confirmar los requisitos con la autoridad municipal."
@@ -889,7 +1009,7 @@
       "title": "Villahermosa inicia programa de reparación de fugas en 28 colonias",
       "summary": "La alcaldesa de Centro, Yolanda Osuna Huerta, anunció el 19 de diciembre un programa emergente de reparación de fugas en 28 colonias. Señaló que parte de la infraestructura tiene más de cuatro décadas de servicio y que el programa continuará en 2027.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=fugas-villahermosa-19dic26",
       "body": [
         "La alcaldesa de Centro, Yolanda Osuna Huerta, anunció el 19 de diciembre un programa emergente de reparación de fugas en 28 colonias. Señaló que parte de la infraestructura tiene más de cuatro décadas de servicio y que el programa continuará en 2027."
@@ -927,7 +1047,7 @@
       "title": "Mantenimiento de CAB afectó circulación en Ruiz Cortines",
       "summary": "CAB confirmó el sábado 19 de diciembre que continúan las obras hidráulicas entre Angostura y Cerrada Cocuite Sur, sobre Ruiz Cortines. La reapertura se prevé para el domingo 20, sin confirmación de que ya haya ocurrido. Se recomienda utilizar rutas alternas.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=cab-ruiz-cortines-19dic26",
       "body": [
         "CAB confirmó el sábado 19 de diciembre que continúan las obras hidráulicas entre Angostura y Cerrada Cocuite Sur, sobre Ruiz Cortines. La reapertura se prevé para el domingo 20, sin confirmación de que ya haya ocurrido. Se recomienda utilizar rutas alternas."
@@ -992,7 +1112,7 @@
       "title": "Bienestar alerta sobre falsos apoyos en Coatzacoalcos",
       "summary": "La delegación regional de Bienestar alertó el 18 de diciembre sobre engaños telefónicos tras conocer el caso de un adulto mayor que perdió ocho mil pesos por un supuesto apoyo de vivienda. Se recomienda verificar cualquier oferta directamente con la dependencia antes de entregar dinero.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=fraudes-bienestar-19dic26",
       "body": [
         "La delegación regional de Bienestar alertó el 18 de diciembre sobre engaños telefónicos tras conocer el caso de un adulto mayor que perdió ocho mil pesos por un supuesto apoyo de vivienda. Se recomienda verificar cualquier oferta directamente con la dependencia antes de entregar dinero."
@@ -1011,7 +1131,7 @@
       "title": "Mercado Hidalgo enfrenta una temporada de ventas bajas",
       "summary": "Locatarios de Las Choapas reportaron el 17 de diciembre pérdidas de hasta 30% en sus ventas. Evarista Sainz Ríos, tesorera del patronato, atribuyó la falta de recuperación al encarecimiento de mercancías y a las deudas familiares. La cifra corresponde al reporte de comerciantes, no a un censo municipal.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=mercado-hidalgo-18dic26",
       "body": [
         "Locatarios de Las Choapas reportaron el 17 de diciembre pérdidas de hasta 30% en sus ventas. Evarista Sainz Ríos, tesorera del patronato, atribuyó la falta de recuperación al encarecimiento de mercancías y a las deudas familiares. La cifra corresponde al reporte de comerciantes, no a un censo municipal."
@@ -1030,7 +1150,7 @@
       "title": "Cuatro percances complicaron el tránsito en el puente Joroba",
       "summary": "El 18 de diciembre se registraron al menos cuatro percances que agravaron las filas en los accesos a Coatzacoalcos. El congestionamiento alcanzó el distribuidor vial y la conexión con la Transístmica. No se confirma que persista esta noche.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=joroba-trafico-18dic26",
       "body": [
         "El 18 de diciembre se registraron al menos cuatro percances que agravaron las filas en los accesos a Coatzacoalcos. El congestionamiento alcanzó el distribuidor vial y la conexión con la Transístmica. No se confirma que persista esta noche."
@@ -1106,7 +1226,7 @@
       "title": "Accidente con cohetes en Las Choapas recuerda la importancia de prevenir lesiones",
       "summary": "N+ informó este 18 de diciembre que un menor del ejido Las Granjas requiere atención especializada tras lesionarse con pirotecnia. Su familia solicita apoyo para el tratamiento. Como medida preventiva, se recomienda evitar que los niños manipulen cohetes.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=prevencion-cohetes-18dic26",
       "body": [
         "N+ informó este 18 de diciembre que un menor del ejido Las Granjas requiere atención especializada tras lesionarse con pirotecnia. Su familia solicita apoyo para el tratamiento. Como medida preventiva, se recomienda evitar que los niños manipulen cohetes."
@@ -1125,7 +1245,7 @@
       "title": "Seminaristas mantienen viva La Rama en Coatzacoalcos",
       "summary": "Catorce integrantes del Seminario Mayor María Inmaculada recorrieron el centro de Coatzacoalcos durante la novena navideña, según el reportaje de E-Veracruz del 17 de diciembre. El rector explicó que la actividad busca conservar la tradición y acercarse a la comunidad.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=rama-seminaristas-18dic26",
       "body": [
         "Catorce integrantes del Seminario Mayor María Inmaculada recorrieron el centro de Coatzacoalcos durante la novena navideña, según el reportaje de E-Veracruz del 17 de diciembre. El rector explicó que la actividad busca conservar la tradición y acercarse a la comunidad."
