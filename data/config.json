@@ -46,6 +46,139 @@
   "editorial_articles": [
     {
       "section": "las-choapas",
+      "id": "choapas-moto-recuperada-26dic26",
+      "date": "2026-12-26",
+      "title": "Recuperan motocicleta con reporte de robo en Las Choapas",
+      "summary": "La Policía Municipal recuperó una motocicleta en el ejido Ignacio Zaragoza y puso a un detenido a disposición de la autoridad ministerial, según el reporte difundido por Alerta MX.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=choapas-moto-recuperada-26dic26",
+      "body": [
+        "La Policía Municipal recuperó una motocicleta en el ejido Ignacio Zaragoza y puso a un detenido a disposición de la autoridad ministerial, según el reporte difundido por Alerta MX."
+      ],
+      "sources": [
+        [
+          "Foro Coatza / Alerta MX",
+          "https://forocoatza.com/noticias-locales/recuperan-motocicleta-robada-y-detienen-a-presunto-ladron-en-las-choapas/"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "coatza-canasta-basica-26dic26",
+      "date": "2026-12-26",
+      "title": "Suben precios de limón, cebolla y cilantro en Coatzacoalcos",
+      "summary": "Comerciantes entrevistados reportan aumentos en insumos alimentarios que afectan a hogares y negocios de comida. Las lluvias y la temporada figuran entre las causas señaladas por proveedores.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=coatza-canasta-basica-26dic26",
+      "body": [
+        "Comerciantes entrevistados reportan aumentos en insumos alimentarios que afectan a hogares y negocios de comida. Las lluvias y la temporada figuran entre las causas señaladas por proveedores."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/insumos-de-la-canasta-basica-cierran-el-ano-al-alza-en-coatzacoalcos-20261226-0024.html"
+        ]
+      ]
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "coatza-consultorios-obras-26dic26",
+      "date": "2026-12-26",
+      "title": "Avanzan obras en consultorios de Playasol y Esperanza Azcón",
+      "summary": "Personal de Obras Públicas realiza trabajos estructurales en ambos consultorios para mejorar las instalaciones destinadas a la atención médica de las colonias.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=coatza-consultorios-obras-26dic26",
+      "body": [
+        "Personal de Obras Públicas realiza trabajos estructurales en ambos consultorios para mejorar las instalaciones destinadas a la atención médica de las colonias."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/coatzacoalcos/avanzan-obras-en-consultorios-medicos-de-playasol-y-esperanza-azcon-en-coatzacoalcos-20261226-0023.html"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "veracruz-reapertura-puerto-26dic26",
+      "date": "2026-12-26",
+      "title": "Reabren navegación en Veracruz; advierten posible nuevo cierre",
+      "summary": "El puerto reanudó la navegación este sábado tras el Norte del frente frío 14. El nuevo frente previsto para el domingo podría motivar otra suspensión; conviene consultar los avisos de Capitanía.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=veracruz-reapertura-puerto-26dic26",
+      "body": [
+        "El puerto reanudó la navegación este sábado tras el Norte del frente frío 14. El nuevo frente previsto para el domingo podría motivar otra suspensión; conviene consultar los avisos de Capitanía."
+      ],
+      "sources": [
+        [
+          "XEU Noticias",
+          "https://xeu.mx/veracruz/1445002/abren-puerto-de-veracruz-a-la-navegacin-pero-advierten-esto"
+        ]
+      ]
+    },
+    {
+      "section": "veracruz",
+      "id": "veracruz-decomiso-pirotecnia-26dic26",
+      "date": "2026-12-26",
+      "title": "Decomisan más de 400 kilos de pirotecnia en Veracruz",
+      "summary": "Autoridades decomisaron más de 400 kilos de pirotecnia; la mayor cantidad fue localizada en la zona de Valente Díaz, según Diario de Xalapa.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=veracruz-decomiso-pirotecnia-26dic26",
+      "body": [
+        "Autoridades decomisaron más de 400 kilos de pirotecnia; la mayor cantidad fue localizada en la zona de Valente Díaz, según Diario de Xalapa."
+      ],
+      "sources": [
+        [
+          "Diario de Xalapa",
+          "https://oem.com.mx/diariodexalapa/local/decomisan-mas-de-400-kilos-de-pirotecnia-en-veracruz-33733800"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "tabasco-alerta-naranja-26dic26",
+      "date": "2026-12-26",
+      "title": "Tabasco emite alerta naranja por el frente frío 15",
+      "summary": "Protección Civil estatal advierte lluvias, viento y oleaje durante domingo y lunes, especialmente en La Chontalpa y la costa. Se reforzará la vigilancia de cuerpos de agua.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=tabasco-alerta-naranja-26dic26",
+      "body": [
+        "Protección Civil estatal advierte lluvias, viento y oleaje durante domingo y lunes, especialmente en La Chontalpa y la costa. Se reforzará la vigilancia de cuerpos de agua."
+      ],
+      "sources": [
+        [
+          "XEVT",
+          "https://www.xevt.com/tabasco/emiten-alerta-naranja-en-tabasco-por-lluvias-y-vientos-del-frente-frio-15/457872"
+        ]
+      ]
+    },
+    {
+      "section": "sureste",
+      "id": "tabasco-hoteles-cenas-26dic26",
+      "date": "2026-12-26",
+      "title": "Hoteles de Tabasco reportan ventas de hasta 45% en cenas de fin de año",
+      "summary": "El presidente de la asociación hotelera estatal informó ventas de entre 40 y 45 por ciento en cenas navideñas y de fin de año, con salones llenos durante fines de semana.",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=tabasco-hoteles-cenas-26dic26",
+      "body": [
+        "El presidente de la asociación hotelera estatal informó ventas de entre 40 y 45 por ciento en cenas navideñas y de fin de año, con salones llenos durante fines de semana."
+      ],
+      "sources": [
+        [
+          "Quadratín Tabasco",
+          "https://tabasco.quadratin.com.mx/economia/hoteles-de-tabasco-reportan-ventas-de-hasta-45-en-cenas-y-eventos-de-fin-de-ano/"
+        ]
+      ]
+    },
+    {
+      "section": "las-choapas",
       "id": "choapas-pirotecnia-lesion-24dic26",
       "date": "2026-12-24",
       "title": "Hombre sufre lesiones permanentes por pirotecnia en Las Choapas",
@@ -241,7 +374,7 @@
       "title": "Investigan muerte de dos jubilados petroleros en Nanchital",
       "summary": "Dos extrabajadores de Pemex fallecieron tras una agresión el 22 de diciembre. El medio informó que las autoridades investigan los hechos y que no se ha confirmado el móvil.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=nanchital-investigacion-23dic26",
       "body": [
         "Dos extrabajadores de Pemex fallecieron tras una agresión el 22 de diciembre. El medio informó que las autoridades investigan los hechos y que no se ha confirmado el móvil."
@@ -251,7 +384,8 @@
           "El Heraldo de Coatzacoalcos",
           "https://heraldodecoatzacoalcos.com.mx/policiaca/118132-asesinados-a-balazos.html"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-26T20:03:01Z"
     },
     {
       "section": "coatzacoalcos",
@@ -279,7 +413,7 @@
       "title": "Familias de Coatzacoalcos piden continuidad de guarderías",
       "summary": "Familias y trabajadoras de Chavitos se manifestaron ante la incertidumbre por la continuidad del servicio subrogado del IMSS. La estancia atiende a 73 menores, según el reportaje.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=coatza-guarderias-23dic26",
       "body": [
         "Familias y trabajadoras de Chavitos se manifestaron ante la incertidumbre por la continuidad del servicio subrogado del IMSS. La estancia atiende a 73 menores, según el reportaje."
@@ -289,7 +423,8 @@
           "Diario del Istmo",
           "https://diariodelistmo.com/coatzacoalcos/bloquean-universidad-veracruzana-por-cierre-de-guarderia-chavitos-en-coatzacoalcos-20261223-0056.html"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-26T20:03:01Z"
     },
     {
       "section": "las-choapas",
@@ -337,7 +472,7 @@
       "title": "Reconocen a la cuadra más navideña de Coatzacoalcos",
       "summary": "La calle Prolongación Juárez, en Benito Juárez Norte, ganó el concurso municipal de decoración.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=cuadra-navidad-coatza-22dic26",
       "body": [
         "La calle Prolongación Juárez, en Benito Juárez Norte, ganó el concurso municipal de decoración.",
@@ -348,7 +483,8 @@
           "Diario del Istmo",
           "https://diariodelistmo.com/coatzacoalcos/luces-figuras-y-adornos-asi-luce-la-calle-ganadora-del-concurso-navideno-en-coatzacoalcos-20261222-0008.html"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-26T20:03:01Z"
     },
     {
       "section": "coatzacoalcos",
@@ -399,7 +535,7 @@
       "title": "Veracruz prevé ampliar su plantilla de Tránsito en 2027",
       "summary": "La alcaldesa anunció un incremento aproximado del 30 por ciento en el personal vial.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=transito-veracruz-22dic26",
       "body": [
         "La alcaldesa anunció un incremento aproximado del 30 por ciento en el personal vial.",
@@ -410,7 +546,8 @@
           "Imagen de Veracruz",
           "https://imagendeveracruz.mx/veracruz/ayuntamiento-contratara-mas-elementos-de-transito-municipal-para-veracruz-en-2027-20261222-0033.html"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-26T20:03:01Z"
     },
     {
       "section": "sureste",
@@ -419,7 +556,7 @@
       "title": "Mesa Ciudadana de Villahermosa difunde recomendaciones contra robos y fraudes",
       "summary": "El organismo pide reforzar la seguridad durante las compras y viajes de fin de año.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=prevencion-fraudes-tabasco-22dic26",
       "body": [
         "El organismo pide reforzar la seguridad durante las compras y viajes de fin de año.",
@@ -430,7 +567,8 @@
           "Al Aire Noticias",
           "https://alairenoticias.mx/tabasco-local/alerta-mesa-ciudadana-por-robos-y-fraudes-en-navidad-y-fin-de-ano-emite-recomendaciones"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-26T20:03:01Z"
     },
     {
       "id": "elegir-odontopediatra-dentista-viajero",
@@ -569,7 +707,7 @@
       "summary": "El domingo 20 de diciembre llegaron pequeños de Vista Hermosa, Linda Vista y Río Playas al parque central para conocer la pista de hielo.",
       "date": "2026-12-20",
       "author": "Redacción Bruja Magazine · Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=villa-navidad-ninos-rurales-choapas-20dic26",
       "body": [
         "Foro Coatza informó que un grupo de diez niñas, niños y adolescentes de comunidades rurales de Las Choapas visitó la pista de hielo del parque central Benito Juárez, con apoyo de transporte del Ayuntamiento.",
@@ -580,7 +718,8 @@
           "Foro Coatza · Alerta MX, 20 de diciembre",
           "https://forocoatza.com/noticias-locales/ninos-de-comunidades-rurales-visitan-la-pista-de-hielo-en-las-choapas/"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-26T20:03:01Z"
     },
     {
       "section": "sureste",
@@ -629,7 +768,7 @@
       "title": "Prevén Norte de hasta 80 km/h en Nochebuena",
       "summary": "El meteorólogo Roel Ayala, de Conagua, informó a XEU el 20 de diciembre que un nuevo frente frío podría generar rachas de 70 a 80 km/h en Veracruz y Boca del Río durante la tarde del 24 de diciembre. Es un pronóstico sujeto a cambios; consulta los avisos oficiales antes de realizar actividades al aire libre.",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=norte-nochebuena-20dic26",
       "body": [
         "El meteorólogo Roel Ayala, de Conagua, informó a XEU el 20 de diciembre que un nuevo frente frío podría generar rachas de 70 a 80 km/h en Veracruz y Boca del Río durante la tarde del 24 de diciembre. Es un pronóstico sujeto a cambios; consulta los avisos oficiales antes de realizar actividades al aire libre."
@@ -639,7 +778,8 @@
           "XEU, 20 de diciembre",
           "https://xeu.mx/boca-del-rio/1444364/preven-norte-con-rachas-de-hasta-80-kmh-para-nochebuena-en-veracruz-checa-a-que-hora-ingresa"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-26T20:03:01Z"
     },
     {
       "section": "veracruz",
