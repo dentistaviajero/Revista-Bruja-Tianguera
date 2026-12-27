@@ -45,6 +45,665 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "id": "frente15-sur-27dic26",
+      "section": "veracruz",
+      "title": "Frente frío 15: lluvias intensas y nuevo Norte en el sur de Veracruz",
+      "summary": "El SMN prevé precipitaciones intensas en el sur de Veracruz y rachas de 70 a 90 km/h en la entidad este domingo.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=frente15-sur-27dic26",
+      "body": [
+        "El reporte del Servicio Meteorológico Nacional del 27 de diciembre prevé que el frente frío 15 recorra la vertiente del Golfo de México. El sur de Veracruz, el oeste y sur de Tabasco, el este de Oaxaca y el norte de Chiapas están entre las zonas con probabilidad de lluvia intensa.",
+        "El pronóstico estatal de viento no equivale a una medición específica en cada municipio. Para Coatzacoalcos y Las Choapas, consulta los avisos locales antes de viajar, evita cruzar calles inundadas y mantente lejos de playas con oleaje peligroso. Si hay una emergencia llama al 911.",
+        "Consulta el pronóstico interactivo de la revista y los comunicados de Protección Civil. No se afirma que exista una orden municipal de evacuación."
+      ],
+      "sources": [
+        [
+          "SMN · Reporte de frentes fríos, 27 de diciembre",
+          "https://smn.conagua.gob.mx/tools/GUI/PortalLaravel/public/generarPDFFrentesFrios/673#page=2"
+        ],
+        [
+          "Protección Civil Veracruz",
+          "https://www.veracruz.gob.mx/proteccioncivil/"
+        ],
+        [
+          "Pronóstico regional · Diario del Istmo, 25 de diciembre",
+          "https://diariodelistmo.com/coatzacoalcos/pronostican-lluvias-oleaje-elevado-y-fuertes-vientos-en-coatzacoalcos-por-frente-frio-15-20261225-0003.html"
+        ]
+      ],
+      "related_sections": [
+        "coatzacoalcos",
+        "las-choapas",
+        "sureste"
+      ]
+    },
+    {
+      "id": "coatza-industria-balance-27dic26",
+      "section": "coatzacoalcos",
+      "title": "Industria de Coatzacoalcos cierra 2026 con capacidad de operación de 60 a 70%",
+      "summary": "AIEVAC señala un año complejo para la industria local; el porcentaje corresponde a su estimación, no a un censo independiente.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=coatza-industria-balance-27dic26",
+      "body": [
+        "El presidente de AIEVAC, Sergio Plata Azpilcueta, explicó en un reporte del 26 de diciembre que las empresas industriales de Coatzacoalcos operaron en promedio al 60–70% de su capacidad instalada durante 2026.",
+        "Entre los factores mencionó la presión de la oferta internacional sobre el precio de petroquímicos y materias primas. No se dispone en la nota de cifras desglosadas por planta. El dato es relevante para seguir la actividad económica regional en 2027."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · 26 de diciembre",
+          "https://diariodelistmo.com/coatzacoalcos/industria-de-coatzacoalcos-opero-entre-60-y-70-de-su-capacidad-durante-2026-aievac-20261226-0012.html"
+        ]
+      ],
+      "related_sections": [
+        "finanzas"
+      ]
+    },
+    {
+      "id": "coatza-oncologia-27dic26",
+      "section": "coatzacoalcos",
+      "title": "IMSS-Bienestar declara prioritario el suministro oncológico en Coatzacoalcos",
+      "summary": "Su coordinador estatal explicó el esquema de distribución directa, aunque no presentó un porcentaje de existencias.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=coatza-oncologia-27dic26",
+      "body": [
+        "El 26 de diciembre Diario del Istmo informó que Roberto Ramos Alor, coordinador estatal de IMSS-Bienestar, describió el suministro de tratamientos oncológicos como una prioridad del organismo en Coatzacoalcos.",
+        "La declaración no permite conocer el nivel real de abasto ni garantizar disponibilidad individual. Los pacientes deben confirmar con su unidad tratante la entrega y continuidad de sus medicamentos."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · 26 de diciembre",
+          "https://diariodelistmo.com/coatzacoalcos/imss-bienestar-prioriza-medicamentos-oncologicos-en-coatzacoalcos-pero-no-precisa-nivel-de-abasto-20261226-0011.html"
+        ]
+      ],
+      "related_sections": [
+        "salud"
+      ]
+    },
+    {
+      "id": "coatza-guarderias-seguimiento-27dic26",
+      "section": "coatzacoalcos",
+      "title": "Guarderías: IMSS analiza alternativas antes del cierre del 31 de diciembre",
+      "summary": "El instituto considera reubicaciones y un posible apoyo económico para familias sin espacio; no es un pago confirmado.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=coatza-guarderias-seguimiento-27dic26",
+      "body": [
+        "Aldea Carrusel, Puerto México y Chavitos tienen previsto dejar de operar al terminar sus contratos el 31 de diciembre, según diversos reportes. La situación ha motivado protestas de familias que dependen del servicio de cuidado infantil.",
+        "El 24 de diciembre se informó que el IMSS analizaba apoyos de entre 6,200 y 6,400 pesos para quienes no encuentren otro espacio. La información del 25 de diciembre recoge que padres consideran insuficientes las alternativas. No se ha confirmado un pago general, su periodicidad ni un procedimiento definitivo de acceso."
+      ],
+      "sources": [
+        [
+          "Municipio Sur · 25 de diciembre",
+          "https://municipiosur.com/2026/12/25/guarderias/"
+        ],
+        [
+          "Al Calor Político · 24 de diciembre",
+          "https://www.alcalorpolitico.com/informacion/analiza-imss-apoyo-de-6-mil-a-papas-afectados-por-cierre-de-tres-guarderias-subrogadas-455418.html"
+        ]
+      ],
+      "related_sections": [
+        "familia"
+      ]
+    },
+    {
+      "id": "coatza-avenida-universidad-27dic26",
+      "section": "coatzacoalcos",
+      "title": "Coatzacoalcos proyecta rehabilitación integral de avenida Universidad en 2027",
+      "summary": "El proyecto busca conservar la infraestructura y evitar que se agrave su deterioro, según reporte del 25 de diciembre.",
+      "body": [
+        "El Diario del Istmo informó el 25 de diciembre que la rehabilitación integral de avenida Universidad se contempla entre los proyectos del próximo año.",
+        "El planteamiento contempla mantenimiento más allá de reparaciones superficiales. No se anuncia aún un calendario definitivo ni un presupuesto aprobado."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · 25 de diciembre",
+          "https://diariodelistmo.com/coatzacoalcos/proyectan-renovar-avenida-universidad-de-coatzacoalcos-durante-el-proximo-ano-20261225-0001.html"
+        ]
+      ],
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=coatza-avenida-universidad-27dic26"
+    },
+    {
+      "id": "choapas-vialidad-27dic26",
+      "section": "las-choapas",
+      "title": "Accidente deja daños en la avenida 20 de Noviembre de Las Choapas",
+      "summary": "Un vehículo chocó contra un poste y un establecimiento el 25 de diciembre, según un reporte difundido el día 26.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=choapas-vialidad-27dic26",
+      "body": [
+        "XEU publicó el 26 de diciembre que un automóvil perdió el control en la colonia La Sabana y dañó infraestructura de telefonía y una cortina comercial. Las causas quedaron a cargo de las autoridades de tránsito.",
+        "El caso recuerda la importancia de moderar la velocidad, especialmente con pavimento mojado y visibilidad reducida. No se atribuyen responsabilidades definitivas."
+      ],
+      "sources": [
+        [
+          "XEU Noticias · 26 de diciembre",
+          "https://xeu.mx/estado-de-veracruz/1445048/pierde-el-control-y-causa-destrozos-con-su-auto-en-el-sur-de-veracruz"
+        ]
+      ]
+    },
+    {
+      "id": "mina-camino-27dic26",
+      "section": "sureste",
+      "title": "Lluvias retrasan obras de camino rural en Minatitlán",
+      "summary": "La pavimentación entre Pueblo Viejo y La Concepción avanza lentamente, mientras se realizan trabajos de drenaje.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=mina-camino-27dic26",
+      "body": [
+        "Un reporte del 26 de diciembre indica que las lluvias han limitado el avance del asfaltado en el tramo rural entre Pueblo Viejo y La Concepción. Se reportan labores de preparación e instalación de alcantarillas.",
+        "Los habitantes esperan completar una intervención más amplia. No hay fecha de terminación confirmada en la información consultada."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · 26 de diciembre",
+          "https://diariodelistmo.com/estatal/lluvias-frenan-avance-del-asfaltado-del-camino-pueblo-viejo-la-concepcion-en-minatitlan-l-video-20261226-0028.html"
+        ]
+      ]
+    },
+    {
+      "id": "jaltipan-residuos-27dic26",
+      "section": "sureste",
+      "title": "Jáltipan busca una alternativa para su basurero saturado",
+      "summary": "El municipio gestiona una planta de tratamiento de residuos y dispone de un terreno para el proyecto.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=jaltipan-residuos-27dic26",
+      "body": [
+        "El 26 de diciembre se informó que el sitio de disposición de residuos de Jáltipan, usado desde hace aproximadamente dos décadas, enfrenta problemas de capacidad. La gestión de una planta busca mejorar el manejo de desechos.",
+        "Es un proyecto en gestión: no se anuncia que la planta esté operando ni se confirma fecha de inicio."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · 26 de diciembre",
+          "https://diariodelistmo.com/estatal/jaltipan-proyecta-instalar-planta-de-tratamiento-ante-saturacion-del-basurero-municipal-20261226-0036.html"
+        ]
+      ]
+    },
+    {
+      "id": "nanchital-pinatas-27dic26",
+      "section": "negocios",
+      "title": "Piñatas de Nanchital: emprendedores esperan más ventas de fin de año",
+      "summary": "Artesanos y comerciantes reportan buena respuesta navideña y esperan un repunte para recibir 2027.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=nanchital-pinatas-27dic26",
+      "body": [
+        "Según el reporte publicado el 25 de diciembre, los negocios de piñatas de Nanchital ofrecieron productos entre 100 y 500 pesos, dependiendo del diseño y tamaño. Es un rango reportado, no una lista de precios vigente de todos los comercios.",
+        "Los vendedores esperan aumentar la demanda en Año Nuevo; todavía no hay cifras de ventas finales. Comprar directamente a productores de tu localidad ayuda a encontrar diseños personalizados y conocer plazos de entrega. Información editorial independiente, no anuncio contratado."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · 25 de diciembre",
+          "https://diariodelistmo.com/estatal/comerciantes-de-nanchital-esperan-duplicar-sus-ventas-de-pinatas-para-ano-nuevo-20261225-0021.html"
+        ]
+      ],
+      "related_sections": [
+        "sureste"
+      ]
+    },
+    {
+      "id": "salud-vacunacion-27dic26",
+      "section": "salud",
+      "title": "Invierno: Secretaría de Salud recuerda la importancia de la vacunación",
+      "summary": "La campaña 2026–2027 busca prevenir complicaciones respiratorias; consulta qué vacunas corresponden a tu grupo.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=salud-vacunacion-27dic26",
+      "body": [
+        "En su comunicado del 22 de diciembre, la Secretaría de Salud invitó a los grupos prioritarios a acudir a sus unidades para recibir las vacunas correspondientes. La campaña incluye influenza y COVID-19, además de otras vacunas para grupos específicos.",
+        "El 27 de diciembre, Día Internacional de la Preparación ante las Epidemias, es también una ocasión para recordar el valor de la prevención. Ventilar espacios, evitar contagiar a otros cuando se tienen síntomas y buscar orientación sanitaria cuando se necesita complementan la vacunación."
+      ],
+      "sources": [
+        [
+          "Secretaría de Salud · Comunicado 375",
+          "https://www.gob.mx/salud/prensa/375-vacunacion-invernal-ayuda-a-prevenir-complicaciones-graves-por-infecciones-respiratorias?idiom=es"
+        ],
+        [
+          "ONU · Día Internacional de la Preparación ante las Epidemias",
+          "https://www.un.org/es/observances/epidemic-preparedness-day"
+        ]
+      ]
+    },
+    {
+      "id": "maternidad-vacaciones-27dic26",
+      "section": "saberes",
+      "title": "Maternidad durante las fiestas: prepara tu plan de atención",
+      "summary": "Guía de servicio para el embarazo y posparto durante los días festivos; organiza contactos y atención sin demoras.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=maternidad-vacaciones-27dic26",
+      "body": [
+        "La edición de fin de año recuerda que las citas y la disponibilidad de servicios pueden variar durante los festivos. Acuerda con tu equipo de atención o partera cómo comunicarte y cuál es la unidad de referencia, especialmente si viajarás.",
+        "Si durante el embarazo aparecen sangrado vaginal, pérdida de líquido, dolor de cabeza intenso o alteraciones visuales, solicita atención médica urgente. No esperes a que terminen las celebraciones. Mantén tu seguimiento prenatal regular.",
+        "La NOM-020-SSA-2025 reconoce la partería en la atención materna y neonatal dentro de los ámbitos correspondientes. Esta es una guía editorial de temporada, no una noticia de una norma nueva."
+      ],
+      "sources": [
+        [
+          "IMSS Veracruz Norte · Información difundida por XEU",
+          "https://xeu.mx/sociedad/1431804/imss-veracruz-norte-pide-no-ignorar-senales-de-alarma-durante-el-embarazo"
+        ],
+        [
+          "OMS · Mensajes para embarazo y posparto",
+          "https://www.who.int/es/campaigns/world-health-day/2025/key-messages"
+        ],
+        [
+          "DOF · NOM-020-SSA-2025",
+          "https://sidof.segob.gob.mx/notas/docFuente/5750807"
+        ]
+      ]
+    },
+    {
+      "id": "familia-juego-27dic26",
+      "section": "familia",
+      "title": "Vacaciones bajo techo: cinco retos para jugar juntos sin pantallas",
+      "summary": "Ideas para compartir la tarde en familia cuando el Norte y la lluvia limitan las salidas.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=familia-juego-27dic26",
+      "body": [
+        "Inspirados en la propuesta de UNICEF de jugar en familia sin pantallas, proponemos cinco retos: representar animales, dibujar una historia por turnos, inventar una búsqueda de pistas, construir un teatro de sombras con linterna y crear un cuento colectivo.",
+        "Adapta cada juego a la edad y acompaña a los niños pequeños. Las vacaciones no necesitan compras nuevas ni actividades todo el día: reserva momentos de descanso y elige lo que disfrute tu familia."
+      ],
+      "sources": [
+        [
+          "UNICEF · Actividades sin pantallas",
+          "https://www.unicef.org/parenting/es/cuidado-infantil/actividades-sin-pantallas"
+        ]
+      ]
+    },
+    {
+      "id": "club-pippo-ciencia-27dic26",
+      "section": "club-infantil",
+      "title": "Reto del Aula de Pippo: una historia por turnos",
+      "summary": "Una actividad original para inventar personajes, practicar lectura y compartir en familia sin salir de casa.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=club-pippo-ciencia-27dic26",
+      "body": [
+        "Pippo propone un reto para una tarde de lluvia: cada participante dibuja un personaje en un papel, y el grupo inventa una historia alternando una frase por persona.",
+        "Rumi anota las pistas; Peluche ayuda a elegir un final que incluya a todos los personajes. Los niños que todavía no leen pueden dibujar o contar su parte oralmente. El objetivo es compartir, no competir. Propuesta lúdica original inspirada en actividades familiares de UNICEF."
+      ],
+      "sources": [
+        [
+          "UNICEF · Actividades sin pantallas",
+          "https://www.unicef.org/parenting/es/cuidado-infantil/actividades-sin-pantallas"
+        ]
+      ]
+    },
+    {
+      "id": "bruno-roblox-seguridad-27dic26",
+      "section": "magic-kids",
+      "title": "Bruno investiga: ¿qué cambios de seguridad anuncia Roblox?",
+      "summary": "Un acuerdo de 75 millones de dólares en Texas contempla nuevos mecanismos de protección infantil; las familias pueden revisar los controles actuales.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=bruno-roblox-seguridad-27dic26",
+      "body": [
+        "¡Guau! Bruno tiene una pregunta para las familias: ¿sabemos con quién conversan nuestros cachorros cuando juegan en línea? Esta semana la fiscalía de Texas anunció un acuerdo con Roblox por 75 millones de dólares.",
+        "El acuerdo requiere medidas de seguridad, entre ellas comprobaciones de edad, restricciones en comunicaciones y mejoras de supervisión parental. No implica que todos los cambios estén activos en México de forma inmediata.",
+        "Revisa con tus hijos los ajustes de privacidad y el chat. Acuerden que nunca deben compartir domicilio, escuela, contraseñas ni fotografías personales con desconocidos. Escucha sin regaños si algo les incomoda y utiliza las herramientas de bloqueo y denuncia."
+      ],
+      "sources": [
+        [
+          "Fiscalía de Texas · Comunicado oficial, 23 de diciembre",
+          "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+        ]
+      ]
+    },
+    {
+      "id": "nasa-iss-27dic26",
+      "section": "ciencia",
+      "title": "NASA continúa la reparación del sistema de refrigeración de la estación espacial",
+      "summary": "Este domingo comenzó una nueva caminata espacial para sustituir un módulo de bombeo averiado.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=nasa-iss-27dic26",
+      "body": [
+        "NASA informó el 27 de diciembre que Anil Menon y Joshua Kutryk iniciaron una actividad extravehicular para continuar la reparación de un módulo del circuito externo de refrigeración de la Estación Espacial Internacional.",
+        "Los circuitos térmicos contribuyen a regular la temperatura de los sistemas del laboratorio orbital. La agencia está siguiendo la intervención; no se da por concluida la reparación en el reporte inicial."
+      ],
+      "sources": [
+        [
+          "NASA · Actualización del 27 de diciembre",
+          "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/"
+        ]
+      ]
+    },
+    {
+      "id": "gamers-epic-regalos-27dic26",
+      "section": "gamers",
+      "title": "Regalos de videojuegos de fin de año: consulta la rotación de Epic Games",
+      "summary": "La tienda ofrece títulos durante periodos limitados, con una rotación especial de diciembre.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=gamers-epic-regalos-27dic26",
+      "body": [
+        "La página oficial de Epic Games Store listó UNBEATABLE como promoción que termina el 27 de diciembre. Los títulos gratuitos pueden cambiar durante el día, por lo que revisa la ficha actual antes de reclamar.",
+        "No necesitas comprar un juego para consultar las promociones. Verifica la plataforma, la clasificación por edad y los requisitos del equipo. No se promete que el título siga disponible después de su fecha de cambio."
+      ],
+      "sources": [
+        [
+          "Epic Games Store · Juegos gratuitos",
+          "https://store.epicgames.com/free-games?lang=es-MX"
+        ]
+      ]
+    },
+    {
+      "id": "anime-doblajes-27dic26",
+      "section": "asia-pop",
+      "title": "Anime de invierno 2027: los doblajes en español que vienen",
+      "summary": "Crunchyroll anunció nuevas producciones y secuelas con doblaje; revisa la disponibilidad por territorio y fecha.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=anime-doblajes-27dic26",
+      "body": [
+        "Como complemento de nuestra cartelera de invierno, Crunchyroll confirmó doblajes en español para títulos como MASHLE, Shangri-La Frontier, Spice and Wolf y Sekiro: No Defeat.",
+        "La plataforma publicó esta lista en diciembre. Las fechas del audio doblado pueden diferir del estreno subtitulado; comprueba el catálogo oficial de México cuando llegue cada título."
+      ],
+      "sources": [
+        [
+          "Crunchyroll · Doblajes de invierno 2027",
+          "https://www.crunchyroll.com/es/news/seasonal-lineup/2026/12/15/invierno-2027-doblajes-latino-castellano"
+        ],
+        [
+          "Mundoplus · 26 de diciembre",
+          "https://www.mundoplus.tv/series/crunchyroll-anuncia-sus-estrenos-de-invierno-de-2027-con-el-regreso-de-one-punch-man-y-shangri-la-frontier/"
+        ]
+      ]
+    },
+    {
+      "id": "tcg-pokemon-mar-27dic26",
+      "section": "juegos",
+      "title": "Entre dados y cartas: Lugia llega a Pokémon TCG Pocket",
+      "summary": "La expansión La Leyenda del Mar Plateado, disponible desde el 16 de diciembre, presenta nuevas cartas del juego digital.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=tcg-pokemon-mar-27dic26",
+      "body": [
+        "La compañía anunció en diciembre sobres temáticos inspirados en islas y cuevas submarinas, con Lugia ex, Piplup ex y Mega-Delphox ex entre sus cartas destacadas.",
+        "Esta es una recomendación para explorar durante las vacaciones, no un lanzamiento ocurrido hoy. Se trata de cartas del juego digital Pocket, no de una expansión física; revisa las opciones y costos dentro de la app antes de comprar."
+      ],
+      "sources": [
+        [
+          "The Pokémon Company · Comunicado oficial",
+          "https://pokemon.gamespress.com/es/Los-nuevos-sobres-de-mejora-tematicos-de-JCC-Pokemon-Pocket-La-Leyenda"
+        ]
+      ]
+    },
+    {
+      "id": "moda-sueteres-27dic26",
+      "section": "belleza",
+      "title": "Suéteres con estilo: alternativas al vestido para despedir 2026",
+      "summary": "Vogue México propone tejidos y siluetas festivas para combinar con jeans, faldas y pantalones.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=moda-sueteres-27dic26",
+      "body": [
+        "Para una reunión de Año Nuevo con ambiente fresco, puedes combinar un cárdigan que ya tienes con falda satinada o pantalón de vestir. Otra opción son los tejidos con estampados invernales y accesorios metálicos.",
+        "La guía de Vogue México publicada esta semana propone diseños de cuello V, tejidos estampados y cárdigans. Nuestra adaptación local sugiere prendas por capas y zapatos estables para evitar incomodidad si hay viento o lluvia."
+      ],
+      "sources": [
+        [
+          "Vogue México · Suéteres festivos",
+          "https://www.vogue.mx/articulo/como-llevar-sueteres-festivos-con-jeans-faldas-y-pantalones-en-fin-de-ano-2026"
+        ]
+      ]
+    },
+    {
+      "id": "recalentado-27dic26",
+      "section": "sabor-tradicion",
+      "title": "Recalentado responsable: aprovecha la comida navideña sin desperdiciarla",
+      "summary": "Convierte las sobras bien conservadas en nuevos platos y revisa cuánto tiempo llevan refrigeradas.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=recalentado-27dic26",
+      "body": [
+        "Un taco de pavo, una torta de pollo o verduras en una quesadilla son ideas sencillas para aprovechar sobras que se refrigeraron oportunamente. No uses alimentos que hayan permanecido demasiado tiempo fuera del refrigerador.",
+        "El servicio de inocuidad alimentaria del USDA recomienda conservar las sobras refrigeradas solo tres o cuatro días, o congelarlas para guardarlas más tiempo. Si no puedes garantizar una conservación adecuada, descártalas."
+      ],
+      "sources": [
+        [
+          "Teleamazonas · Ideas publicadas el 25 de diciembre",
+          "https://www.teleamazonas.com/tendencias/sobras-nochebuena-transforman-cinco-recetas-rapidas-25-26-27-diciembre-136917/"
+        ],
+        [
+          "USDA · Conservación de alimentos",
+          "https://ask.fsis.usda.gov/article/Que-consejos-pueden-darme-acerca-de-como-almacenar-alimentos"
+        ]
+      ]
+    },
+    {
+      "id": "cultura-veracruz-27dic26",
+      "section": "cultura",
+      "title": "Veracruz programa jornada cultural navideña en la Macroplaza",
+      "summary": "La agenda anunciada incluye danza, dibujo y música gratuitos; revisa posibles cambios por mal tiempo antes de acudir.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cultura-veracruz-27dic26",
+      "body": [
+        "Imagen de Veracruz informó el 26 de diciembre sobre una jornada del programa Viva la Cultura en la Ciudad prevista para el domingo 27 en la Macroplaza del Malecón del puerto de Veracruz.",
+        "El programa anunciado incluye actividades de danza, dibujo y música. Debido al frente frío 15 y a que es un evento al aire libre, confirma la programación con el Ayuntamiento antes de desplazarte; no tenemos confirmación de que el festival siga en pie."
+      ],
+      "sources": [
+        [
+          "Imagen de Veracruz · 26 de diciembre",
+          "https://imagendeveracruz.mx/veracruz/a-esta-hora-sera-el-festival-navideno-este-domingo-27-de-diciembre-en-veracruz-habra-shows-y-juegos-gratis-20261226-0064.html"
+        ],
+        [
+          "SMN · Frente frío 15",
+          "https://smn.conagua.gob.mx/tools/GUI/PortalLaravel/public/generarPDFFrentesFrios/673#page=2"
+        ]
+      ]
+    },
+    {
+      "id": "liga-femenil-balance-27dic26",
+      "section": "deportes",
+      "title": "Liga MX Femenil: una final que marca un nuevo récord de audiencia",
+      "summary": "El balance de cierre de Apertura 2026 destaca la asistencia y el interés por el futbol femenino.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=liga-femenil-balance-27dic26",
+      "body": [
+        "La Jornada informó el 23 de diciembre que la final entre América y Rayadas registró máximos de audiencia. En el balance publicado por TUDN, directivos de la liga destacaron un aumento en la asistencia a los estadios.",
+        "El crecimiento abre oportunidades para seguir el deporte femenino y para impulsar equipos locales de niñas y jóvenes. Los datos citados corresponden a los reportes de la propia liga, no a una auditoría independiente."
+      ],
+      "sources": [
+        [
+          "La Jornada · Final de Liga MX Femenil",
+          "https://www.jornada.com.mx/noticia/2026/12/23/deportes/final-de-futbol-femenil-rompe-records-de-audiencia"
+        ],
+        [
+          "TUDN · Balance del torneo",
+          "https://www.tudn.com/futbol-femenino/liga-mx-femenil/la-liga-femenil-continua-con-un-crecimiento-exponencial"
+        ]
+      ]
+    },
+    {
+      "id": "finanzas-minimo-2027-27dic26",
+      "section": "finanzas",
+      "title": "Salario mínimo 2027: el cambio que deben considerar familias y comercios",
+      "summary": "La Conasami informó un incremento general de 10.5% a partir del 1 de enero.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=finanzas-minimo-2027-27dic26",
+      "body": [
+        "El salario mínimo general pasará de 315.04 a 348.12 pesos diarios el 1 de enero de 2027. La Zona Libre de la Frontera Norte tiene una cifra diferente; para Veracruz aplica la zona general.",
+        "Los negocios con trabajadores deberán revisar su nómina conforme a las disposiciones correspondientes. La cifra diaria no equivale necesariamente al ingreso neto de todos los trabajadores ni establece un aumento automático de todos los salarios."
+      ],
+      "sources": [
+        [
+          "Conasami · Incrementos para 2027",
+          "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2027?idiom=es&trk=public_post_comment-text"
+        ]
+      ]
+    },
+    {
+      "id": "streaming-harry-potter-27dic26",
+      "section": "espectaculos",
+      "title": "La nueva serie de Harry Potter entra en la cartelera de Navidad",
+      "summary": "HBO anunció el estreno de dos episodios el 25 de diciembre; es una opción para quienes siguen la franquicia.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=streaming-harry-potter-27dic26",
+      "body": [
+        "El comunicado oficial de HBO anunció que la nueva adaptación televisiva de Harry Potter y la piedra filosofal se estrenaría alrededor del mundo el día de Navidad con dos episodios.",
+        "El resto de la temporada seguirá su programación anunciada. Verifica horarios, clasificación por edad y disponibilidad en México directamente en la plataforma antes de contratar."
+      ],
+      "sources": [
+        [
+          "HBO · Comunicado oficial",
+          "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas"
+        ]
+      ]
+    },
+    {
+      "id": "virales-aura-27dic26",
+      "section": "viral",
+      "title": "¿Qué significa farmear aura? El vocabulario viral de 2026",
+      "summary": "Un balance de diciembre repasa expresiones populares que pasaron de redes sociales a conversaciones cotidianas.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=virales-aura-27dic26",
+      "body": [
+        "Entre los fenómenos digitales del año aparece farmear aura, expresión que alude de manera humorística a proyectar carisma o ganar reconocimiento social. También se popularizaron conversaciones en torno a comunidades therian.",
+        "Las tendencias se transforman rápidamente y no describen a todos los adolescentes. Para las familias, entender el significado de una palabra puede abrir una conversación sin prejuzgar a quienes la usan."
+      ],
+      "sources": [
+        [
+          "Ruido Cero · Balance del 25 de diciembre",
+          "https://ruidocero.mx/sociedad/de-tiktok-a-la-plaza-therians-y-farmear-aura-los-virales-de-2026-en-mexico"
+        ],
+        [
+          "Google · Año en búsquedas México",
+          "https://trends.withgoogle.com/es-419/year-in-search/2026/mx/"
+        ]
+      ]
+    },
+    {
+      "id": "navicoatza-agenda-27dic26",
+      "section": "socialite",
+      "title": "NaviCoatza: último tramo de la programación navideña, sujeto al clima",
+      "summary": "El calendario original contemplaba espectáculos circenses hasta el 28 de diciembre; confirma las funciones antes de salir.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=navicoatza-agenda-27dic26",
+      "body": [
+        "El Ayuntamiento anunció funciones del Royal Christmas Circus del 26 al 28 de diciembre a las 19:00 en el parque Miguel Hidalgo. La Villa ya registró una suspensión los días 24 y 25 por el frente frío 14.",
+        "Ante el nuevo frente frío 15 no se ha verificado una confirmación de las funciones de este domingo. Consulta los canales del Ayuntamiento antes de acudir. Si se mantienen las actividades, disfruta el espacio respetando las indicaciones locales."
+      ],
+      "sources": [
+        [
+          "Ayuntamiento · Agenda original",
+          "https://coatzacoalcos.gob.mx/comunicados_prensa/invitan-a-las-familias-a-la-apertura-de-la-villa-navidena-en-el-parque-miguel-hidalgo-en-coatzacoalcos/"
+        ],
+        [
+          "Más Noticias · Suspensión anterior",
+          "https://www.masnoticias.mx/por-mal-clima-villa-navidena-de-coatzacoalcos-suspendera-actividades-24-y-25/"
+        ],
+        [
+          "SMN · Pronóstico 27 de diciembre",
+          "https://smn.conagua.gob.mx/tools/GUI/PortalLaravel/public/generarPDFFrentesFrios/673#page=2"
+        ]
+      ],
+      "related_sections": [
+        "coatzacoalcos"
+      ]
+    },
+    {
+      "id": "mexico-empleo-27dic26",
+      "section": "nacional",
+      "title": "INEGI reporta 62.8 millones de personas económicamente activas en noviembre",
+      "summary": "El informe publicado el 24 de diciembre registra 1.3 millones más que en el mismo mes de 2025.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=mexico-empleo-27dic26",
+      "body": [
+        "La Encuesta Nacional de Ocupación y Empleo del INEGI informó una población económicamente activa de 62.8 millones de personas en noviembre de 2026 y una tasa de participación del 59.2%.",
+        "La población económicamente activa incluye personas que trabajan y quienes buscan trabajo activamente; la cifra no equivale al total de empleos creados. Consulta el boletín para los indicadores de informalidad y desocupación."
+      ],
+      "sources": [
+        [
+          "INEGI · Boletín del 24 de diciembre",
+          "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_12.pdf#page=1"
+        ]
+      ]
+    },
+    {
+      "id": "onu-epidemias-27dic26",
+      "section": "internacional",
+      "title": "ONU llama a reforzar la preparación ante epidemias",
+      "summary": "El 27 de diciembre se conmemora el Día Internacional de la Preparación ante las Epidemias.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=onu-epidemias-27dic26",
+      "body": [
+        "Naciones Unidas dedica este día a recordar la necesidad de sistemas sanitarios capaces de responder a brotes, proteger al personal de salud y sostener el acceso a servicios esenciales.",
+        "La conmemoración no significa que se haya declarado una nueva pandemia. Subraya el valor de la vigilancia epidemiológica, la cooperación internacional y la preparación comunitaria."
+      ],
+      "sources": [
+        [
+          "ONU · Día Internacional de la Preparación ante las Epidemias",
+          "https://www.un.org/es/observances/epidemic-preparedness-day"
+        ]
+      ]
+    },
+    {
+      "id": "mascotas-fiesta-27dic26",
+      "section": "entre-cafe-secretos",
+      "title": "Conversaciones de la región: cómo viven las mascotas el ruido de las fiestas",
+      "summary": "Un veterinario de Coatzacoalcos entrevistado por Diario del Istmo advierte sobre el estrés ante visitas y pirotecnia.",
+      "date": "2026-12-27",
+      "author": "Redacción Bruja Magazine · Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=mascotas-fiesta-27dic26",
+      "body": [
+        "El medio regional publicó el 26 de diciembre una entrevista en la que un veterinario local alertó sobre cambios en la rutina, visitas y ruidos fuertes que pueden afectar a perros y gatos.",
+        "Como lectura recomendada, proponemos revisar sus observaciones y conversar con el veterinario de confianza sobre el manejo de cada mascota. No es una entrevista realizada por Bruja Magazine."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo · Entrevista del 26 de diciembre",
+          "https://diariodelistmo.com/coatzacoalcos/estres-por-ruido-aumenta-hasta-100--las-consultas-veterinarias-de-mascotas-advierten-en-coatzacoalcos-20261226-0043.html"
+        ]
+      ],
+      "related_sections": [
+        "coatzacoalcos",
+        "entrevistas"
+      ]
+    },
+    {
       "section": "las-choapas",
       "id": "choapas-moto-recuperada-26dic26",
       "date": "2026-12-26",

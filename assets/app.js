@@ -12,7 +12,7 @@
  const editorial=Array.isArray(cfg.editorial_articles)?cfg.editorial_articles:[];
  const normalizeSection=x=>String(x||'').trim().toLowerCase();
  const isGame=title=>/(?:gta|grand theft auto|nintendo|playstation|xbox|videojuegos?|gaming|pok[eé]mon|yu-gi-oh|steam|switch|fortnite|minecraft|roblox|indie games?)/i.test(title||'');
- const sectionMatches=(item,section)=>{const allowed=aliases[section]||[section];return section==='actualidad'||allowed.includes(normalizeSection(item.section))};
+ const sectionMatches=(item,section)=>{const allowed=aliases[section]||[section];return section==='actualidad'||allowed.includes(normalizeSection(item.section))||(Array.isArray(item.related_sections)&&item.related_sections.some(s=>allowed.includes(normalizeSection(s))))};
  const dateValue=x=>{const d=Date.parse(x||'');return Number.isFinite(d)?d:0};
  const clean=value=>{const doc=new DOMParser().parseFromString(String(value||''),'text/html');return (doc.body.textContent||'').replace(/\s+/g,' ').trim()};
  const imageOf=n=>{for(const x of [n.image,n.image_url,n.thumbnail,n.enclosure?.url])if(typeof x==='string'&&/^(https:\/\/|\/assets\/)/i.test(x))return x;for(const x of [n.summary,n.description,n.content]){if(typeof x!=='string'||!x.includes('<img'))continue;const d=new DOMParser().parseFromString(x,'text/html');const src=d.querySelector('img')?.getAttribute('src');if(src&&/^https:\/\//i.test(src))return src}return ''};
