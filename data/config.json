@@ -8017,5 +8017,45 @@
         "Maquillaje"
       ]
     }
+  ],
+  "commercial_records": [
+    {
+      "name": "Petit Encanto",
+      "category": "Bisutería y accesorios",
+      "title": "Petit Encanto · Detalles que enamoran",
+      "description": "Collares con dijes, pines y accesorios para regalar.",
+      "phone": "2291571065",
+      "facebook": "",
+      "instagram": "",
+      "social": "https://tiendadv.pages.dev/",
+      "video": "",
+      "destination": "https://tiendadv.pages.dev/",
+      "image": "https://brujarevista.pages.dev/assets/logos/petit-encanto.webp",
+      "createdAt": "2026-12-29T22:18:40.857Z",
+      "renewedAt": "2026-12-29T22:18:40.857Z",
+      "active": true,
+      "id": "petit-encanto-patrocinio",
+      "kind": "sponsors",
+      "tier": "principal"
+    },
+    {
+      "name": "Petit Encanto",
+      "category": "Bisutería y accesorios",
+      "title": "Petit Encanto · Detalles que enamoran",
+      "description": "Collares con dijes, pines y accesorios para regalar.",
+      "phone": "2291571065",
+      "facebook": "",
+      "instagram": "",
+      "social": "https://tiendadv.pages.dev/",
+      "video": "",
+      "destination": "https://tiendadv.pages.dev/",
+      "image": "",
+      "createdAt": "2026-12-29T22:18:40.857Z",
+      "renewedAt": "2026-12-29T22:18:40.857Z",
+      "active": true,
+      "id": "petit-encanto-directorio",
+      "kind": "colores",
+      "tier": "general"
+    }
   ]
 }
