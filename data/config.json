@@ -45,6 +45,101 @@
   "sponsors": [],
   "editorial_articles": [
     {
+      "section": "coatzacoalcos",
+      "id": "coatza-bacheo-universidad-30dic26",
+      "title": "Coatzacoalcos inicia reparación de avenida Universidad",
+      "summary": "El Ayuntamiento comenzó a reparar los tramos deteriorados de la avenida Universidad y prepara una intervención integral para 2027.",
+      "body": [
+        "El 29 de diciembre, el alcalde Pedro Miguel Rosaldo informó que se priorizarán los puntos con mayores daños y se prevé utilizar concreto hidráulico. Las reparaciones buscan atender las dificultades de circulación reportadas por automovilistas."
+      ],
+      "sources": [
+        [
+          "Golpe Político",
+          "https://golpepolitico.com/2026/12/29/repararan-con-concreto-hidraulico-tramos-danados-de-avenida-universidad-en-coatzacoalcos/"
+        ]
+      ],
+      "date": "2026-12-30",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=coatza-bacheo-universidad-30dic26"
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "coatza-planta-poligono-30dic26",
+      "title": "Analizan planta de tratamiento para el Polígono Sur",
+      "summary": "El municipio estudia una solución sanitaria previa a la pavimentación de colonias bajas.",
+      "body": [
+        "El alcalde informó el 29 de diciembre que se analiza instalar una planta de tratamiento, posiblemente modular. El proyecto todavía requiere validaciones de las autoridades del agua y no constituye una obra concluida."
+      ],
+      "sources": [
+        [
+          "Foro Coatza",
+          "https://forocoatza.com/noticias-locales/construiran-en-coatzacoalcos-planta-de-tratamiento-para-pavimentar-colonias-del-poligono-sur/"
+        ]
+      ],
+      "date": "2026-12-30",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=coatza-planta-poligono-30dic26"
+    },
+    {
+      "section": "veracruz",
+      "id": "veracruz-puertos-norte-30dic26",
+      "title": "Reportan restricciones de navegación por evento de Norte",
+      "summary": "El aviso del 29 de diciembre incluyó restricciones en Coatzacoalcos, Nautla, Tonalá y Balzapote.",
+      "body": [
+        "Según el reporte de XEU sobre el aviso de Marina, Coatzacoalcos quedó restringido para embarcaciones mayores y menores, y los otros tres puntos para embarcaciones menores. Se recomienda consultar los avisos vigentes antes de salir al mar; no se ha comprobado aquí que las restricciones continúen esta mañana."
+      ],
+      "sources": [
+        [
+          "XEU",
+          "https://xeu.mx/estado-de-veracruz/1445371/cierran-la-navegacin-en-4-puertos-del-estado-de-veracruz-por-evento-de-norte"
+        ]
+      ],
+      "date": "2026-12-30",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=veracruz-puertos-norte-30dic26"
+    },
+    {
+      "section": "sureste",
+      "id": "nanchital-agua-turbia-30dic26",
+      "title": "Vecinos de Nanchital solicitan revisión del suministro de agua",
+      "summary": "Habitantes de cuatro sectores reportaron cambios de color y olor en el agua doméstica.",
+      "body": [
+        "El 29 de diciembre, vecinos de Los Pinos, Noria, Mangos y San Miguel Arcángel solicitaron a la CAEV revisar los pozos y filtros. El reporte recoge testimonios ciudadanos; no establece mediante análisis de laboratorio la causa ni la calidad sanitaria del agua."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo",
+          "https://diariodelistmo.com/estatal/piden-a-la-caev-revisar-el-agua-turbia-que-llega-a-hogares-de-nanchital-20261229-0035.html"
+        ]
+      ],
+      "date": "2026-12-30",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=nanchital-agua-turbia-30dic26"
+    },
+    {
+      "section": "sureste",
+      "id": "mina-servicios-colonias-30dic26",
+      "title": "Minatitlán atiende reportes de alumbrado y limpieza",
+      "summary": "Cuadrillas municipales realizaron trabajos en las colonias Hidalgo, Vicente Guerrero y Bohemia.",
+      "body": [
+        "El 29 de diciembre se informó de reparaciones de luminarias y retiro de vegetación que obstruía una banqueta. También se liberó una alcantarilla bloqueada por residuos en la colonia Bohemia."
+      ],
+      "sources": [
+        [
+          "Palabra de Veracruzano",
+          "https://palabradeveracruzano.com.mx/2026/12/29/atienden-reportes-ciudadanos-con-trabajos-de-alumbrado-limpieza-y-recuperacion-de-espacios-publicos/"
+        ]
+      ],
+      "date": "2026-12-30",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=mina-servicios-colonias-30dic26"
+    },
+    {
       "section": "las-choapas",
       "id": "choapas-ganado-bulevar-29dic26",
       "title": "Las Choapas anuncia resguardo de ganado suelto en el bulevar",
@@ -341,7 +436,7 @@
       "summary": "Minatitlán, Agua Dulce, Coatzacoalcos y Acayucan figuran entre los municipios intervenidos del 21 al 27 de diciembre. El balance estatal fue de 33 detenidos, no exclusivamente del sur.",
       "date": "2026-12-28",
       "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=sureste-cateos-28dic26",
       "body": [
         "Minatitlán, Agua Dulce, Coatzacoalcos y Acayucan figuran entre los municipios intervenidos del 21 al 27 de diciembre. El balance estatal fue de 33 detenidos, no exclusivamente del sur."
@@ -360,7 +455,7 @@
       "summary": "El SMN prevé precipitaciones intensas en el sur de Veracruz y rachas de 70 a 90 km/h en la entidad este domingo.",
       "date": "2026-12-27",
       "author": "Redacción Bruja Magazine · Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=frente15-sur-27dic26",
       "body": [
         "El reporte del Servicio Meteorológico Nacional del 27 de diciembre prevé que el frente frío 15 recorra la vertiente del Golfo de México. El sur de Veracruz, el oeste y sur de Tabasco, el este de Oaxaca y el norte de Chiapas están entre las zonas con probabilidad de lluvia intensa.",
@@ -394,7 +489,7 @@
       "summary": "AIEVAC señala un año complejo para la industria local; el porcentaje corresponde a su estimación, no a un censo independiente.",
       "date": "2026-12-27",
       "author": "Redacción Bruja Magazine · Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=coatza-industria-balance-27dic26",
       "body": [
         "El presidente de AIEVAC, Sergio Plata Azpilcueta, explicó en un reporte del 26 de diciembre que las empresas industriales de Coatzacoalcos operaron en promedio al 60–70% de su capacidad instalada durante 2026.",
@@ -417,7 +512,7 @@
       "summary": "Su coordinador estatal explicó el esquema de distribución directa, aunque no presentó un porcentaje de existencias.",
       "date": "2026-12-27",
       "author": "Redacción Bruja Magazine · Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=coatza-oncologia-27dic26",
       "body": [
         "El 26 de diciembre Diario del Istmo informó que Roberto Ramos Alor, coordinador estatal de IMSS-Bienestar, describió el suministro de tratamientos oncológicos como una prioridad del organismo en Coatzacoalcos.",
@@ -509,7 +604,7 @@
       "summary": "La pavimentación entre Pueblo Viejo y La Concepción avanza lentamente, mientras se realizan trabajos de drenaje.",
       "date": "2026-12-27",
       "author": "Redacción Bruja Magazine · Lifestyle",
-      "published": true,
+      "published": false,
       "url": "/articulo.html?id=mina-camino-27dic26",
       "body": [
         "Un reporte del 26 de diciembre indica que las lluvias han limitado el avance del asfaltado en el tramo rural entre Pueblo Viejo y La Concepción. Se reportan labores de preparación e instalación de alcantarillas.",
