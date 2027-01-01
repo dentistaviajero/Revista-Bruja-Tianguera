@@ -46,13 +46,191 @@
   "editorial_articles": [
     {
       "section": "internacional",
+      "id": "trump-cuba-dialogo-01ene27",
+      "title": "Trump mantiene abierta la opción militar; Cuba propone una salida mediante el diálogo",
+      "summary": "El primer día de 2027 comienza sin un acuerdo entre Washington y La Habana y con nuevas declaraciones de ambos gobiernos.",
+      "body": [
+        "Donald Trump declaró el 31 de diciembre que no descartaba distintas opciones respecto a Cuba y manifestó que esperaba la salida de la familia Castro de la isla. No anunció una nueva operación militar específica en esa comparecencia.",
+        "El Gobierno cubano sostiene que defenderá su soberanía. En declaraciones a Associated Press, el vicecanciller Carlos Fernández de Cossío expresó disposición a entablar conversaciones formales, condicionadas al respeto mutuo. Miguel Díaz-Canel advirtió el 1 de enero de las amenazas que afronta el país; el expresidente Raúl Castro llamó a la unidad en un mensaje de Año Nuevo.",
+        "La tensión se mantiene tras la intervención estadounidense del 28 de diciembre. La contradicción entre las versiones de Washington y La Habana y la ausencia de un acuerdo de desescalada dejan abierta la incertidumbre. No hay confirmación de otra ofensiva ni de un cambio de gobierno en Cuba.",
+        "La prioridad para la población del Caribe es evitar nuevas hostilidades y garantizar el acceso a alimentos, combustibles, atención sanitaria y servicios básicos."
+      ],
+      "sources": [
+        [
+          "DW, declaraciones de Trump",
+          "https://amp.dw.com/es/donald-trump-cree-que-el-r%C3%A9gimen-cubano-se-acabar%C3%A1-yendo/a-80330261"
+        ],
+        [
+          "Associated Press, entrevista al vicecanciller cubano",
+          "https://apnews.com/article/16aac6eb07ca531a96da00db1421c91e"
+        ],
+        [
+          "EFE, mensaje de Díaz-Canel",
+          "https://efe.com/mundo/2027-01-01/cuba-miguel-diaz-canel-68-aniversario-revolucion/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=trump-cuba-dialogo-01ene27"
+    },
+    {
+      "section": "internacional",
+      "id": "cuba-mundo-reacciones-onu-01ene27",
+      "title": "Cuba y el mundo: distintas posiciones ante la intervención de Estados Unidos",
+      "summary": "La comunidad internacional sigue dividida, mientras Naciones Unidas advierte de las consecuencias de una escalada.",
+      "body": [
+        "México, Brasil y Canadá expresaron preocupación mediante una declaración conjunta del 28 de diciembre, llamaron a evitar la ampliación del conflicto y ofrecieron facilitar una solución diplomática. México también se pronunció por la continuidad de la ayuda humanitaria.",
+        "Reuters informó el 28 de diciembre que China, Rusia y Francia rechazaron la intervención militar, mientras el presidente colombiano respaldó la decisión estadounidense. El Reino Unido recordó la importancia del derecho internacional sin participar en la operación.",
+        "El Consejo de Seguridad de Naciones Unidas se reunió de emergencia el 29 de diciembre. Su secretario general advirtió del riesgo de agravar el sufrimiento de la población civil. No hay en estas fuentes una resolución que establezca un acuerdo entre las partes.",
+        "Las posturas diplomáticas no equivalen a anuncios de participación militar de esos países. Hasta el momento, la información consultada no demuestra una guerra mundial ni la movilización de tropas mexicanas."
+      ],
+      "sources": [
+        [
+          "SRE, declaración conjunta oficial de México, Brasil y Canadá",
+          "https://www.gob.mx/sre/prensa/declaracion-conjunta-de-mexico-brasil-y-canada-sobre-la-situacion-en-cuba"
+        ],
+        [
+          "Reuters, reacciones internacionales",
+          "https://www.reuters.com/legal/government/world-reacts-us-military-strikes-cuba-announced-by-trump-2026-12-28/"
+        ],
+        [
+          "Naciones Unidas, sesión de emergencia",
+          "https://www.un.org/es/el-consejo-de-seguridad-de-la-onu-se-re%C3%BAne-de-emergencia-tras-los-ataques-de-estados-unidos-contra"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cuba-mundo-reacciones-onu-01ene27"
+    },
+    {
+      "section": "internacional",
+      "id": "congreso-eeuu-cuba-01ene27",
+      "title": "La política de Trump hacia Cuba entra en una etapa de mayor presión en el Congreso",
+      "summary": "La próxima mayoría demócrata plantea un nuevo escenario para la supervisión de las decisiones militares de la Casa Blanca.",
+      "body": [
+        "Reuters informó el 31 de diciembre que Washington afronta interrogantes sobre los objetivos y la duración de su intervención en Cuba. La llegada de una nueva mayoría demócrata al Congreso añade presión política sobre el gobierno de Trump.",
+        "Legisladores de ambos partidos han expresado inquietud por las facultades presidenciales para adoptar medidas militares sin autorización legislativa específica, según la cobertura de Associated Press. Otros congresistas respaldan la actuación del Ejecutivo por razones de seguridad nacional.",
+        "Este debate es distinto de una resolución judicial sobre la legalidad del ataque. Todavía no se conoce si el Congreso aprobará medidas para limitar futuras acciones ni cuál será su efecto."
+      ],
+      "sources": [
+        [
+          "Reuters, panorama político del 31 de diciembre",
+          "https://www.reuters.com/world/us/trumps-cuba-strikes-open-new-chapter-with-no-clear-endgame-2026-12-31/"
+        ],
+        [
+          "Associated Press, debate en el Congreso",
+          "https://apnews.com/article/84b9079075968d978877bae7b96d0d6c"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=congreso-eeuu-cuba-01ene27"
+    },
+    {
+      "section": "internacional",
+      "id": "iran-tension-regional-01ene27",
+      "title": "Irán y Estados Unidos: aumenta la tensión y se prepara una reunión regional",
+      "summary": "Teherán advirtió contra nuevas agresiones mientras los mediadores buscan evitar otra escalada.",
+      "body": [
+        "Associated Press informó este 1 de enero de que Irán reiteró su advertencia ante posibles nuevas acciones militares estadounidenses. Trump indicó durante sus declaraciones de fin de año que no había una ofensiva inminente anunciada contra Irán.",
+        "La agencia reportó que Teherán prevé conversaciones regionales para el domingo, aunque no estaban confirmados todos los participantes. Qatar y otros actores regionales han insistido en buscar soluciones diplomáticas.",
+        "La inseguridad de la navegación comercial y las restricciones económicas siguen afectando a la región. Una futura escalada podría tener efectos sobre los mercados energéticos, pero su magnitud no puede anticiparse con certeza."
+      ],
+      "sources": [
+        [
+          "Associated Press, situación de Irán el 1 de enero",
+          "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
+        ],
+        [
+          "Associated Press, actualidad de Oriente Medio",
+          "https://apnews.com/article/3f0e95770678ea3bff06f2b4313c986d"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=iran-tension-regional-01ene27"
+    },
+    {
+      "section": "internacional",
+      "id": "rusia-ucrania-tregua-01ene27",
+      "title": "Rusia y Ucrania intercambian acusaciones durante la tregua de Año Nuevo",
+      "summary": "Ambos gobiernos se atribuyen mutuamente incumplimientos del cese temporal de hostilidades.",
+      "body": [
+        "Reuters informó el 1 de enero que Rusia y Ucrania se acusaron de vulnerar el alto el fuego acordado para el periodo de Año Nuevo. La agencia precisó que no pudo comprobar de manera independiente los reportes de ambas partes.",
+        "La pausa formaba parte de iniciativas diplomáticas para reducir la violencia. No supone un tratado de paz ni garantiza el término de la guerra.",
+        "Las interrupciones de suministros eléctricos, agua y calefacción han agravado las dificultades de la población ucraniana durante el invierno. La protección de civiles y el cumplimiento de los compromisos de tregua siguen siendo asuntos prioritarios."
+      ],
+      "sources": [
+        [
+          "Reuters, 1 de enero",
+          "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=rusia-ucrania-tregua-01ene27"
+    },
+    {
+      "section": "internacional",
+      "id": "gaza-crisis-humanitaria-01ene27",
+      "title": "Gaza recibe 2027 entre nuevos hechos de violencia y una grave crisis humanitaria",
+      "summary": "Naciones Unidas advierte que miles de familias desplazadas afrontan el invierno con refugios insuficientes.",
+      "body": [
+        "Associated Press informó de nuevas acciones militares israelíes en Gaza este 1 de enero, con víctimas civiles según personal sanitario. El ejército israelí afirmó que sus operaciones se dirigían contra militantes y que examinaba informes sobre daños a personas ajenas a las hostilidades.",
+        "La Oficina de Coordinación de Asuntos Humanitarios de la ONU publicó el 31 de diciembre que las lluvias de invierno habían afectado a miles de hogares desplazados. También señaló importantes carencias de refugio y atención médica.",
+        "La ONU y sus socios solicitaron 4.6 mil millones de dólares para atender a tres millones de personas en el territorio palestino ocupado durante 2027. El acceso efectivo de la ayuda y la protección de la población siguen siendo imprescindibles."
+      ],
+      "sources": [
+        [
+          "Associated Press, 1 de enero",
+          "https://apnews.com/article/3146a7e926615db6aff7d5af380fd843"
+        ],
+        [
+          "OCHA, informe humanitario del 31 de diciembre",
+          "https://www.unocha.org/publications/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=gaza-crisis-humanitaria-01ene27"
+    },
+    {
+      "section": "internacional",
+      "id": "trump-canada-aranceles-01ene27",
+      "title": "Trump eleva aranceles a vehículos canadienses y reaviva la disputa comercial",
+      "summary": "La medida aumenta las tensiones económicas en América del Norte en paralelo a la crisis caribeña.",
+      "body": [
+        "Reuters informó que el Gobierno estadounidense anunció el 31 de diciembre el aumento de aranceles sobre automóviles y determinados componentes canadienses, del 25 al 35 por ciento. Ottawa rechazó la decisión.",
+        "La Casa Blanca señaló que para determinados bienes beneficiarios del T-MEC la medida se aplicaría al valor del contenido no estadounidense. El alcance de estas disposiciones requiere consultar las condiciones oficiales correspondientes.",
+        "México no es el destinatario directo de este aumento específico, pero la integración de las cadenas automotrices regionales hace relevante observar las negociaciones entre Washington y Ottawa. No hay todavía cifras comprobadas de un impacto concreto en los precios o empleos mexicanos."
+      ],
+      "sources": [
+        [
+          "Reuters, información del 31 de diciembre",
+          "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=trump-canada-aranceles-01ene27"
+    },
+    {
+      "section": "internacional",
       "id": "cuba-inteligencia-congreso-01ene27",
       "title": "Cuba: informe de inteligencia estadounidense no acredita una amenaza inminente",
-      "summary": "Un reporte de Associated Press del 1 de enero aporta nuevos elementos al debate sobre la justificación de la intervención militar estadounidense.",
+      "summary": "AP informa que no se presentó evidencia de un ataque inminente; Reuters recoge nuevas versiones del gobierno cubano y la evaluación estadounidense.",
       "body": [
         "Associated Press informó este viernes que agencias de inteligencia estadounidenses remitieron información al Congreso sin aportar evidencia de que Cuba estuviera preparando un ataque inminente contra Estados Unidos.",
         "El hallazgo no resuelve por sí solo todas las cuestiones de seguridad y legalidad del conflicto. Washington y La Habana mantienen posiciones enfrentadas; es importante distinguir las afirmaciones de los gobiernos de los hechos comprobados.",
-        "México ha llamado a una solución diplomática y al respeto de la soberanía. La situación de la población civil y el riesgo de una escalada siguen siendo asuntos centrales."
+        "México ha llamado a una solución diplomática y al respeto de la soberanía. La situación de la población civil y el riesgo de una escalada siguen siendo asuntos centrales.",
+        "Actualización del 1 de enero: Reuters informó que las autoridades cubanas atribuyen una finalidad defensiva a su programa militar, mientras una evaluación de inteligencia estadounidense señaló cooperación cubana con China. Estas son afirmaciones atribuidas a sus respectivas fuentes; no establecen por sí mismas que existiera un ataque inminente contra Estados Unidos."
       ],
       "sources": [
         [
@@ -62,12 +240,80 @@
         [
           "Secretaría de Relaciones Exteriores",
           "https://www.gob.mx/sre/prensa/mexico-rechaza-el-uso-de-la-fuerza-contra-cuba-y-llama-al-cese-inmediato-de-las-acciones-militares"
+        ],
+        [
+          "Reuters, versión de las autoridades cubanas",
+          "https://www.reuters.com/business/aerospace-defense/cuba-says-drones-built-bombed-military-site-were-strictly-defense-2027-01-01/"
+        ],
+        [
+          "Reuters, evaluación de inteligencia estadounidense",
+          "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/"
         ]
       ],
       "date": "2027-01-01",
       "author": "Redacción Bruja Magazine Lifestyle",
       "published": true,
       "url": "/articulo.html?id=cuba-inteligencia-congreso-01ene27"
+    },
+    {
+      "section": "internacional",
+      "id": "cuba-derechos-humanos-30dic26",
+      "title": "Organizaciones de derechos humanos alertan por hostigamiento en Cuba",
+      "summary": "Organizaciones denuncian restricciones contra disidentes; el grupo de Manuel Cuesta Morúa informa que fue trasladado a arresto domiciliario.",
+      "body": [
+        "Associated Press publicó el 30 de diciembre un informe que recoge denuncias de organizaciones de derechos humanos sobre presuntas detenciones, vigilancia y otras restricciones contra voces disidentes en Cuba.",
+        "Justicia 11J expresó preocupación por la posibilidad de una intensificación de la represión interna. Los señalamientos proceden de grupos de derechos humanos y deben distinguirse de una resolución judicial o una comprobación independiente de cada caso.",
+        "La protección de la población civil es prioritaria tanto frente a las acciones militares externas como ante posibles vulneraciones de derechos dentro del país. En su declaración del 28 de diciembre, México, Brasil y Canadá defendieron la autodeterminación del pueblo cubano y la asistencia humanitaria.",
+        "Actualización del 1 de enero: Reuters informó el 31 de diciembre, citando al Consejo para la Transición Democrática en Cuba, que el activista Manuel Cuesta Morúa dejó una celda y pasó a arresto domiciliario. Su organización indicó que afronta una acusación de incitación a cometer un delito. La medida no equivale a una absolución y la denuncia del grupo no sustituye una decisión judicial. El gobierno cubano ha negado mantener presos por motivos políticos."
+      ],
+      "sources": [
+        [
+          "Associated Press, 30 de diciembre",
+          "https://apnews.com/article/ec3bb2a75d9b41fbde1f9fb3eb6c10f6"
+        ],
+        [
+          "SRE, declaración conjunta",
+          "https://www.gob.mx/sre/prensa/declaracion-conjunta-de-mexico-brasil-y-canada-sobre-la-situacion-en-cuba"
+        ],
+        [
+          "Reuters, vía ThePrint, seguimiento del caso del 31 de diciembre",
+          "https://theprint.in/world/cuba-releases-dissident-detained-shortly-after-us-attack-activist-group-says/3141453/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cuba-derechos-humanos-30dic26"
+    },
+    {
+      "section": "internacional",
+      "id": "cuba-vuelos-fin-ano-30dic26",
+      "title": "La crisis de Cuba altera vuelos de fin de año",
+      "summary": "La embajada estadounidense informó que se están reanudando algunos vuelos; los pasajeros deben confirmar sus itinerarios directamente.",
+      "body": [
+        "Reuters informó el 30 de diciembre que diversas compañías aéreas cancelaron o modificaron sus operaciones hacia Cuba debido a la situación de seguridad y a los avisos de las autoridades de aviación.",
+        "Entre las suspensiones reportadas se encuentran vuelos de Air Europa, con cancelaciones anunciadas hasta el 4 de enero, y American Airlines, hasta el 1 de enero. Otras compañías también modificaron servicios.",
+        "Las restricciones y calendarios pueden variar con rapidez. Si se tiene un viaje previsto desde México o con conexión hacia Cuba, conviene verificar el estado del vuelo con la línea aérea antes de trasladarse al aeropuerto.",
+        "Actualización del 1 de enero: en un aviso del 31 de diciembre, la Embajada de Estados Unidos en La Habana indicó que las operaciones comerciales se recuperaban gradualmente y recomendó a sus ciudadanos confirmar vuelos directamente con las aerolíneas. Trump afirmó que su administración trabaja para facilitar la salida de estadounidenses. Eso no significa que todas las rutas funcionen normalmente ni que exista un plan de evacuación general confirmado."
+      ],
+      "sources": [
+        [
+          "Reuters, 30 de diciembre",
+          "https://www.reuters.com/world/americas/airlines-suspend-flights-cuba-following-us-military-strikes-2026-12-30/"
+        ],
+        [
+          "Embajada de Estados Unidos en Cuba, aviso oficial del 31 de diciembre",
+          "https://cu.usembassy.gov/es/security-alert-u-s-embassy-havana-cuba-december-31-2026-es/"
+        ],
+        [
+          "The Independent, declaraciones de Trump",
+          "https://www.the-independent.com/news/world/americas/cuba-trump-strikes-live-updates-b3110833.html"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cuba-vuelos-fin-ano-30dic26"
     },
     {
       "section": "nacional",
@@ -869,52 +1115,6 @@
       "author": "Redacción Bruja Magazine Lifestyle",
       "published": true,
       "url": "/articulo.html?id=veracruz-urgencias-servicio-universal-30dic26"
-    },
-    {
-      "section": "internacional",
-      "id": "cuba-derechos-humanos-30dic26",
-      "title": "Organizaciones de derechos humanos alertan por hostigamiento en Cuba",
-      "summary": "Tras la escalada con Estados Unidos, organizaciones de la sociedad civil denuncian detenciones y vigilancia de periodistas y activistas en la isla.",
-      "body": [
-        "Associated Press publicó el 30 de diciembre un informe que recoge denuncias de organizaciones de derechos humanos sobre presuntas detenciones, vigilancia y otras restricciones contra voces disidentes en Cuba.",
-        "Justicia 11J expresó preocupación por la posibilidad de una intensificación de la represión interna. Los señalamientos proceden de grupos de derechos humanos y deben distinguirse de una resolución judicial o una comprobación independiente de cada caso.",
-        "La protección de la población civil es prioritaria tanto frente a las acciones militares externas como ante posibles vulneraciones de derechos dentro del país. En su declaración del 28 de diciembre, México, Brasil y Canadá defendieron la autodeterminación del pueblo cubano y la asistencia humanitaria."
-      ],
-      "sources": [
-        [
-          "Associated Press, 30 de diciembre",
-          "https://apnews.com/article/ec3bb2a75d9b41fbde1f9fb3eb6c10f6"
-        ],
-        [
-          "SRE, declaración conjunta",
-          "https://www.gob.mx/sre/prensa/declaracion-conjunta-de-mexico-brasil-y-canada-sobre-la-situacion-en-cuba"
-        ]
-      ],
-      "date": "2026-12-30",
-      "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
-      "url": "/articulo.html?id=cuba-derechos-humanos-30dic26"
-    },
-    {
-      "section": "internacional",
-      "id": "cuba-vuelos-fin-ano-30dic26",
-      "title": "La crisis de Cuba altera vuelos de fin de año",
-      "summary": "Varias aerolíneas han suspendido itinerarios hacia la isla; los pasajeros deben consultar directamente las actualizaciones de sus vuelos.",
-      "body": [
-        "Reuters informó el 30 de diciembre que diversas compañías aéreas cancelaron o modificaron sus operaciones hacia Cuba debido a la situación de seguridad y a los avisos de las autoridades de aviación.",
-        "Entre las suspensiones reportadas se encuentran vuelos de Air Europa, con cancelaciones anunciadas hasta el 4 de enero, y American Airlines, hasta el 1 de enero. Otras compañías también modificaron servicios.",
-        "Las restricciones y calendarios pueden variar con rapidez. Si se tiene un viaje previsto desde México o con conexión hacia Cuba, conviene verificar el estado del vuelo con la línea aérea antes de trasladarse al aeropuerto."
-      ],
-      "sources": [
-        [
-          "Reuters, 30 de diciembre",
-          "https://www.reuters.com/world/americas/airlines-suspend-flights-cuba-following-us-military-strikes-2026-12-30/"
-        ]
-      ],
-      "date": "2026-12-30",
-      "author": "Redacción Bruja Magazine Lifestyle",
-      "published": true,
-      "url": "/articulo.html?id=cuba-vuelos-fin-ano-30dic26"
     },
     {
       "section": "negocios",
