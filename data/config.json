@@ -1,5 +1,5 @@
 {
-  "edition": "Diciembre 2026",
+  "edition": "Enero 2027",
   "sponsor": {
     "name": "Patrocinador de portada disponible",
     "url": "/secciones/anunciate.html",
@@ -44,6 +44,704 @@
   "feed_url": "https://bruja-noticias.dentistaviajero.workers.dev/api/noticias",
   "sponsors": [],
   "editorial_articles": [
+    {
+      "section": "internacional",
+      "id": "cuba-inteligencia-congreso-01ene27",
+      "title": "Cuba: informe de inteligencia estadounidense no acredita una amenaza inminente",
+      "summary": "Un reporte de Associated Press del 1 de enero aporta nuevos elementos al debate sobre la justificación de la intervención militar estadounidense.",
+      "body": [
+        "Associated Press informó este viernes que agencias de inteligencia estadounidenses remitieron información al Congreso sin aportar evidencia de que Cuba estuviera preparando un ataque inminente contra Estados Unidos.",
+        "El hallazgo no resuelve por sí solo todas las cuestiones de seguridad y legalidad del conflicto. Washington y La Habana mantienen posiciones enfrentadas; es importante distinguir las afirmaciones de los gobiernos de los hechos comprobados.",
+        "México ha llamado a una solución diplomática y al respeto de la soberanía. La situación de la población civil y el riesgo de una escalada siguen siendo asuntos centrales."
+      ],
+      "sources": [
+        [
+          "Associated Press, 1 de enero",
+          "https://apnews.com/article/b122dbcad8d8a49c6a1238245b3a7799"
+        ],
+        [
+          "Secretaría de Relaciones Exteriores",
+          "https://www.gob.mx/sre/prensa/mexico-rechaza-el-uso-de-la-fuerza-contra-cuba-y-llama-al-cese-inmediato-de-las-acciones-militares"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cuba-inteligencia-congreso-01ene27"
+    },
+    {
+      "section": "nacional",
+      "id": "verificacion-reclutamiento-cuba-01ene27",
+      "title": "Verificación: no hay evidencia de que Sheinbaum ordenara enviar mexicanos a combatir en Cuba",
+      "summary": "Videos atribuyen a la presidenta declaraciones sobre un reclutamiento de ciudadanos y el envío de tropas; un medio de verificación no encontró respaldo para ellas.",
+      "body": [
+        "Mala Espina Check revisó publicaciones difundidas en redes que aseguran que Claudia Sheinbaum anunció el envío de tropas y un reclutamiento de voluntarios en apoyo a Cuba. La revisión no encontró tales anuncios en la cobertura de las conferencias del 23 y 28 de diciembre.",
+        "La afirmación de un reclutamiento forzado tampoco está sustentada por una orden oficial en las fuentes consultadas. Las declaraciones de rechazo a una intervención militar o de respaldo a la soberanía cubana no equivalen a una movilización de tropas.",
+        "Antes de compartir una convocatoria de esta naturaleza, busca un comunicado oficial y comprueba que el video muestre una declaración completa, no una edición o un texto superpuesto."
+      ],
+      "sources": [
+        [
+          "Mala Espina Check, verificación del 1 de enero",
+          "https://www.malaespinacheck.cl/mundo/2027/01/01/es-falso-que-claudia-sheinbaum-anunciara-un-reclutamiento-de-voluntarios-y-el-envio-de-tropas-para-defender-cuba/"
+        ],
+        [
+          "SRE, postura oficial de México",
+          "https://www.gob.mx/sre/prensa/mexico-rechaza-el-uso-de-la-fuerza-contra-cuba-y-llama-al-cese-inmediato-de-las-acciones-militares"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=verificacion-reclutamiento-cuba-01ene27"
+    },
+    {
+      "section": "veracruz",
+      "id": "desfile-puerto-2027-01ene27",
+      "title": "Veracruz recibe 2027 con un desfile multitudinario",
+      "summary": "La música, el baile y las comparsas acompañaron la llegada del Año Nuevo en el puerto.",
+      "body": [
+        "XEU reportó que más de 40 mil personas participaron como asistentes en la celebración de fin de año en el puerto de Veracruz. El desfile reunió música, comparsas y visitantes de diferentes lugares.",
+        "El Gobierno del Estado y el Ayuntamiento coordinaron las actividades culturales y musicales, que prolongaron el festejo hasta la madrugada del 1 de enero.",
+        "La celebración puso en primer plano las tradiciones locales y anticipó el ambiente festivo del Carnaval."
+      ],
+      "sources": [
+        [
+          "XEU Noticias, 1 de enero",
+          "https://xeu.mx/veracruz/1445613/con-gran-desfile-reciben-al-ano-nuevo-en-veracruz-asi-se-vivi"
+        ],
+        [
+          "Ayuntamiento de Veracruz, programación",
+          "https://veracruzmunicipio.gob.mx/recibiran-jarochos-y-turistas-el-2027-en-la-ciudad-de-veracruz-con-desfiles-musica-y-actividades-culturales/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=desfile-puerto-2027-01ene27"
+    },
+    {
+      "section": "veracruz",
+      "id": "catemaco-seguimiento-fiscalia-01ene27",
+      "title": "Caso Unicornio Negro: gobernadora remite avances a la Fiscalía",
+      "summary": "Rocío Nahle confirmó el 31 de diciembre que la Fiscalía había emitido información sobre el doble homicidio en Catemaco.",
+      "body": [
+        "La gobernadora de Veracruz señaló que corresponde a la Fiscalía General del Estado dar a conocer los avances de las investigaciones por el asesinato del creador de contenido conocido como Unicornio Negro y su esposa, Loreny Mixel Flores Martínez.",
+        "Según Imagen del Golfo, las diligencias continúan. En la información consultada no se reportaron nuevas detenciones ni una determinación oficial sobre el móvil.",
+        "Esta actualización no confirma las versiones que circulan en redes. La redacción mantendrá la distinción entre hechos comprobados y rumores."
+      ],
+      "sources": [
+        [
+          "Imagen del Golfo, 31 de diciembre",
+          "https://imagendelgolfo.mx/estado/gobernadora-confirma-que-la-fiscalia-ya-informo-sobre-el-doble-homicidio-de-unicornio-negro-en-catemaco-20261231-0052.html"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=catemaco-seguimiento-fiscalia-01ene27"
+    },
+    {
+      "section": "las-choapas",
+      "id": "choapas-incidente-ano-nuevo-01ene27",
+      "title": "Las Choapas: reportan un lesionado durante los festejos de Año Nuevo",
+      "summary": "Un medio regional informó de un incidente en la colonia Solidaridad; no se conocen aún las circunstancias completas.",
+      "body": [
+        "Foro Coatza informó este 1 de enero que un hombre resultó lesionado durante las celebraciones de Año Nuevo en la colonia Solidaridad de Las Choapas.",
+        "El medio señaló que se desconoce su estado de salud y cómo se originó la agresión. Hasta el cierre de esta nota no contamos con una actualización oficial que permita ampliar los detalles.",
+        "Evita difundir nombres, fotografías o versiones no confirmadas. En una emergencia llama al 911."
+      ],
+      "sources": [
+        [
+          "Foro Coatza, 1 de enero",
+          "https://forocoatza.com/noticias-locales/hombre-resulta-herid0-con-rma-blanca-durante-festejos-de-ano-nuevo-en-las-choapas/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=choapas-incidente-ano-nuevo-01ene27"
+    },
+    {
+      "section": "coatzacoalcos",
+      "id": "coatza-agenda-municipal-01ene27",
+      "title": "Coatzacoalcos inicia el año con tres obras anunciadas por el Ayuntamiento",
+      "summary": "El alcalde hizo un balance de la gestión y anticipó inauguraciones al comenzar el año.",
+      "body": [
+        "El Ayuntamiento de Coatzacoalcos publicó un comunicado este 1 de enero sobre el arranque del segundo año de gobierno de Pedro Miguel Rosaldo García, luego de una convivencia con personal de Limpia Pública.",
+        "El comunicado anticipó la inauguración de tres obras y reconoció que aún existen rezagos en distintos servicios. La nota oficial no permite evaluar por sí sola los resultados de las obras.",
+        "Bruja dará seguimiento a las ubicaciones, fechas y beneficios vecinales cuando estén documentados."
+      ],
+      "sources": [
+        [
+          "Ayuntamiento de Coatzacoalcos, 1 de enero",
+          "https://coatzacoalcos.gob.mx/comunicados_prensa/gobierno-de-coatzacoalcos-inicia-el-2027-con-mayor-experiencia-y-capacidad-de-respuesta/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=coatza-agenda-municipal-01ene27"
+    },
+    {
+      "section": "sureste",
+      "id": "minatitlan-crit-enero-01ene27",
+      "title": "Minatitlán: inicio de obras del CRIT previsto para enero",
+      "summary": "La construcción de un centro de rehabilitación infantil en el sur de Veracruz forma parte de la agenda anunciada para 2027.",
+      "body": [
+        "De acuerdo con XEU, la gobernadora Rocío Nahle informó en diciembre que la construcción del Centro de Rehabilitación e Inclusión Infantil Teletón en Minatitlán estaba prevista para enero de 2027.",
+        "El programa anunciado contemplaba aproximadamente nueve meses de trabajos y una entrega durante la primera mitad de octubre. Se trata de una previsión, no de una obra concluida ni de un servicio que ya pueda recibir pacientes.",
+        "Para las familias del sur, el seguimiento de los avances y futuros requisitos de atención será clave."
+      ],
+      "sources": [
+        [
+          "XEU Noticias, anuncio de diciembre",
+          "https://xeu.mx/nacional/1442232/construiran-crit-teletn-en-minatitlan-en-esta-fecha-inician-las-obras"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=minatitlan-crit-enero-01ene27"
+    },
+    {
+      "section": "salud",
+      "id": "sus-inicio-vacunas-consultorios-01ene27",
+      "title": "Servicio Universal de Salud: primera etapa desde hoy y consultorios previstos desde el 4 de enero",
+      "summary": "El anuncio federal contempla urgencias, vacunación y continuidad de tratamientos entre instituciones públicas en 24 entidades.",
+      "body": [
+        "La Secretaría de Salud anunció que el 1 de enero comienza la primera fase del Servicio Universal de Salud, con coordinación entre IMSS, IMSS-Bienestar e ISSSTE en las entidades federalizadas. Veracruz está incluido en esta etapa.",
+        "Además de la atención de urgencias, el modelo contempla vacunación y continuidad de tratamientos conforme a sus reglas operativas. El gobierno programó 1,315 consultorios de atención primaria para el 4 de enero.",
+        "Esto es un anuncio de puesta en marcha gradual, no una confirmación de que todos los hospitales ofrezcan ya todas las prestaciones. Consulta la unidad y las indicaciones oficiales para conocer qué servicios están disponibles."
+      ],
+      "sources": [
+        [
+          "Secretaría de Salud, comunicado del 30 de diciembre",
+          "https://www.gob.mx/salud/prensa/el-1-de-enero-inicia-el-sus-con-urgencias-vacunacion-continuidad-de-tratamientos-y-1-315-consultorios-el-dia-4-claudia-sheinbaum?idiom=es"
+        ],
+        [
+          "Diario de Xalapa, alcance en Veracruz",
+          "https://oem.com.mx/diariodexalapa/local/servicio-universal-de-salud-comenzara-a-operar-en-veracruz-a-partir-del-1-de-enero-de-2027-33773278"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=sus-inicio-vacunas-consultorios-01ene27"
+    },
+    {
+      "section": "saberes",
+      "id": "parteria-veracruz-ley-01ene27",
+      "title": "Parteras tradicionales en 2027: qué reconoce la Ley de Salud de Veracruz",
+      "summary": "En el contexto de la nueva etapa de coordinación sanitaria, repasamos el reconocimiento legal de los saberes tradicionales vigente desde octubre.",
+      "body": [
+        "El Decreto 552, publicado en la Gaceta Oficial de Veracruz el 19 de octubre de 2026, reconoció la medicina tradicional y la partería dentro del sistema estatal de salud, según AVC Noticias. La reforma prevé el reconocimiento comunitario como requisito suficiente para los apoyos establecidos en la ley.",
+        "La Secretaría de Salud estatal había instalado en junio su Comité Estatal de Partería, destacando la importancia de la coordinación entre instituciones médicas y quienes practican la partería tradicional y profesional.",
+        "El reconocimiento cultural y la colaboración sanitaria no sustituyen la atención de una emergencia obstétrica. La disponibilidad concreta de apoyos y programas debe consultarse con las autoridades competentes. Esta nota es un contexto normativo, no un nuevo decreto de enero."
+      ],
+      "sources": [
+        [
+          "AVC Noticias, reforma estatal",
+          "https://www.avcnoticias.com.mx/noticias-veracruz/general/384444/veracruz-reconoce-la-medicina-tradicional-y-parter-a-en-su-ley-de-salud.html"
+        ],
+        [
+          "Gobierno de Veracruz, Comité Estatal de Partería",
+          "https://www.veracruz.gob.mx/2026/06/30/veracruz-refuerza-la-prevencion-y-atencion-de-la-salud-de-las-mujeres/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=parteria-veracruz-ley-01ene27"
+    },
+    {
+      "section": "negocios",
+      "id": "mercado-hidalgo-fin-ano-01ene27",
+      "title": "Mercado Hidalgo: el cierre de año devolvió movimiento a los negocios de Las Choapas",
+      "summary": "Los puestos de comida y antojitos registraron mayor afluencia durante las compras de temporada, según Diario del Istmo.",
+      "body": [
+        "El 30 de diciembre, Diario del Istmo reportó un aumento de compradores y tránsito vehicular en Las Choapas. Los negocios de alimentos del mercado Hidalgo figuraron entre los más concurridos.",
+        "El repunte contrasta con el panorama del 17 de diciembre, cuando locatarios reportaron menor actividad y dificultades relacionadas con precios y deudas. No hay un balance definitivo de ventas de toda la temporada.",
+        "Para enero, los negocios locales pueden aprovechar los pedidos anticipados de Reyes, publicar horarios reales y mantener visibles sus medios de contacto."
+      ],
+      "sources": [
+        [
+          "Diario del Istmo, 30 de diciembre",
+          "https://diariodelistmo.com/estatal/aumenta-el-trafico-vehicular-y-las-ventas-en-el-mercado-hidalgo-de-las-choapas-20261230-0055.html"
+        ],
+        [
+          "Diario del Istmo, 17 de diciembre",
+          "https://diariodelistmo.com/estatal/productos-caros-y-deudas-afectan-las-ventas-en-el-mercado-hidalgo-de-las-choapas-20261217-0051.html"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=mercado-hidalgo-fin-ano-01ene27"
+    },
+    {
+      "section": "familia",
+      "id": "regreso-clases-enero-01ene27",
+      "title": "Regreso a clases: organiza la rutina escolar después de Reyes",
+      "summary": "El calendario escolar contempla el retorno de estudiantes de educación básica el jueves 7 de enero.",
+      "body": [
+        "De acuerdo con la cobertura de Radio Fórmula del calendario SEP, el regreso de estudiantes de educación básica está programado para el jueves 7 de enero de 2027. Consulta con tu escuela si aplica un calendario particular.",
+        "Durante los días que quedan de vacaciones, revisa con los niños sus útiles, uniformes y tareas; retoma poco a poco su hora habitual de dormir y prepara con anticipación el transporte.",
+        "No es necesario estrenar todo al volver de vacaciones. Revisar los materiales que todavía sirven ayuda a ordenar los gastos familiares."
+      ],
+      "sources": [
+        [
+          "Calendario escolar oficial de Veracruz",
+          "https://www.sev.gob.mx/educacion-basica/calendario-escolar/"
+        ],
+        [
+          "Radio Fórmula, 31 de diciembre",
+          "https://www.radioformula.com.mx/nacional/sep-cuando-es-el-regreso-a-clases-para-alumnos-de-primaria-y-secundaria-segun-el-calendario-20261231-0004.html"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=regreso-clases-enero-01ene27"
+    },
+    {
+      "section": "club-infantil",
+      "id": "pippo-cartas-reyes-01ene27",
+      "title": "Club de Pippo: una carta de buenos deseos para 2027",
+      "summary": "Actividad creativa de la semana para compartir lo que queremos aprender y agradecer al comenzar el año.",
+      "body": [
+        "Reto original de la redacción: toma una hoja y dibuja tres ventanas. En la primera dibuja algo que te hizo feliz el año pasado; en la segunda, una habilidad que te gustaría aprender; en la tercera, un acto amable que puedes hacer por alguien.",
+        "Comparte tus dibujos con una persona de confianza y elige una acción pequeña para realizar esta semana. Si aún no escribes, puedes explicar tu dibujo con ayuda de un adulto.",
+        "No necesitas comprar materiales: utiliza hojas por el reverso y los colores que tengas en casa. Tu reto es crear, imaginar y compartir."
+      ],
+      "sources": [
+        [
+          "Inspiración de temporada: tradición del Día de Reyes, Agricultura",
+          "https://www.gob.mx/agricultura/es/articulos/la-rosca-de-reyes-un-sinfin-de-tradicion-y-sabor"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=pippo-cartas-reyes-01ene27"
+    },
+    {
+      "section": "magic-kids",
+      "id": "bruno-museo-casa-01ene27",
+      "title": "Magic Kids: Bruno propone crear un pequeño museo en casa",
+      "summary": "Una actividad original inspirada en la nueva cartelera cultural de Veracruz para explorar recuerdos familiares.",
+      "body": [
+        "Este enero los museos del Centro Histórico de Veracruz anunciaron exposiciones y talleres para todas las edades. Bruno tiene una propuesta para explorar el arte incluso desde casa.",
+        "Con permiso de un adulto, elige tres objetos familiares que tengan una historia: una fotografía, una artesanía o un dibujo. Prepara una etiqueta para cada uno con su nombre y la razón por la que lo elegiste.",
+        "Invita a tu familia a recorrer tu pequeño museo. Pregunta qué recuerdos conocen y agrega sus historias. No publiques fotografías privadas ni datos personales sin permiso."
+      ],
+      "sources": [
+        [
+          "AVC Noticias, cartelera cultural de enero",
+          "https://avcnoticias.com.mx/centro-cultural-leyes-de-reforma-y-casa-benito-juarez-presentan-su-cartelera-de-enero/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=bruno-museo-casa-01ene27"
+    },
+    {
+      "section": "ciencia",
+      "id": "cielo-enero-2027-01ene27",
+      "title": "El cielo de enero: Venus, estrellas fugaces y una Luna llena especial",
+      "summary": "La NASA acaba de publicar sus recomendaciones astronómicas para el primer mes de 2027.",
+      "body": [
+        "La guía de observación de la NASA señala que el 3 de enero Venus alcanzará su mayor separación aparente al oeste del Sol, lo que favorece su observación antes del amanecer. También estará cerca de la Luna menguante en el cielo.",
+        "Las Cuadrántidas ofrecen una oportunidad de observar meteoros a principios de enero. El Instituto Geográfico Nacional de España destaca condiciones favorables en la noche del 3 al 4, aunque los horarios del máximo y la visibilidad dependen de la ubicación.",
+        "La Luna llena del 22 de enero será la más cercana del año según NASA. Para observar desde el sur de Veracruz elige un sitio seguro y con poca iluminación; el resultado dependerá de la nubosidad. Nunca mires directamente al Sol."
+      ],
+      "sources": [
+        [
+          "NASA, guía de enero 2027",
+          "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+        ],
+        [
+          "Instituto Geográfico Nacional, Cuadrántidas",
+          "https://astronomia.ign.es/web/guest/cuadrantidas"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=cielo-enero-2027-01ene27"
+    },
+    {
+      "section": "gamers",
+      "id": "epic-juego-gratis-01ene27",
+      "title": "Epic Games comienza 2027 con un juego cooperativo de terror sin costo por tiempo limitado",
+      "summary": "Together After Dark aparece con descuento del 100% en la tienda oficial de Epic.",
+      "body": [
+        "La ficha de Epic Games Store indica que el juego de terror cooperativo Together After Dark está disponible gratuitamente durante una promoción limitada para PC con Windows. Admite entre uno y cuatro jugadores.",
+        "La fecha y hora de cierre mostradas en la página oficial son el 2 de enero a las 03:03 UTC, es decir, la noche del 1 de enero en el centro de México. Comprueba el precio antes de reclamarlo, pues puede cambiar.",
+        "Es una experiencia de terror con contenido violento, no destinada a niños pequeños. Consulta su clasificación por edad."
+      ],
+      "sources": [
+        [
+          "Epic Games Store, ficha y promoción oficial",
+          "https://store.epicgames.com/p/together-after-dark-fa0ce0?lang=es-ES"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=epic-juego-gratis-01ene27"
+    },
+    {
+      "section": "asia-pop",
+      "id": "anime-invierno-2027-01ene27",
+      "title": "Anime de invierno 2027: One-Punch Man, Mashle y Sekiro destacan en el calendario",
+      "summary": "Enero abre una nueva temporada de estrenos y continuaciones en plataformas de streaming.",
+      "body": [
+        "Level Up publicó el 31 de diciembre una guía de la temporada de invierno que incluye regresos de One-Punch Man, Mashle: Magic and Muscles y Shangri-La Frontier, así como Sekiro: No Defeat.",
+        "La programación reúne adaptaciones, fantasía y acción en distintas plataformas. Las fechas y disponibilidad pueden variar por país y servicio de streaming.",
+        "Revisa los calendarios oficiales y la clasificación de edad antes de seleccionar una serie para ver en familia."
+      ],
+      "sources": [
+        [
+          "Level Up, calendario de estrenos de invierno",
+          "https://www.levelup.com/noticias/2027-arrancara-con-todo-para-los-fans-del-anime-one-punch-man-mashle-sekiro-y-mas-estrenos-llegaran-en-unos-dias/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=anime-invierno-2027-01ene27"
+    },
+    {
+      "section": "juegos",
+      "id": "pokemon-prelanzamiento-01ene27",
+      "title": "Pokémon JCC anuncia nueva expansión para febrero y eventos de prelanzamiento",
+      "summary": "Megaevolución-Puños Fluidos llegará el 6 de febrero de 2027.",
+      "body": [
+        "La página oficial de Pokémon anunció que su próxima expansión de cartas coleccionables, Megaevolución-Puños Fluidos, tendrá lanzamiento el 6 de febrero.",
+        "Antes del estreno se organizarán eventos de prelanzamiento en establecimientos participantes, con cajas de Combina y Combate destinadas a aprender y probar las cartas de la expansión.",
+        "Si formas parte de un grupo local, puedes preparar tus mazos y consultar con tu tienda si organizará un evento. La redacción no cuenta con confirmación de una sede específica en Las Choapas."
+      ],
+      "sources": [
+        [
+          "Pokémon, anuncio oficial de prelanzamiento",
+          "https://www.pokemon.com/el/noticias/juega-en-un-evento-de-prelanzamiento-de-megaevolucion-punos-fluidos-de-jcc-pokemon"
+        ],
+        [
+          "Pokémon, calendario oficial México",
+          "https://press.pokemon.com/es-MX/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=pokemon-prelanzamiento-01ene27"
+    },
+    {
+      "section": "belleza",
+      "id": "maquillaje-azul-enero-01ene27",
+      "title": "Azul en la mirada: una de las tendencias de maquillaje de 2027",
+      "summary": "El comienzo del año trae propuestas de color y acabados más expresivos.",
+      "body": [
+        "S Moda, de El País, publicó el 1 de enero una revisión de las tendencias que anticipan el regreso del azul al maquillaje durante 2027. Destaca el uso de tonos intensos en sombras y delineados.",
+        "Una forma sencilla de adaptar la idea es incorporar un detalle azul en el delineado y mantener el resto según el gusto personal. Los acabados satinados o metalizados ofrecen alternativas sin necesidad de rehacer todo el maquillaje.",
+        "La tendencia es una propuesta estética, no una obligación de compra. Puedes experimentar con los productos que ya tengas."
+      ],
+      "sources": [
+        [
+          "S Moda, El País, 1 de enero",
+          "https://elpais.com/smoda/belleza/2027-01-01/por-que-vuelve-a-estar-de-moda-el-maquillaje-azul.html"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=maquillaje-azul-enero-01ene27"
+    },
+    {
+      "section": "sabor-tradicion",
+      "id": "rosca-reyes-tradicion-01ene27",
+      "title": "La Rosca de Reyes: la tradición que reúne a las familias el 6 de enero",
+      "summary": "Guía de temporada sobre uno de los panes más representativos de las fiestas mexicanas.",
+      "body": [
+        "La Secretaría de Agricultura explica que la forma y decoración de la rosca han adquirido distintos significados a través del tiempo. En México es costumbre compartirla el 6 de enero y continuar la convivencia con tamales el 2 de febrero.",
+        "El pan suele elaborarse con harina, huevo, mantequilla y frutas o dulces decorativos. Las panaderías de cada localidad pueden ofrecer versiones con sus propios sabores y rellenos.",
+        "Esta temporada es una buena oportunidad para conocer las panaderías artesanales de la región y realizar pedidos con anticipación. Al servir una rebanada a niños pequeños, un adulto debe comprobar si contiene la figurilla."
+      ],
+      "sources": [
+        [
+          "Secretaría de Agricultura, tradición de la rosca",
+          "https://www.gob.mx/agricultura/dgsiap/articulos/la-tradicion-de-la-rosca-de-reyes-y-sus-cambios-a-traves-del-tiempo"
+        ],
+        [
+          "Secretaría de Agricultura, ingredientes y sabor",
+          "https://www.gob.mx/agricultura/articulos/rosca-de-reyes-tradicion-y-sabor?idiom=es"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=rosca-reyes-tradicion-01ene27"
+    },
+    {
+      "section": "cultura",
+      "id": "museos-veracruz-enero-01ene27",
+      "title": "Museos del puerto anuncian actividades culturales gratuitas en enero",
+      "summary": "El Centro Cultural Leyes de Reforma y la Casa Benito Juárez preparan talleres, exposiciones y recorridos.",
+      "body": [
+        "AVC Noticias informó el 31 de diciembre que dos recintos del Centro Histórico de Veracruz ofrecerán actividades para públicos de todas las edades durante enero.",
+        "La programación incluye dibujo, pintura, juegos y recorridos nocturnos. Una de las novedades anunciadas es Cartografías de la memoria, del artista colombiano Joaquín Restrepo, prevista para el jueves 14 de enero en el Centro Cultural Leyes de Reforma.",
+        "Consulta el programa antes de trasladarte para confirmar horarios, cupos y posibles cambios."
+      ],
+      "sources": [
+        [
+          "AVC Noticias, cartelera de enero",
+          "https://avcnoticias.com.mx/centro-cultural-leyes-de-reforma-y-casa-benito-juarez-presentan-su-cartelera-de-enero/"
+        ],
+        [
+          "Cartelera cultural oficial diciembre-enero",
+          "https://www.gob.mx/cms/uploads/attachment/file/1118781/CARTELERA_DIC_ENE.pdf"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=museos-veracruz-enero-01ene27"
+    },
+    {
+      "section": "deportes",
+      "id": "liga-mx-clausura-01ene27",
+      "title": "Liga MX: el Clausura 2027 comienza el 8 de enero",
+      "summary": "Los equipos se preparan para una nueva temporada de fútbol profesional mexicano.",
+      "body": [
+        "La programación publicada de la Liga MX contempla el arranque del Clausura 2027 el viernes 8 de enero. Entre los partidos previstos para abrir la jornada se encuentran Atlante-Querétaro, Atlas-León y Juárez-Cruz Azul.",
+        "El torneo regular se organizará en 17 jornadas. El calendario permite que los aficionados preparen desde ahora sus días para seguir los encuentros.",
+        "Confirma horarios y transmisiones con la Liga MX o el club correspondiente, pues pueden existir ajustes."
+      ],
+      "sources": [
+        [
+          "Radio Fórmula, 31 de diciembre",
+          "https://futbol.radioformula.com.mx/futbol/cuando-arranca-el-clausura-2027-los-partidos-que-abren-la-jornada-1-de-la-liga-mx-20261231-0003.html"
+        ],
+        [
+          "La Jornada, calendario presentado en diciembre",
+          "https://www.jornada.com.mx/noticia/2026/12/13/deportes/liga-mx-presento-el-calendario-oficial-del-torneo-clausura-2027-resalta-ausencia-de-fechas-dpbles"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=liga-mx-clausura-01ene27"
+    },
+    {
+      "section": "finanzas",
+      "id": "salario-minimo-2027-01ene27",
+      "title": "Desde hoy aumenta el salario mínimo general a 348.12 pesos diarios",
+      "summary": "La resolución oficial establece nuevos valores de salario mínimo para 2027.",
+      "body": [
+        "La Comisión Nacional de los Salarios Mínimos informó que, a partir del 1 de enero de 2027, el salario mínimo general pasa de 315.04 a 348.12 pesos al día. Para la Zona Libre de la Frontera Norte sube de 440.87 a 462.91 pesos diarios.",
+        "Veracruz pertenece a la zona del salario mínimo general. La resolución también incluye salarios mínimos profesionales que deben consultarse según la ocupación correspondiente.",
+        "El salario mínimo es una referencia legal diaria y no debe confundirse con el sueldo neto después de las deducciones aplicables. Consulta la resolución oficial para verificar su alcance."
+      ],
+      "sources": [
+        [
+          "CONASAMI, incremento 2027",
+          "https://www.gob.mx/conasami/es/articulos/incremento-a-los-salarios-minimos-para-2027?idiom=es"
+        ],
+        [
+          "Diario Oficial de la Federación",
+          "https://sidof.segob.gob.mx/notas/docFuente/5808309"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=salario-minimo-2027-01ene27"
+    },
+    {
+      "section": "espectaculos",
+      "id": "estrenos-cine-2027-01ene27",
+      "title": "Cuatro estrenos de cine para recibir el Año Nuevo",
+      "summary": "La cartelera mexicana suma opciones de animación, terror, comedia y cine japonés.",
+      "body": [
+        "Reporte Índigo informó que Angry Birds 3, Werwulf, Este no era el plan y Look Back figuran entre los estrenos del 1 de enero en México.",
+        "La lista incluye opciones de distinto género para los espectadores. La disponibilidad por sala, formato, doblaje y función debe confirmarse en la cartelera de cada complejo.",
+        "Consulta las clasificaciones antes de elegir una película para menores; no todos los estrenos son aptos para toda la familia."
+      ],
+      "sources": [
+        [
+          "Reporte Índigo, cartelera del 1 de enero",
+          "https://www.reporteindigo.com/entretenimiento/que-peliculas-hay-en-el-cine-hoy-1-de-enero-los-estrenos-para-disfrutar-este-ano-nuevo-20261231-0063.html"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=estrenos-cine-2027-01ene27"
+    },
+    {
+      "section": "viral",
+      "id": "ano-nuevo-desde-espacio-01ene27",
+      "title": "El primer minuto de 2027 visto desde el espacio",
+      "summary": "Un astronauta compartió imágenes de los festejos terrestres observados desde la Estación Espacial Internacional.",
+      "body": [
+        "UnoTV informó que Anil Menon, astronauta de la NASA, compartió un video en el que se aprecian los fuegos artificiales de Año Nuevo sobre territorio europeo desde la Estación Espacial Internacional.",
+        "La publicación ofrece una perspectiva poco habitual de las celebraciones de medianoche, vista desde cientos de kilómetros por encima de la superficie terrestre.",
+        "Puedes consultar la nota original para ver el video y su contexto. No atribuimos cifras de reproducciones sin datos comprobados."
+      ],
+      "sources": [
+        [
+          "UnoTV, 1 de enero",
+          "https://www.unotv.com/ciencia-y-tecnologia/asi-se-vio-la-llegada-de-2027-desde-el-espacio-astronauta-capta-los-fuegos-artificiales/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=ano-nuevo-desde-espacio-01ene27"
+    },
+    {
+      "section": "socialite",
+      "id": "amanecer-coatza-01ene27",
+      "title": "Familias de Coatzacoalcos reciben el primer amanecer de 2027 frente al mar",
+      "summary": "El malecón fue punto de encuentro para quienes quisieron dar la bienvenida al año con la salida del sol.",
+      "body": [
+        "Foro Coatza reportó que familias y visitantes acudieron al malecón de Coatzacoalcos la mañana del 1 de enero para disfrutar los primeros rayos del sol.",
+        "La convivencia frente al mar se convirtió en una manera de comenzar el año y compartir un momento con seres queridos, según el medio regional.",
+        "Invitamos a nuestros lectores a enviar fotografías propias de sus celebraciones, siempre con autorización de quienes aparecen en ellas, para futuras publicaciones."
+      ],
+      "sources": [
+        [
+          "Foro Coatza, 1 de enero",
+          "https://forocoatza.com/noticias-locales/portenos-madrugan-para-recibir-los-primeros-rayos-del-sol-de-2027-en-el-malecon-de-coatzacoalcos/"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=amanecer-coatza-01ene27"
+    },
+    {
+      "section": "entre-cafe-secretos",
+      "id": "charla-enero-01ene27",
+      "title": "Entre café y secretos: ¿qué costumbres queremos conservar este año?",
+      "summary": "Columna de reflexión del equipo editorial sobre los pequeños rituales que unen a la comunidad.",
+      "body": [
+        "Los amaneceres frente al mar, la rosca compartida y las reuniones en familia son distintas formas de despedir una etapa y recibir otra. Cada localidad y cada familia encuentra su propia manera de hacerlo.",
+        "Nuestra propuesta para enero es reservar un momento para escuchar a alguien mayor y preguntarle qué tradición recuerda de su infancia. Tal vez haya una receta, un juego o una historia que vale la pena rescatar.",
+        "Esta es una invitación editorial, no una encuesta realizada. Queremos conocer tus recuerdos: escríbenos por los canales de participación de la revista."
+      ],
+      "sources": [
+        [
+          "Foro Coatza, crónica del amanecer",
+          "https://forocoatza.com/noticias-locales/portenos-madrugan-para-recibir-los-primeros-rayos-del-sol-de-2027-en-el-malecon-de-coatzacoalcos/"
+        ],
+        [
+          "Secretaría de Agricultura, tradición de Reyes",
+          "https://www.gob.mx/agricultura/es/articulos/la-rosca-de-reyes-un-sinfin-de-tradicion-y-sabor"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=charla-enero-01ene27"
+    },
+    {
+      "section": "personaje-del-mes",
+      "id": "tona-la-negra-perfil-01ene27",
+      "title": "Personaje de enero: Toña la Negra, una voz veracruzana que hizo historia",
+      "summary": "Perfil histórico de María Antonia Peregrino Álvarez, figura de la música popular mexicana.",
+      "body": [
+        "En esta edición de enero recordamos a Toña la Negra, cantante nacida en el puerto de Veracruz en 1912 y fallecida en la Ciudad de México en 1982, según la ficha del Sistema de Información Cultural.",
+        "Su trayectoria comenzó desde muy joven y se vinculó con la interpretación de la canción popular mexicana. La música de Veracruz encontró en su voz una de sus figuras más reconocidas.",
+        "Este perfil histórico es una selección editorial de Bruja para celebrar el patrimonio cultural de la entidad; no corresponde a una entrevista reciente ni a una efeméride de enero."
+      ],
+      "sources": [
+        [
+          "Secretaría de Cultura, Sistema de Información Cultural, ficha de Toña la Negra",
+          "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=artista&table_id=1774"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=tona-la-negra-perfil-01ene27"
+    },
+    {
+      "section": "comunidad-participa",
+      "id": "nanchital-colecta-reyes-01ene27",
+      "title": "Nanchital invita a donar juguetes para el Día de Reyes el 4 y 5 de enero",
+      "summary": "El DIF municipal anunció una colecta de juguetes nuevos frente al Mercado Antonio J. Bermúdez.",
+      "body": [
+        "El Ayuntamiento de Nanchital convocó a la ciudadanía a participar en la colecta de juguetes organizada por el DIF municipal. La recepción está prevista para el lunes 4 y martes 5 de enero, de 9:00 a 17:00 horas, frente al Mercado Antonio J. Bermúdez.",
+        "La convocatoria solicita juguetes nuevos, no bélicos y que funcionen sin baterías. Las donaciones se destinarán a la celebración del Día de Reyes para niñas y niños.",
+        "Si piensas participar, confirma directamente con el Ayuntamiento que la sede y horario no hayan cambiado."
+      ],
+      "sources": [
+        [
+          "Ayuntamiento de Nanchital, convocatoria oficial",
+          "https://www.nanchital.gob.mx/nota_completa.php?id=255"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=nanchital-colecta-reyes-01ene27"
+    },
+    {
+      "section": "nacional",
+      "id": "ley-ingresos-2027-01ene27",
+      "title": "México abre 2027 con un nuevo marco de ingresos federales",
+      "summary": "La Ley de Ingresos de la Federación y reformas en ISR y derechos entran en vigor este 1 de enero.",
+      "body": [
+        "El Canal del Congreso informó que los decretos asociados a la Ley de Ingresos de la Federación 2027, la reforma a la Ley del Impuesto sobre la Renta y la Ley Federal de Derechos entran en vigor este primer día del año.",
+        "Los ingresos federales previstos para 2027 ascienden a unos 10.64 billones de pesos, según el paquete económico descrito por el Canal del Congreso. La mayor parte de la recaudación prevista corresponde a impuestos.",
+        "Las obligaciones particulares de cada contribuyente dependen de su régimen y actividad. Consulta el texto vigente y las fuentes oficiales antes de tomar decisiones relacionadas con tus declaraciones."
+      ],
+      "sources": [
+        [
+          "Canal del Congreso, Ley de Ingresos y reformas",
+          "https://www.canaldelcongreso.gob.mx/noticias/10361"
+        ],
+        [
+          "Canal del Congreso, Paquete Económico 2027",
+          "https://www.canaldelcongreso.gob.mx/noticias/10415"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=ley-ingresos-2027-01ene27"
+    },
+    {
+      "section": "veracruz",
+      "id": "clima-veracruz-inicio-ano-01ene27",
+      "title": "Veracruz: ambiente más cálido para el inicio de 2027, con lluvias aisladas en el sur",
+      "summary": "El pronóstico del 1 de enero prevé recuperación de temperaturas diurnas, aunque aún pueden presentarse chubascos.",
+      "body": [
+        "El Servicio Meteorológico Nacional pronosticó para el 1 de enero intervalos de chubascos en Veracruz y rachas de viento de 30 a 50 km/h en algunas zonas. La distribución de la lluvia no será uniforme.",
+        "XEU, citando al Centro Hidrometeorológico de Conagua, informó que las máximas previstas en el puerto de Veracruz y Coatzacoalcos rondan los 29 °C. Protección Civil mantiene la posibilidad de precipitaciones dispersas en el sur.",
+        "Pronóstico válido para el 1 de enero: consulta la actualización oficial antes de viajar. No es una orden de evacuación ni una alerta local específica."
+      ],
+      "sources": [
+        [
+          "SMN, pronóstico general del 1 de enero",
+          "https://smn.conagua.gob.mx/tools/DATA/Formularios/Pron%C3%B3stico%20Meteorol%C3%B3gico%20General/Pron%C3%B3stico%20Meteorol%C3%B3gico%20General_8906.pdf"
+        ],
+        [
+          "XEU, pronóstico del 1 de enero",
+          "https://xeu.mx/veracruz/1445623/inicio-de-ano-caluroso-en-veracruz-este-es-el-pronstico"
+        ],
+        [
+          "Protección Civil Veracruz, informe del 30 de diciembre",
+          "https://www.veracruz.gob.mx/proteccioncivil/wp-content/uploads/sites/5/2026/12/Informe-Meteorologico_30122026.pdf"
+        ]
+      ],
+      "date": "2027-01-01",
+      "author": "Redacción Bruja Magazine Lifestyle",
+      "published": true,
+      "url": "/articulo.html?id=clima-veracruz-inicio-ano-01ene27"
+    },
     {
       "section": "internacional",
       "id": "cuba-mexico-diplomacia-30dic26",
